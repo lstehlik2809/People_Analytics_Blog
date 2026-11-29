@@ -1,7 +1,7 @@
 ---
 title: "Tabular Foundation Models in People Analytics?"
 description: |
-  A small browser app for comparing a tabular foundation model with random forest and regression on fictional employee data.
+  Exploring whether TFMs can make predictive People Analytics easier - with a small browser app to try them out.
 preview: ./app_screenshot.png
 author:
   - name: Luděk Stehlík

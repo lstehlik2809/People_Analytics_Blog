@@ -12,7 +12,7 @@
       <title>Tabular Foundation Models in People Analytics?</title>
       <dc:creator>Luděk Stehlík</dc:creator>
       <link>https://blog-about-people-analytics.netlify.app/posts/2026-11-24-tabular-foundation-models-in-people-analytics</link>
-      <description>A small browser app for comparing a tabular foundation model with random forest and regression on fictional employee data.</description>
+      <description>Exploring whether TFMs can make predictive People Analytics easier - with a small browser app to try them out.</description>
       <category>machine learning</category>
       <category>ai</category>
       <category>predictive analytics</category>
