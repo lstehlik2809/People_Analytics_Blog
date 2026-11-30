@@ -1,6 +1,32 @@
 # People Analytics News
 
-30-day digest through 2026-11-29 (Europe/Prague).
+30-day digest through 2026-11-30 (Europe/Prague).
+
+## 2026-11-30
+
+### [Sampling Schemes and the Recovery of Within-Person Dynamics in Intensive Longitudinal Data: A Two-Timescale Continuous-Time Approach](<https://www.tandfonline.com/doi/pdf/10.1080/10705511.2026.2749517>)
+
+Structural Equation Modeling: A Multidisciplinary Journal · Peer-reviewed research · 2026-11-19
+
+Mathematical derivations, 32,000 simulated series and an experience-sampling reanalysis show how unequal observation intervals, measurement error and slow trends can distort estimated within-person relationships. A continuous-time model separating fast dynamics from slow change performed well under the tested conditions; the empirical illustration is not workplace-specific.
+
+**Why it matters for practice** — When analyzing repeated employee stress or engagement surveys, retain actual timestamps and test whether overnight gaps, survey bursts and slow trends change the conclusions. Compare models that represent those features before interpreting a lagged association as evidence for when to intervene.
+
+### [Effects of arts interventions and arts-based interventions on stress, cortisol levels and blood pressure among workers: a systematic review and meta-analysis](<https://bmjopen.bmj.com/content/bmjopen/16/11/e122280.full.pdf>)
+
+BMJ Open · Peer-reviewed research · 2026-11-26
+
+This prospectively registered review assessed 14 controlled studies involving 1,100 workers, mostly healthcare personnel, and found that stress-related benefits remain uncertain. Design-specific risk-of-bias assessments and a sensitivity analysis strengthen its caution: only two comparable randomized trials entered the primary meta-analysis, with substantial heterogeneity and low-certainty evidence.
+
+**Why it matters for practice** — Before scaling workplace music or creative-arts programs as stress interventions, treat effectiveness as a question for a controlled local pilot rather than an established benefit. Prespecify the stress outcome and follow-up period, and distinguish participant satisfaction from psychological or physiological improvement.
+
+### [When AI Analysts Disagree: Agentic Multiverse Analysis and the Robustness of Empirical Research](<https://arxiv.org/abs/2611.25198>)
+
+arXiv · Preprint · 2026-11-18
+
+This preprint tests an AI-assisted robustness workflow using a 150-agent pilot and 1,755 specification estimates across ten published studies, showing how analytical choices can alter conclusions despite successful reproduction of original estimates. Cross-model checks expose disagreement about valid inference, while anonymized studies and withheld assessment reports limit independent verification.
+
+**Why it matters for practice** — For consequential observational analyses of retention, promotion or program outcomes, pilot a human-reviewed specification grid instead of relying on one model or agreement among AI reviewers. Define acceptable analytical alternatives before inspecting results and report sensitivity in effect direction, magnitude and uncertainty.
 
 ## 2026-11-29
 
