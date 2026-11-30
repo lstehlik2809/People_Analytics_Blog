@@ -2,7 +2,7 @@
   {
     "path": "posts/2026-11-29-github-copilot-and-junior-technical-hiring/",
     "title": "Impact of GitHub Copilot on junior technical hiring",
-    "description": "About an interesting paper on how AI affects hiring for junior technical folks, with a pretty credible causal identification strategy.",
+    "description": "About an interesting paper on how AI affects hiring for junior technical folks, using what I'd consider a pretty credible causal identification strategy.",
     "author": [
       {
         "name": "Luděk Stehlík",
@@ -19,7 +19,7 @@
     ],
     "contents": "\r\nLindsey Raymond and Eleanor Wiske Dillon studied 5,414 multinationals. They used the date of each firm’s first scheduled GitHub contract review after Copilot’s enterprise launch as an instrument for adoption. Review dates were set before Copilot launched, and firms with earlier and later reviews had similar hiring trends beforehand. A year after a review, firms were about 20 percentage points more likely to have adopted Copilot than those still waiting for theirs.\r\nA review could also affect hiring if it coincided with an annual budget reset, for example. To check for that possibility, the authors looked at reviews that took place before Copilot was available. They found no dip in technical hiring in the six months after those reviews.\r\nAnd the results? For firms that adopted Copilot sooner because of their review, the authors estimate 29% fewer technical hires in the fourth quarter after the review. The 95% confidence interval is wide, ranging from 61% fewer hires to 9% more.\r\nWhat caught my eye was where hiring slowed. The biggest declines were in junior roles that involved a lot of coding. Junior systems and infrastructure roles looked largely unaffected. You could miss that shift if you tracked only total technical headcount, which showed no clear change over the first year.\r\nFull paper 👉 https://arxiv.org/pdf/2611.31083\r\nFigure 8. Hiring effects by role and seniority\r\nRoles are ordered by how much coding they involve. The estimates are for the fourth quarter after the scheduled reviews. I don’t see the same slowdown in coding-heavy roles among experienced hires on the right.\r\nFigure from Raymond & Dillon (2026), AI-Assisted Programming and Labor Demand. Original PNG · CC BY 4.0\r\n",
     "preview": "posts/2026-11-29-github-copilot-and-junior-technical-hiring/./rf_hiring_by_role_seniority_q4_levels_bars.png",
-    "last_modified": "2026-11-29T20:26:52+00:00",
+    "last_modified": "2026-11-30T10:08:51+00:00",
     "input_file": "github-copilot-and-junior-technical-hiring.knit.md",
     "preview_width": 2021,
     "preview_height": 1169
