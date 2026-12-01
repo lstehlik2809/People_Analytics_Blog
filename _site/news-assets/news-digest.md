@@ -1,6 +1,32 @@
 # People Analytics News
 
-30-day digest through 2026-11-30 (Europe/Prague).
+30-day digest through 2026-12-01 (Europe/Prague).
+
+## 2026-12-01
+
+### [Examining Negative Asymmetry in Employee Social Networks: A Meta-Analysis](<https://journals.sagepub.com/doi/10.1177/01492063261495910>)
+
+Journal of Management · Peer-reviewed research · 2026-11-19
+
+Across 248 effect sizes from 71 samples covering 13,369 employees, this meta-analysis challenges the assumption that negative workplace relationships consistently matter more than positive ones. Their relative associations with performance and organizational attachment depend on the outcome and direction of ties; substantial heterogeneity limits universal prescriptions.
+
+**Why it matters for practice** — When analyzing employee networks, measure positive and negative ties separately and distinguish nominations employees give from those they receive. Test their relationships with the specific outcome rather than automatically prioritizing negative ties in retention or performance analyses.
+
+### [Beyond Demographic Discrimination: Benchmarking Normative-Descriptive Calibration in LLMs](<https://arxiv.org/abs/2611.26870>)
+
+arXiv · Preprint · 2026-11-19
+
+This preprint tests six language models on 697 matched-candidate scenarios across six domains, including hiring, while varying prediction versus decision framing. Prompt ablations and candidate-order reversals expose framing sensitivity and first-position preferences, although synthetic scenarios do not establish performance in real selection processes.
+
+**Why it matters for practice** — Before using an LLM to compare applicants, audit prediction and recommendation prompts separately, reverse candidate order, and test whether forcing a single choice creates unequal treatment between equally qualified candidates. Do not interpret a model's description of likely hiring outcomes as an appropriate selection recommendation.
+
+### [LLM GerryMandering: Separating Interactions from Additive Effects in LLM Audits](<https://arxiv.org/abs/2611.26538>)
+
+arXiv · Preprint · 2026-11-19
+
+This preprint proposes an additive-baseline method for distinguishing demographic interactions from combined single-attribute effects. On synthetic benchmarks with known interactions, it reports fewer false subgroup flags and higher recovery than the tested baseline; its application to 13 models concerns attributed questionnaire profiles, not actual hiring outcomes.
+
+**Why it matters for practice** — When auditing LLM-generated personality assessments or candidate evaluations, distinguish overall subgroup disparities from departures beyond additive demographic effects, and control error across subgroup tests. Pilot the method on the actual assessment scale, while retaining separate checks for harmful disparities that do not involve statistical interactions.
 
 ## 2026-11-30
 

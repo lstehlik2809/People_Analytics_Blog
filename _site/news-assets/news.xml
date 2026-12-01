@@ -5,8 +5,32 @@
     <link>https://blog-about-people-analytics.netlify.app/news.html</link>
     <description>Recent research and writing with practical implications for people analytics.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 30 Nov 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://blog-about-people-analytics.netlify.app/news-assets/news.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Examining Negative Asymmetry in Employee Social Networks: A Meta-Analysis</title>
+      <link>https://journals.sagepub.com/doi/10.1177/01492063261495910</link>
+      <guid isPermaLink="true">https://journals.sagepub.com/doi/10.1177/01492063261495910</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Peer-reviewed research</category>
+      <description>&lt;p&gt;Journal of Management · Peer-reviewed research · 2026-11-19&lt;/p&gt;&lt;p&gt;Across 248 effect sizes from 71 samples covering 13,369 employees, this meta-analysis challenges the assumption that negative workplace relationships consistently matter more than positive ones. Their relative associations with performance and organizational attachment depend on the outcome and direction of ties; substantial heterogeneity limits universal prescriptions.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters for practice&lt;/strong&gt; — When analyzing employee networks, measure positive and negative ties separately and distinguish nominations employees give from those they receive. Test their relationships with the specific outcome rather than automatically prioritizing negative ties in retention or performance analyses.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Beyond Demographic Discrimination: Benchmarking Normative-Descriptive Calibration in LLMs</title>
+      <link>https://arxiv.org/abs/2611.26870</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2611.26870</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Preprint</category>
+      <description>&lt;p&gt;arXiv · Preprint · 2026-11-19&lt;/p&gt;&lt;p&gt;This preprint tests six language models on 697 matched-candidate scenarios across six domains, including hiring, while varying prediction versus decision framing. Prompt ablations and candidate-order reversals expose framing sensitivity and first-position preferences, although synthetic scenarios do not establish performance in real selection processes.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters for practice&lt;/strong&gt; — Before using an LLM to compare applicants, audit prediction and recommendation prompts separately, reverse candidate order, and test whether forcing a single choice creates unequal treatment between equally qualified candidates. Do not interpret a model&amp;#x27;s description of likely hiring outcomes as an appropriate selection recommendation.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>LLM GerryMandering: Separating Interactions from Additive Effects in LLM Audits</title>
+      <link>https://arxiv.org/abs/2611.26538</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2611.26538</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Preprint</category>
+      <description>&lt;p&gt;arXiv · Preprint · 2026-11-19&lt;/p&gt;&lt;p&gt;This preprint proposes an additive-baseline method for distinguishing demographic interactions from combined single-attribute effects. On synthetic benchmarks with known interactions, it reports fewer false subgroup flags and higher recovery than the tested baseline; its application to 13 models concerns attributed questionnaire profiles, not actual hiring outcomes.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters for practice&lt;/strong&gt; — When auditing LLM-generated personality assessments or candidate evaluations, distinguish overall subgroup disparities from departures beyond additive demographic effects, and control error across subgroup tests. Pilot the method on the actual assessment scale, while retaining separate checks for harmful disparities that do not involve statistical interactions.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Sampling Schemes and the Recovery of Within-Person Dynamics in Intensive Longitudinal Data: A Two-Timescale Continuous-Time Approach</title>
       <link>https://www.tandfonline.com/doi/pdf/10.1080/10705511.2026.2749517</link>
