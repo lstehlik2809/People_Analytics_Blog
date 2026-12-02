@@ -1,6 +1,24 @@
 # People Analytics News
 
-30-day digest through 2026-12-01 (Europe/Prague).
+30-day digest through 2026-12-02 (Europe/Prague).
+
+## 2026-12-02
+
+### [Measuring sex and gender in sexual and reproductive health surveys: a mixed-methods evaluation for Natsal-4](<https://eprints.gla.ac.uk/394151/3/394151.pdf>)
+
+Sexually Transmitted Infections · Peer-reviewed research · 2026-11-24
+
+An evaluation combining a probability sample of 2,019 people with 27 follow-up interviews found substantial misclassification under alternative sex and gender question combinations, despite cognitive testing and in-survey checks. The revised five-question classification reduced errors but could still exclude some trans/gender-diverse respondents; it is not an independently established gold standard.
+
+**Why it matters for practice** — Before comparing representation or employee experience across small demographic groups, cognitively test question wording and assess how classification choices change the results. This population-survey evidence supports validating workforce measures locally, not automatically importing its five-question instrument or classification rules.
+
+### [Effects of generative AI on self-regulated learning and the incremental contributions of instructional interventions: evidence from a meta-analysis](<https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.1968882/full>)
+
+Frontiers in Psychology · Peer-reviewed research · 2026-11-26
+
+This three-level meta-analysis synthesized 26 studies and distinguished AI-versus-no-AI comparisons from direct comparisons of instructional support plus AI against AI alone. Ten studies informing the latter comparison indicated additional self-regulated-learning benefits from instructional support, with a pooled effect of g = 0.528, although effects varied substantially and the evidence concerns students rather than employees.
+
+**Why it matters for practice** — When piloting AI-supported employee learning, compare tool access alone with access plus structured planning, monitoring, and reflection support. Measure self-regulation and subsequent unaided performance separately: the findings motivate that workplace experiment but do not establish improved job performance or training returns.
 
 ## 2026-12-01
 

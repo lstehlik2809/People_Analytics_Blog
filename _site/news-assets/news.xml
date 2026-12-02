@@ -5,8 +5,24 @@
     <link>https://blog-about-people-analytics.netlify.app/news.html</link>
     <description>Recent research and writing with practical implications for people analytics.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 01 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://blog-about-people-analytics.netlify.app/news-assets/news.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Measuring sex and gender in sexual and reproductive health surveys: a mixed-methods evaluation for Natsal-4</title>
+      <link>https://eprints.gla.ac.uk/394151/3/394151.pdf</link>
+      <guid isPermaLink="true">https://eprints.gla.ac.uk/394151/3/394151.pdf</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Peer-reviewed research</category>
+      <description>&lt;p&gt;Sexually Transmitted Infections · Peer-reviewed research · 2026-11-24&lt;/p&gt;&lt;p&gt;An evaluation combining a probability sample of 2,019 people with 27 follow-up interviews found substantial misclassification under alternative sex and gender question combinations, despite cognitive testing and in-survey checks. The revised five-question classification reduced errors but could still exclude some trans/gender-diverse respondents; it is not an independently established gold standard.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters for practice&lt;/strong&gt; — Before comparing representation or employee experience across small demographic groups, cognitively test question wording and assess how classification choices change the results. This population-survey evidence supports validating workforce measures locally, not automatically importing its five-question instrument or classification rules.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Effects of generative AI on self-regulated learning and the incremental contributions of instructional interventions: evidence from a meta-analysis</title>
+      <link>https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.1968882/full</link>
+      <guid isPermaLink="true">https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.1968882/full</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Peer-reviewed research</category>
+      <description>&lt;p&gt;Frontiers in Psychology · Peer-reviewed research · 2026-11-26&lt;/p&gt;&lt;p&gt;This three-level meta-analysis synthesized 26 studies and distinguished AI-versus-no-AI comparisons from direct comparisons of instructional support plus AI against AI alone. Ten studies informing the latter comparison indicated additional self-regulated-learning benefits from instructional support, with a pooled effect of g = 0.528, although effects varied substantially and the evidence concerns students rather than employees.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters for practice&lt;/strong&gt; — When piloting AI-supported employee learning, compare tool access alone with access plus structured planning, monitoring, and reflection support. Measure self-regulation and subsequent unaided performance separately: the findings motivate that workplace experiment but do not establish improved job performance or training returns.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Examining Negative Asymmetry in Employee Social Networks: A Meta-Analysis</title>
       <link>https://journals.sagepub.com/doi/10.1177/01492063261495910</link>
