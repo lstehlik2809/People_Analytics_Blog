@@ -7,7 +7,21 @@
     <description>Exploring People Analytics topics 
 </description>
     <generator>Distill</generator>
-    <lastBuildDate>Sun, 29 Nov 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>Most HR dashboards shouldn't be built.</title>
+      <dc:creator>Luděk Stehlík</dc:creator>
+      <link>https://blog-about-people-analytics.netlify.app/posts/2026-12-03-most-hr-dashboards-shouldnt-be-built</link>
+      <description>That's roughly where Andrew Marritt lands in his recent three-part series on dashboards in People Analytics, and he makes a convincing case.</description>
+      <category>people analytics</category>
+      <category>dashboards</category>
+      <category>data visualization</category>
+      <category>workforce planning</category>
+      <category>bayesian statistics</category>
+      <guid>https://blog-about-people-analytics.netlify.app/posts/2026-12-03-most-hr-dashboards-shouldnt-be-built</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <media:content url="https://blog-about-people-analytics.netlify.app/posts/2026-12-03-most-hr-dashboards-shouldnt-be-built/./board_screenshot.png" medium="image" type="image/png" width="2640" height="2492"/>
+    </item>
     <item>
       <title>Impact of GitHub Copilot on junior technical hiring</title>
       <dc:creator>Luděk Stehlík</dc:creator>
