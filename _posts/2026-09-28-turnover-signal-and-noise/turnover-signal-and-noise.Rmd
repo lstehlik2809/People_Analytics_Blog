@@ -14,6 +14,7 @@ categories:
   - statistics
   - time series
   - simulation
+  - dashboards
 output:
   distill::distill_article:
     toc: true

@@ -12,6 +12,7 @@ categories:
   - employee turnover
   - evidence-based management
   - shiny app
+  - dashboards
 output:
   distill::distill_article:
     self_contained: false

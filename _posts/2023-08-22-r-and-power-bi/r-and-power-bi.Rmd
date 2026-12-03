@@ -12,6 +12,7 @@ categories:
   - r
   - python
   - machine learning
+  - dashboards
 output:
   distill::distill_article:
     self_contained: false

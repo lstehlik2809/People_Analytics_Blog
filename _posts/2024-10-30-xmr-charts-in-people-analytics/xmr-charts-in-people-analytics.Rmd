@@ -12,6 +12,7 @@ categories:
   - time series
   - statistics
   - data visualization
+  - dashboards
 output:
   distill::distill_article:
     self_contained: false

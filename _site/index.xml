@@ -386,6 +386,7 @@
       <category>statistics</category>
       <category>time series</category>
       <category>simulation</category>
+      <category>dashboards</category>
       <guid>https://blog-about-people-analytics.netlify.app/posts/2026-09-28-turnover-signal-and-noise</guid>
       <pubDate>Mon, 28 Sep 2026 00:00:00 +0000</pubDate>
       <media:content url="https://blog-about-people-analytics.netlify.app/posts/2026-09-28-turnover-signal-and-noise/./app_pic.png" medium="image" type="image/png" width="982" height="846"/>
@@ -1700,6 +1701,7 @@
       <category>time series</category>
       <category>statistics</category>
       <category>data visualization</category>
+      <category>dashboards</category>
       <guid>https://blog-about-people-analytics.netlify.app/posts/2024-10-30-xmr-charts-in-people-analytics</guid>
       <pubDate>Wed, 30 Oct 2024 00:00:00 +0000</pubDate>
       <media:content url="https://blog-about-people-analytics.netlify.app/posts/2024-10-30-xmr-charts-in-people-analytics/./charts.png" medium="image" type="image/png" width="888" height="652"/>
@@ -2255,6 +2257,7 @@
       <category>r</category>
       <category>python</category>
       <category>machine learning</category>
+      <category>dashboards</category>
       <guid>https://blog-about-people-analytics.netlify.app/posts/2023-08-22-r-and-power-bi</guid>
       <pubDate>Tue, 22 Aug 2023 00:00:00 +0000</pubDate>
       <media:content url="https://blog-about-people-analytics.netlify.app/posts/2023-08-22-r-and-power-bi/./r_with_powerbi.png" medium="image" type="image/png" width="700" height="450"/>
@@ -2845,6 +2848,7 @@
       <category>data visualization</category>
       <category>time series</category>
       <category>python</category>
+      <category>dashboards</category>
       <guid>https://blog-about-people-analytics.netlify.app/posts/2022-12-02-change-detection</guid>
       <pubDate>Thu, 01 Dec 2022 00:00:00 +0000</pubDate>
       <media:content url="https://blog-about-people-analytics.netlify.app/posts/2022-12-02-change-detection/./dashboard.jpg" medium="image" type="image/jpeg"/>
@@ -3165,6 +3169,7 @@
       <category>employee turnover</category>
       <category>evidence-based management</category>
       <category>shiny app</category>
+      <category>dashboards</category>
       <guid>https://blog-about-people-analytics.netlify.app/posts/2018-10-14-hr-analytika-a-odchodovost-zamstnanc</guid>
       <pubDate>Sun, 14 Oct 2018 00:00:00 +0000</pubDate>
       <media:content url="https://blog-about-people-analytics.netlify.app/posts/2018-10-14-hr-analytika-a-odchodovost-zamstnanc/./Types-of-Employee-Attrition.png" medium="image" type="image/png" width="860" height="396"/>
