@@ -1,6 +1,24 @@
 # People Analytics News
 
-30-day digest through 2026-12-02 (Europe/Prague).
+30-day digest through 2026-12-03 (Europe/Prague).
+
+## 2026-12-03
+
+### [A reusable Bayesian IRT workflow for instrument validation: A tutorial with a small-sample case study in teacher belief measurement](<https://link.springer.com/article/10.3758/s13428-026-03209-4>)
+
+Behavior Research Methods · Peer-reviewed research · 2026-11-25
+
+This reproducible tutorial demonstrates Bayesian instrument validation using 24 survey items from 155 teachers, combining dimensional comparisons, item diagnostics, cross-validation, and differential item functioning analysis. Shared data and code make it useful to adapt, although one illustrative sample does not establish general small-sample reliability.
+
+**Why it matters for practice** — When piloting an employee questionnaire with limited responses or sparse Likert categories, use this workflow to investigate problematic items and competing scoring structures before reporting composite scores. Treat it as an analytical template, not validation of the questionnaire in your workforce.
+
+### [A Systematic Review and Meta-analysis of Digital Interventions for Teachers’ Mental Health and Well-being](<https://link.springer.com/article/10.1007/s10648-026-10238-0>)
+
+Educational Psychology Review · Peer-reviewed research · 2026-12-01
+
+A preregistered review identified 32 randomized trials; its quantitative synthesis accounted for multiple outcomes within studies. Removing two influential, high-risk trials reduced the estimated benefit from g = 0.60 to 0.36, and predominantly inactive controls limit conclusions about superiority to alternative support.
+
+**Why it matters for practice** — For school-system well-being programs, use the sensitivity estimate rather than the headline effect when setting evaluation expectations. Compare digital support with an active alternative and measure mental-health outcomes directly rather than assuming improvements in retention or productivity.
 
 ## 2026-12-02
 
