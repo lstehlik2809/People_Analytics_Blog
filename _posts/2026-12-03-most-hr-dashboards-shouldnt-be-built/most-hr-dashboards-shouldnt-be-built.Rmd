@@ -17,38 +17,36 @@ categories:
 output:
   distill::distill_article:
     highlight: null
+    md_extensions: "-smart"
 ---
 
-Andrew starts by asking [when a dashboard is worth building](https://andrewmarritt.substack.com/p/dashboards-without-decisions){target="_blank" rel="noopener"}, then looks at [the hidden costs of dashboards](https://andrewmarritt.substack.com/p/the-hidden-costs-of-dashboards){target="_blank" rel="noopener"}. In the final piece, he gets practical about [what to do when you have to build one](https://andrewmarritt.substack.com/p/what-to-do-when-you-have-to-build){target="_blank" rel="noopener"}.
-
-He recommends building a routine around it, with a meeting, an owner and a defined response. Use control limits so people don’t react to noise, show forecasts as bands, and give each chart a sentence saying what it shows. An LLM can write that sentence if the numbers come from code, the uncertainty is stated, and the text is labelled as machine-written. Then test whether it changes decisions.
+He also says [what a dashboard needs if you build one anyway](https://andrewmarritt.substack.com/p/what-to-do-when-you-have-to-build){target="_blank" rel="noopener"}: a routine around it (a meeting, an owner and a defined response), control limits so people don't react to noise, forecasts shown only as a band, and a sentence on each chart saying what it shows. An LLM can write that sentence, but only if the numbers come from code, the uncertainty is stated, the text is labelled as machine-written, and you test whether it changes decisions.
 
 I wanted to see what a dashboard built around these ideas would look like, so I built one 🤓
 
-It’s a staffing board for a contact centre, running on [NYC Open Data’s 311 Call Center Inquiry dataset](https://data.cityofnewyork.us/City-Government/311-Call-Center-Inquiry/wewp-mm3p){target="_blank" rel="noopener"}, which is updated daily. Shift staffing is one of the few people-related uses where Andrew thinks a live display can pay off. Demand changes faster than the roster decision comes around, and a quiet board is a good outcome.
+It's a staffing board for a contact centre, running on [NYC 311 call data](https://data.cityofnewyork.us/City-Government/311-Call-Center-Inquiry/wewp-mm3p){target="_blank" rel="noopener"} that's updated daily. Shift staffing is one of the few people-related uses where Andrew thinks [a live display can pay off](https://andrewmarritt.substack.com/p/dashboards-without-decisions){target="_blank" rel="noopener"}: demand changes faster than the roster decision, and [a quiet board is a good outcome](https://andrewmarritt.substack.com/p/the-hidden-costs-of-dashboards){target="_blank" rel="noopener"}.
 
-Here’s what’s on the board.
+What's on it:
 
-- Four rules, each with a defined response, an owner and a deadline.
-- Each day’s call volume judged against the range the model expected the day before.
-- A forecast shown as a range.
-- The peak-hour roster decision up front, followed by a chart showing agents spare or short for each of the next seven days.
-- Machine-written chart statements based on numbers computed in code. The code checks every number before publishing, and each statement is labelled and logged.
-- A comparison showing what a tile with an arrow and a traffic light would have flagged on the same data.
-- A replay of how often the board would have said “act” over the past few months, using only the forecasts available at the time.
-- Machine-written, rule-based and hidden statement settings, plus three invented scenarios for running Andrew’s read–judge–decide test with users.
+- Four rules, each with a defined response, an owner and a deadline
+- Each day judged against the range the model expected the day before
+- The forecast drawn as a range, with no line to second-guess
+- The peak-hour roster decision up front, followed by a chart showing agents spare or short for each of the next seven days
+- Statements written by an LLM from numbers computed in code, with every number [checked by code before publishing](https://github.com/lstehlik2809/staffing-board-311){target="_blank" rel="noopener"}, and each statement labelled and logged
+- The same data shown the ordinary way (a tile with an arrow, a traffic light), next to what each would have flagged
+- How often the board would have said "act" over the past months, replayed from forecasts that had no later data
+- Statements that are machine-written, rule-based or switched off, plus three invented scenarios for running his read-judge-decide test with users
 
 <figure class="l-body-outset">
 <img src="./board_screenshot.png" alt="The 311 Staffing Board in Case B, with the roster recommendation and follow-up checks above charts for staffing and daily calls." style="width: 100%;">
-<figcaption>In the invented Case B, the board recommends keeping 138 agents rostered for Friday’s peak hour, with a 6% shortfall risk. Tuesday’s high call volume and the rise in heating and hot water calls both need follow-up.</figcaption>
 </figure>
 
-The Bayesian model behind it can be refitted in your browser in a few seconds, so you can check that it matches the published forecast. I explored that idea in [Bayes in your browser](https://blog-about-people-analytics.netlify.app/posts/2026-10-27-bayes-in-your-browser/){target="_blank" rel="noopener"}.
+The Bayesian model behind it is [refitted in your browser](https://blog-about-people-analytics.netlify.app/posts/2026-10-27-bayes-in-your-browser/){target="_blank" rel="noopener"} in a few seconds, so you can check it matches the published forecast.
 
-Give it a try 👉 [311 Staffing Board](https://lstehlik2809.github.io/staffing-board-311/){target="_blank" rel="noopener"}. The [code, methods and audit records for each statement](https://github.com/lstehlik2809/staffing-board-311){target="_blank" rel="noopener"} are on GitHub.
+Check it out here 👉 [https://lstehlik2809.github.io/staffing-board-311/](https://lstehlik2809.github.io/staffing-board-311/){target="_blank" rel="noopener"}
 
-It’s a demo. I chose the routine, thresholds and staffing assumptions for the exercise, and the roster is a stand-in unless you enter your own.
+⚠️ It's a demo. The routine, thresholds and staffing assumptions are mine, not NYC 311's, and the roster is a stand-in unless you enter your own.
 
 If you work with shift-based teams, what would you change? And does anyone here routinely use control limits on their HR dashboards?
 
-P.S. Thanks, Andrew, for another series that made me think about how we do our work and how we could make it more useful 🙏
+P.S. Thanks, Andrew, for writing (again) a great and very educative series. It can inspire many of us to change how we do our work and make it more impactful and meaningful 🙏
