@@ -5,8 +5,16 @@
     <link>https://blog-about-people-analytics.netlify.app/news.html</link>
     <description>Recent research and writing with practical implications for people analytics.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 03 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://blog-about-people-analytics.netlify.app/news-assets/news.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Fifty-five crowdsourced designs assessing carbon pricing support in the USA</title>
+      <link>https://www.nature.com/articles/s41562-026-02629-8</link>
+      <guid isPermaLink="true">https://www.nature.com/articles/s41562-026-02629-8</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Peer-reviewed research</category>
+      <description>&lt;p&gt;Nature Human Behaviour · Peer-reviewed research · 2026-11-25&lt;/p&gt;&lt;p&gt;A preregistered study tested 55 independently designed behavioral interventions with almost 20,000 US residents, finding small average improvements in carbon-pricing support and substantial researcher overconfidence about effect sizes. Common participant recruitment, standardized analyses, and both stated-support and behavioral-proxy outcomes make this a useful reference for intervention evaluation, although the findings are not workplace-specific.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters for practice&lt;/strong&gt; — When testing communications intended to increase employee support for organizational changes, compare multiple approaches under consistent experimental conditions and measure behavioral uptake alongside survey attitudes. Use the study to challenge optimistic effect-size assumptions when planning sample sizes, rather than transferring its carbon-pricing estimates directly to employees.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>A reusable Bayesian IRT workflow for instrument validation: A tutorial with a small-sample case study in teacher belief measurement</title>
       <link>https://link.springer.com/article/10.3758/s13428-026-03209-4</link>

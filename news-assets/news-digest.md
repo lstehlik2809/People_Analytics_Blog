@@ -1,6 +1,16 @@
 # People Analytics News
 
-30-day digest through 2026-12-03 (Europe/Prague).
+30-day digest through 2026-12-04 (Europe/Prague).
+
+## 2026-12-04
+
+### [Fifty-five crowdsourced designs assessing carbon pricing support in the USA](<https://www.nature.com/articles/s41562-026-02629-8>)
+
+Nature Human Behaviour · Peer-reviewed research · 2026-11-25
+
+A preregistered study tested 55 independently designed behavioral interventions with almost 20,000 US residents, finding small average improvements in carbon-pricing support and substantial researcher overconfidence about effect sizes. Common participant recruitment, standardized analyses, and both stated-support and behavioral-proxy outcomes make this a useful reference for intervention evaluation, although the findings are not workplace-specific.
+
+**Why it matters for practice** — When testing communications intended to increase employee support for organizational changes, compare multiple approaches under consistent experimental conditions and measure behavioral uptake alongside survey attitudes. Use the study to challenge optimistic effect-size assumptions when planning sample sizes, rather than transferring its carbon-pricing estimates directly to employees.
 
 ## 2026-12-03
 

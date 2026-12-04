@@ -1,6 +1,21 @@
 {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "days": [
+    {
+      "date": "2026-12-04",
+      "entries": [
+        {
+          "title": "Fifty-five crowdsourced designs assessing carbon pricing support in the USA",
+          "source": "Nature Human Behaviour",
+          "summary": "A preregistered study tested 55 independently designed behavioral interventions with almost 20,000 US residents, finding small average improvements in carbon-pricing support and substantial researcher overconfidence about effect sizes. Common participant recruitment, standardized analyses, and both stated-support and behavioral-proxy outcomes make this a useful reference for intervention evaluation, although the findings are not workplace-specific.",
+          "why_it_matters": "When testing communications intended to increase employee support for organizational changes, compare multiple approaches under consistent experimental conditions and measure behavioral uptake alongside survey attitudes. Use the study to challenge optimistic effect-size assumptions when planning sample sizes, rather than transferring its carbon-pricing estimates directly to employees.",
+          "url": "https://www.nature.com/articles/s41562-026-02629-8",
+          "published_date": "2026-11-25",
+          "source_type": "Peer-reviewed research",
+          "doi": "10.1038/s41562-026-02629-8"
+        }
+      ]
+    },
     {
       "date": "2026-12-03",
       "entries": [
