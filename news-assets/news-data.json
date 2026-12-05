@@ -1,6 +1,31 @@
 {
-  "as_of": "2026-12-04",
+  "as_of": "2026-12-05",
   "days": [
+    {
+      "date": "2026-12-05",
+      "entries": [
+        {
+          "title": "AI-Assisted Programming and Labor Demand",
+          "source": "arXiv",
+          "summary": "This preprint studies GitHub Copilot adoption across 5,414 multinational firms, using predetermined procurement cycles as a natural experiment rather than simply comparing voluntary adopters with nonadopters. It estimates 29% lower quarterly technical hiring after one year among procurement-induced adopters, concentrated in junior coding-intensive roles, without detectable changes in technical headcount or separations; the estimate is not an economy-wide forecast.",
+          "why_it_matters": "When evaluating coding-assistant rollouts, track hiring flows, seniority mix and coding intensity separately from headcount and departures. Stable staffing totals could conceal a shrinking entry-level pipeline, so workforce planning should explicitly monitor junior recruitment and future development capacity.",
+          "url": "https://arxiv.org/abs/2611.31083",
+          "published_date": "2026-11-23",
+          "source_type": "Preprint",
+          "doi": null
+        },
+        {
+          "title": "Working with AI",
+          "source": "Anthropic",
+          "summary": "Across 66 interviews with 58 enterprise customers, Anthropic documents how AI adoption changes tasks, hiring and workflow bottlenecks, including cases where faster production creates additional review or maintenance work. Comparisons across implementation approaches provide concrete diagnostic examples, but the customer sample is nonrepresentative and reported business value is generally not experimentally verified.",
+          "why_it_matters": "For an AI pilot, measure end-to-end throughput, review queues, maintenance effort and task transfers alongside individual time savings. Use those measures to test redeployment and workflow redesign before converting reported task-level gains into staffing reductions.",
+          "url": "https://www.anthropic.com/research/working-with-ai",
+          "published_date": "2026-11-23",
+          "source_type": "Company case study",
+          "doi": null
+        }
+      ]
+    },
     {
       "date": "2026-12-04",
       "entries": [

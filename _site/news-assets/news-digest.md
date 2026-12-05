@@ -1,6 +1,24 @@
 # People Analytics News
 
-30-day digest through 2026-12-04 (Europe/Prague).
+30-day digest through 2026-12-05 (Europe/Prague).
+
+## 2026-12-05
+
+### [AI-Assisted Programming and Labor Demand](<https://arxiv.org/abs/2611.31083>)
+
+arXiv · Preprint · 2026-11-23
+
+This preprint studies GitHub Copilot adoption across 5,414 multinational firms, using predetermined procurement cycles as a natural experiment rather than simply comparing voluntary adopters with nonadopters. It estimates 29% lower quarterly technical hiring after one year among procurement-induced adopters, concentrated in junior coding-intensive roles, without detectable changes in technical headcount or separations; the estimate is not an economy-wide forecast.
+
+**Why it matters for practice** — When evaluating coding-assistant rollouts, track hiring flows, seniority mix and coding intensity separately from headcount and departures. Stable staffing totals could conceal a shrinking entry-level pipeline, so workforce planning should explicitly monitor junior recruitment and future development capacity.
+
+### [Working with AI](<https://www.anthropic.com/research/working-with-ai>)
+
+Anthropic · Company case study · 2026-11-23
+
+Across 66 interviews with 58 enterprise customers, Anthropic documents how AI adoption changes tasks, hiring and workflow bottlenecks, including cases where faster production creates additional review or maintenance work. Comparisons across implementation approaches provide concrete diagnostic examples, but the customer sample is nonrepresentative and reported business value is generally not experimentally verified.
+
+**Why it matters for practice** — For an AI pilot, measure end-to-end throughput, review queues, maintenance effort and task transfers alongside individual time savings. Use those measures to test redeployment and workflow redesign before converting reported task-level gains into staffing reductions.
 
 ## 2026-12-04
 

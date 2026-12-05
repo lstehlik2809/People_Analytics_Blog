@@ -5,8 +5,24 @@
     <link>https://blog-about-people-analytics.netlify.app/news.html</link>
     <description>Recent research and writing with practical implications for people analytics.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 04 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://blog-about-people-analytics.netlify.app/news-assets/news.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>AI-Assisted Programming and Labor Demand</title>
+      <link>https://arxiv.org/abs/2611.31083</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2611.31083</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Preprint</category>
+      <description>&lt;p&gt;arXiv · Preprint · 2026-11-23&lt;/p&gt;&lt;p&gt;This preprint studies GitHub Copilot adoption across 5,414 multinational firms, using predetermined procurement cycles as a natural experiment rather than simply comparing voluntary adopters with nonadopters. It estimates 29% lower quarterly technical hiring after one year among procurement-induced adopters, concentrated in junior coding-intensive roles, without detectable changes in technical headcount or separations; the estimate is not an economy-wide forecast.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters for practice&lt;/strong&gt; — When evaluating coding-assistant rollouts, track hiring flows, seniority mix and coding intensity separately from headcount and departures. Stable staffing totals could conceal a shrinking entry-level pipeline, so workforce planning should explicitly monitor junior recruitment and future development capacity.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Working with AI</title>
+      <link>https://www.anthropic.com/research/working-with-ai</link>
+      <guid isPermaLink="true">https://www.anthropic.com/research/working-with-ai</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Company case study</category>
+      <description>&lt;p&gt;Anthropic · Company case study · 2026-11-23&lt;/p&gt;&lt;p&gt;Across 66 interviews with 58 enterprise customers, Anthropic documents how AI adoption changes tasks, hiring and workflow bottlenecks, including cases where faster production creates additional review or maintenance work. Comparisons across implementation approaches provide concrete diagnostic examples, but the customer sample is nonrepresentative and reported business value is generally not experimentally verified.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters for practice&lt;/strong&gt; — For an AI pilot, measure end-to-end throughput, review queues, maintenance effort and task transfers alongside individual time savings. Use those measures to test redeployment and workflow redesign before converting reported task-level gains into staffing reductions.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Fifty-five crowdsourced designs assessing carbon pricing support in the USA</title>
       <link>https://www.nature.com/articles/s41562-026-02629-8</link>
