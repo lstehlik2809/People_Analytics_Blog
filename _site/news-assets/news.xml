@@ -5,8 +5,24 @@
     <link>https://blog-about-people-analytics.netlify.app/news.html</link>
     <description>Recent research and writing with practical implications for people analytics.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 05 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://blog-about-people-analytics.netlify.app/news-assets/news.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Asymptotically Corrected Person-Fit Statistics for Multidimensional Constructs with Complex Structure: An illustration with Multidimensional Forced-Choice Measures</title>
+      <link>https://www.cambridge.org/core/journals/psychometrika/article/asymptotically-corrected-personfit-statistics-for-multidimensional-constructs-with-complex-structure-an-illustration-with-multidimensional-forcedchoice-measures/2D2F56B78868BCAD94990EEBE4AF6A8E</link>
+      <guid isPermaLink="true">https://www.cambridge.org/core/journals/psychometrika/article/asymptotically-corrected-personfit-statistics-for-multidimensional-constructs-with-complex-structure-an-illustration-with-multidimensional-forcedchoice-measures/2D2F56B78868BCAD94990EEBE4AF6A8E</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Peer-reviewed research</category>
+      <description>&lt;p&gt;Psychometrika · Peer-reviewed research · 2026-12-04&lt;/p&gt;&lt;p&gt;The authors extend a response-quality statistic to multidimensional forced-choice assessments, evaluating false-positive rates and detection power in two simulation studies and an empirical application. The correction improves calibration under the studied conditions, but finite-test discrepancies remain, so it does not eliminate the need to validate flagging thresholds.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters for practice&lt;/strong&gt; — When auditing forced-choice personality assessments used in selection, evaluate this corrected statistic rather than applying conventional normal cutoffs to an uncorrected person-fit score. Check threshold performance for your test design and treat flags as prompts for investigation, not automatic evidence of dishonesty.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Statistical distinguishability of psychopathology symptom network and common factor models in longitudinal data</title>
+      <link>https://www.cambridge.org/core/journals/psychometrika/article/statistical-distinguishability-of-psychopathology-symptom-network-and-common-factor-models-in-longitudinal-data/30E76EEAFDD036D0FFC5A7141BC40A3C</link>
+      <guid isPermaLink="true">https://www.cambridge.org/core/journals/psychometrika/article/statistical-distinguishability-of-psychopathology-symptom-network-and-common-factor-models-in-longitudinal-data/30E76EEAFDD036D0FFC5A7141BC40A3C</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Peer-reviewed research</category>
+      <description>&lt;p&gt;Psychometrika · Peer-reviewed research · 2026-12-04&lt;/p&gt;&lt;p&gt;This methodological study establishes conditions under which longitudinal symptom-network and common-factor models are statistically indistinguishable, supported by mathematical proofs, numerical examples, and empirical illustrations. Accompanying R functions help analysts test competing explanations rather than assuming longitudinal observations resolve model ambiguity.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters for practice&lt;/strong&gt; — When analyzing repeated employee mental-health surveys, check whether an apparent symptom-to-symptom network can also be explained by a shared latent factor before choosing intervention targets. Use the comparison as a model-diagnostic step, not as proof that either explanation is causal.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>AI-Assisted Programming and Labor Demand</title>
       <link>https://arxiv.org/abs/2611.31083</link>

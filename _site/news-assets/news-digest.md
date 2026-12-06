@@ -1,6 +1,24 @@
 # People Analytics News
 
-30-day digest through 2026-12-05 (Europe/Prague).
+30-day digest through 2026-12-06 (Europe/Prague).
+
+## 2026-12-06
+
+### [Asymptotically Corrected Person-Fit Statistics for Multidimensional Constructs with Complex Structure: An illustration with Multidimensional Forced-Choice Measures](<https://www.cambridge.org/core/journals/psychometrika/article/asymptotically-corrected-personfit-statistics-for-multidimensional-constructs-with-complex-structure-an-illustration-with-multidimensional-forcedchoice-measures/2D2F56B78868BCAD94990EEBE4AF6A8E>)
+
+Psychometrika · Peer-reviewed research · 2026-12-04
+
+The authors extend a response-quality statistic to multidimensional forced-choice assessments, evaluating false-positive rates and detection power in two simulation studies and an empirical application. The correction improves calibration under the studied conditions, but finite-test discrepancies remain, so it does not eliminate the need to validate flagging thresholds.
+
+**Why it matters for practice** — When auditing forced-choice personality assessments used in selection, evaluate this corrected statistic rather than applying conventional normal cutoffs to an uncorrected person-fit score. Check threshold performance for your test design and treat flags as prompts for investigation, not automatic evidence of dishonesty.
+
+### [Statistical distinguishability of psychopathology symptom network and common factor models in longitudinal data](<https://www.cambridge.org/core/journals/psychometrika/article/statistical-distinguishability-of-psychopathology-symptom-network-and-common-factor-models-in-longitudinal-data/30E76EEAFDD036D0FFC5A7141BC40A3C>)
+
+Psychometrika · Peer-reviewed research · 2026-12-04
+
+This methodological study establishes conditions under which longitudinal symptom-network and common-factor models are statistically indistinguishable, supported by mathematical proofs, numerical examples, and empirical illustrations. Accompanying R functions help analysts test competing explanations rather than assuming longitudinal observations resolve model ambiguity.
+
+**Why it matters for practice** — When analyzing repeated employee mental-health surveys, check whether an apparent symptom-to-symptom network can also be explained by a shared latent factor before choosing intervention targets. Use the comparison as a model-diagnostic step, not as proof that either explanation is causal.
 
 ## 2026-12-05
 
