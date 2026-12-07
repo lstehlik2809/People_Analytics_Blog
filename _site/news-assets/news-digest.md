@@ -1,6 +1,16 @@
 # People Analytics News
 
-30-day digest through 2026-12-06 (Europe/Prague).
+30-day digest through 2026-12-07 (Europe/Prague).
+
+## 2026-12-07
+
+### [The Story of l\_z\*: A Review and a Celebration of 25 Years of a Landmark Contribution to Person-fit Research](<https://www.cambridge.org/core/services/aop-cambridge-core/content/view/ACA2E7532C0DA69BD683D48BA63AFC77/S003331232610163Xa.pdf/story_of_mathbflz_a_review_and_a_celebration_of_25_years_of_a_landmark_contribution_to_personfit_research.pdf>)
+
+Psychometrika · Peer-reviewed research · 2026-12-02
+
+This review compares person-fit statistics using published simulation evidence and a credentialing dataset of 1,644 examinees, including 48 flagged through statistical analysis and investigation. The comparisons expose detection–false-alarm trade-offs and show why a statistic targeting known item compromise can outperform general-purpose screening; the investigative flags are not independent proof of cheating.
+
+**Why it matters for practice** — When screening hiring or certification assessments for unusual response patterns, check item-response model fit and compare detection rates and false alarms before choosing a statistic or cutoff. If compromised items are known, evaluate a targeted item-preknowledge statistic rather than relying only on a general person-fit flag, and investigate flags before taking adverse action.
 
 ## 2026-12-06
 
