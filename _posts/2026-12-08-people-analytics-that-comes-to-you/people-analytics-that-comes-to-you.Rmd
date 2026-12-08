@@ -1,7 +1,7 @@
 ---
 title: "People Analytics that comes to you"
 description: |-
-  I built a simulator to see how an AI agent could turn team data into timely nudges for managers.
+  You’re managing a fictional team for a quarter. An AI agent sends you five briefs. Which ones would you act on?
 preview: ./manager_agent_email_screenshot.png
 author:
   - name: Luděk Stehlík
@@ -42,10 +42,10 @@ The briefs can come to your inbox, one a day or one every ~20 minutes, or you ca
 <img src="./manager_agent_email_screenshot.png" alt="The Week 1 manager brief as it appears in the inbox, with the agent's icon in the corner." style="width: 100%;">
 </figure>
 
-Give it a try here 👉 <https://manageragent.org>
+Give it a try here 👉 [https://manageragent.org](https://manageragent.org){target="_blank" rel="noopener"}
 
 ⚠️ It's a demo. The company, the people and the storyline are made up, and the briefs are computed from simulated data. I also kept a few lines I wouldn't cross with real data either: no reading private messages, no flight-risk scores, no tracking of individual after-hours activity or sick days, no survey details that could point to individuals, and nothing goes to anyone without your approval.
 
 If you've already built something like this at scale, I'd love to hear what it changed (and what it didn't). If not, which data source would you start with, and which nudge would annoy you more than help? 😉
 
-P.S. 💡 Trying it from a work computer? Some company networks block new websites like this one. If signing up fails, pick the no-email option, which still shows each brief just as it would look in your inbox, or open the site on your phone.
+P.S. Some company networks block new websites like this one. If signing up fails, pick the no-email option, which still shows each brief just as it would look in your inbox, or open the site on your phone.
