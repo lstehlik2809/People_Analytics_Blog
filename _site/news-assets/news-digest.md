@@ -1,6 +1,16 @@
 # People Analytics News
 
-30-day digest through 2026-12-07 (Europe/Prague).
+30-day digest through 2026-12-08 (Europe/Prague).
+
+## 2026-12-08
+
+### [Joint association of concurrent changes in presenteeism and work engagement with change in firm-level operating income per employee: a two-wave ecological panel analysis of Japanese companies](<https://academic.oup.com/joh/advance-article/doi/10.1093/joccuh/uiag074/9176328>)
+
+Journal of Occupational Health · Peer-reviewed research · 2026-12-02
+
+A two-wave analysis linked workforce indicators with financial data for 92 Japanese companies, finding that improved presenteeism-related productivity was associated with improved operating income per employee when engagement also improved. Robust regression and sensitivity analyses make the interaction worth examining, although some sensitivity intervals included zero and the design cannot establish causality.
+
+**Why it matters for practice** — When evaluating health and engagement programs, examine changes in both indicators together rather than assigning each a separate financial return. Treat the interaction as a hypothesis to validate locally, not as an ROI formula or evidence about individual employees.
 
 ## 2026-12-07
 
