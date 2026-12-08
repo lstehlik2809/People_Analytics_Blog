@@ -7,7 +7,23 @@
     <description>Exploring People Analytics topics 
 </description>
     <generator>Distill</generator>
-    <lastBuildDate>Thu, 03 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>People Analytics that comes to you</title>
+      <dc:creator>Luděk Stehlík</dc:creator>
+      <link>https://blog-about-people-analytics.netlify.app/posts/2026-12-08-people-analytics-that-comes-to-you</link>
+      <description>I built a simulator to see how an AI agent could turn team data into timely nudges for managers.</description>
+      <category>web apps</category>
+      <category>people analytics practice</category>
+      <category>agentic ai</category>
+      <category>people management</category>
+      <category>employee experience</category>
+      <category>evidence-based management</category>
+      <category>human-ai interaction</category>
+      <guid>https://blog-about-people-analytics.netlify.app/posts/2026-12-08-people-analytics-that-comes-to-you</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <media:content url="https://blog-about-people-analytics.netlify.app/posts/2026-12-08-people-analytics-that-comes-to-you/./manager_agent_email_screenshot.png" medium="image" type="image/png" width="2160" height="2700"/>
+    </item>
     <item>
       <title>Most HR dashboards shouldn't be built.</title>
       <dc:creator>Luděk Stehlík</dc:creator>
