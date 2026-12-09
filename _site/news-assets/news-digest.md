@@ -1,6 +1,40 @@
 # People Analytics News
 
-30-day digest through 2026-12-08 (Europe/Prague).
+30-day digest through 2026-12-09 (Europe/Prague).
+
+## 2026-12-09
+
+### [Work-life balance disclosure in sustainability reporting: evidence from European companies, 2019–2024](<https://link.springer.com/article/10.1007/s44282-026-00703-0>)
+
+Discover Global Society · Peer-reviewed research · 2026-12-03
+
+Analysis of 893 reports from 150 European listed companies found that the substantial 2023–2024 increase in work-life balance disclosure disappeared after normalization for report length. Manual keyword checks, matched-firm comparisons and multiplicity-adjusted sensitivity tests make this useful evidence about measurement, not proof of improved working conditions or a regulatory effect.
+
+**Why it matters for practice** — When benchmarking workforce disclosures, normalize text counts by document length and separate policy narratives from coverage, uptake and outcome indicators. More mentions should not automatically improve an employer’s work-life balance score.
+
+### [Work-related psychosocial functioning in SME leaders: a randomized controlled trial of the KMU-GO stress management training](<https://link.springer.com/article/10.1186/s12889-026-30395-9>)
+
+BMC Public Health · Peer-reviewed research · 2026-12-08
+
+A randomized waitlist-controlled trial involving 173 SME leaders found improved occupational self-efficacy and reduced overcommitment at 12 months, but no significant effect on perceived effort. Repeated assessments distinguish outcome trajectories, although these secondary self-report analyses were not adjusted for multiple testing.
+
+**Why it matters for practice** — When evaluating leadership stress training, measure coping resources, overcommitment and work demands separately, with follow-up beyond six months. Do not interpret improvements in coping as evidence that workload has fallen or employee outcomes have improved.
+
+### [Navigating Diabetes at Work: A Qualitative Exploration of Workers’ Journeys](<https://link.springer.com/article/10.1007/s41542-026-00285-y>)
+
+Occupational Health Science · Peer-reviewed research · 2026-12-01
+
+Interviews with 26 US blue-collar and service workers with type 2 diabetes identified break flexibility and predictability as resources distinct from general autonomy or flexible scheduling. Preregistered procedures, iterative coding and an intercoder agreement check support using the findings to develop questions, not estimate prevalence or intervention effects.
+
+**Why it matters for practice** — When assessing health-supportive work design, ask whether workers can take timely, predictable breaks and obtain trained backup coverage, rather than relying only on broad flexibility questions. Use confidential interviews to identify barriers before piloting scheduling or staffing changes.
+
+### [Effects of a workplace exercise program combined with ergonomic intervention on upper limb function and symptoms in university hospital workers: a randomized controlled trial](<https://link.springer.com/article/10.1186/s12891-026-10747-7>)
+
+BMC Musculoskeletal Disorders · Peer-reviewed research · 2026-12-03
+
+An assessor-blinded randomized trial of 85 hospital workers compared ergonomic guidance alone with guidance plus supervised workplace exercise over 12 weeks, finding lower pain and better self-reported upper-limb function in the exercise group. Work ability did not differ between groups, and higher intervention-group attrition limits confidence.
+
+**Why it matters for practice** — When piloting occupational-health programs for symptomatic workers, distinguish symptom relief and functional improvement from work ability or productivity gains. Track participation and differential dropout alongside outcomes before deciding whether to scale supervised exercise beyond ergonomic guidance.
 
 ## 2026-12-08
 

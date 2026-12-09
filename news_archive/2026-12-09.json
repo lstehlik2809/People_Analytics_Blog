@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-09",
+  "entries": [
+    {
+      "title": "Work-life balance disclosure in sustainability reporting: evidence from European companies, 2019–2024",
+      "source": "Discover Global Society",
+      "summary": "Analysis of 893 reports from 150 European listed companies found that the substantial 2023–2024 increase in work-life balance disclosure disappeared after normalization for report length. Manual keyword checks, matched-firm comparisons and multiplicity-adjusted sensitivity tests make this useful evidence about measurement, not proof of improved working conditions or a regulatory effect.",
+      "why_it_matters": "When benchmarking workforce disclosures, normalize text counts by document length and separate policy narratives from coverage, uptake and outcome indicators. More mentions should not automatically improve an employer’s work-life balance score.",
+      "url": "https://link.springer.com/article/10.1007/s44282-026-00703-0",
+      "published_date": "2026-12-03",
+      "source_type": "Peer-reviewed research",
+      "doi": "10.1007/s44282-026-00703-0"
+    },
+    {
+      "title": "Work-related psychosocial functioning in SME leaders: a randomized controlled trial of the KMU-GO stress management training",
+      "source": "BMC Public Health",
+      "summary": "A randomized waitlist-controlled trial involving 173 SME leaders found improved occupational self-efficacy and reduced overcommitment at 12 months, but no significant effect on perceived effort. Repeated assessments distinguish outcome trajectories, although these secondary self-report analyses were not adjusted for multiple testing.",
+      "why_it_matters": "When evaluating leadership stress training, measure coping resources, overcommitment and work demands separately, with follow-up beyond six months. Do not interpret improvements in coping as evidence that workload has fallen or employee outcomes have improved.",
+      "url": "https://link.springer.com/article/10.1186/s12889-026-30395-9",
+      "published_date": "2026-12-08",
+      "source_type": "Peer-reviewed research",
+      "doi": "10.1186/s12889-026-30395-9"
+    },
+    {
+      "title": "Navigating Diabetes at Work: A Qualitative Exploration of Workers’ Journeys",
+      "source": "Occupational Health Science",
+      "summary": "Interviews with 26 US blue-collar and service workers with type 2 diabetes identified break flexibility and predictability as resources distinct from general autonomy or flexible scheduling. Preregistered procedures, iterative coding and an intercoder agreement check support using the findings to develop questions, not estimate prevalence or intervention effects.",
+      "why_it_matters": "When assessing health-supportive work design, ask whether workers can take timely, predictable breaks and obtain trained backup coverage, rather than relying only on broad flexibility questions. Use confidential interviews to identify barriers before piloting scheduling or staffing changes.",
+      "url": "https://link.springer.com/article/10.1007/s41542-026-00285-y",
+      "published_date": "2026-12-01",
+      "source_type": "Peer-reviewed research",
+      "doi": "10.1007/s41542-026-00285-y"
+    },
+    {
+      "title": "Effects of a workplace exercise program combined with ergonomic intervention on upper limb function and symptoms in university hospital workers: a randomized controlled trial",
+      "source": "BMC Musculoskeletal Disorders",
+      "summary": "An assessor-blinded randomized trial of 85 hospital workers compared ergonomic guidance alone with guidance plus supervised workplace exercise over 12 weeks, finding lower pain and better self-reported upper-limb function in the exercise group. Work ability did not differ between groups, and higher intervention-group attrition limits confidence.",
+      "why_it_matters": "When piloting occupational-health programs for symptomatic workers, distinguish symptom relief and functional improvement from work ability or productivity gains. Track participation and differential dropout alongside outcomes before deciding whether to scale supervised exercise beyond ergonomic guidance.",
+      "url": "https://link.springer.com/article/10.1186/s12891-026-10747-7",
+      "published_date": "2026-12-03",
+      "source_type": "Peer-reviewed research",
+      "doi": "10.1186/s12891-026-10747-7"
+    }
+  ]
+}
