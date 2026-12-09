@@ -57,6 +57,19 @@ class ResponseTests(unittest.TestCase):
         self.assertEqual(payload["text"]["format"]["schema"]["properties"]["entries"]["maxItems"], 5)
         self.assertEqual(json.loads(payload["input"])["earliest_publication_date"], "2026-10-30")
 
+    def test_request_lists_recent_prior_items_with_urls_and_dois(self):
+        recent = TODAY - timedelta(days=29)
+        expired = TODAY - timedelta(days=30)
+        archive = {}
+        archive[expired] = news.validate_entries([entry("Expired item", published=expired)], expired)
+        archive[recent] = news.validate_entries([entry("Recent item", doi="10.1000/ABC", published=recent)], recent)
+        archive[TODAY] = news.validate_entries([entry("Today item")], TODAY)
+        prior = json.loads(news.request_payload(TODAY, archive)["input"])["previously_featured_items"]
+        self.assertEqual(prior, [
+            {"title": "Recent item", "url": "https://journal.example/recent-item", "doi": "10.1000/abc"},
+            {"title": "Today item", "url": "https://journal.example/today-item", "doi": None},
+        ])
+
     def test_accepts_consulted_and_cited_sources_omitting_ungrounded_candidates(self):
         first = entry("Study A", url="https://Journal.example/one?utm_source=news&paper=7#abstract")
         second = entry("Study B")
@@ -170,8 +183,10 @@ class PublicationTests(unittest.TestCase):
         (directory / f"{day}.json").write_text(json.dumps({"date": str(day), "entries": entries}), encoding="utf-8")
 
     def collect(self, *, render_only=False):
-        with redirect_stdout(io.StringIO()):
+        errors = io.StringIO()
+        with redirect_stdout(io.StringIO()), redirect_stderr(errors):
             news.run(self.root, TODAY, render_only)
+        return errors.getvalue()
 
     def snapshot(self):
         return {path.relative_to(self.root): path.read_bytes() for path in self.root.rglob("*") if path.is_file()}
@@ -193,13 +208,67 @@ class PublicationTests(unittest.TestCase):
         # Run a second day with an exact same-day URL duplication independently of the historical keys.
         raw = response(candidates, sources=[item["url"] for item in candidates])
         with patch.object(news, "request_news", return_value=raw):
-            self.collect()
+            errors = self.collect()
         path = self.root / "news_archive" / f"{TODAY}.json"
         saved = json.loads(path.read_text(encoding="utf-8"))["entries"]
         self.assertEqual([item["title"] for item in saved], ["Most relevant", "Newer research"])
+        self.assertIn("Skipped 3 previously featured or repeated items.", errors)
         duplicate = entry("Different headline", url="https://journal.example/newer-research#abstract")
-        validated = news.validate_entries([candidates[4], duplicate], TODAY)
-        self.assertEqual([item["title"] for item in news.deduplicate(validated, {})], ["Newer research"])
+        validated = news.validate_entries([candidates[-1], duplicate], TODAY)
+        with redirect_stderr(io.StringIO()):
+            kept = news.deduplicate(validated, {})
+        self.assertEqual([item["title"] for item in kept], ["Newer research"])
+
+    def test_similar_titles_match_retitled_versions_of_the_same_work(self):
+        pairs = [
+            ("Remote work and productivity: a meta-analysis", "Remote Work and Employee Productivity: A Meta-Analysis"),
+            ("Algorithmic hiring audits reveal persistent age bias",
+             "Algorithmic hiring audits reveal persistent age bias: Evidence from three field experiments"),
+            ("The effects of pay transparency on gender wage gaps", "The effect of pay transparency on the gender wage gap"),
+            ("Manager one-on-one meetings and employee engagement",
+             "Manager One-on-One Meetings and Employee Engagement: A Longitudinal Field Study in Retail"),
+        ]
+        for first, second in pairs:
+            with self.subTest(first=first):
+                self.assertTrue(news.similar_titles(news.title_words(first), news.title_words(second)))
+
+    def test_similar_titles_keep_distinct_work_on_the_same_topic(self):
+        pairs = [
+            ("Algorithmic management and worker wellbeing", "Algorithmic management and worker turnover"),
+            ("Working with AI", "Working with AI agents in hybrid software teams: a field experiment"),
+            ("Pay transparency and the gender pay gap", "Pay transparency and the gender pay gap: evidence from Denmark"),
+            ("Meta-analysis with JASP, Part I: Classical approaches", "Meta-analysis with JASP, Part II: Bayesian approaches"),
+            ("The Rise of Agents and the Labor Market", "Digital inclusion and labor market performance"),
+            ("", "Untitled"),
+        ]
+        for first, second in pairs:
+            with self.subTest(first=first):
+                self.assertFalse(news.similar_titles(news.title_words(first), news.title_words(second)))
+
+    def test_same_day_retitled_duplicates_keep_the_first_ranked_item(self):
+        first = entry("Remote work and productivity: a meta-analysis")
+        second = entry("Remote Work and Employee Productivity: A Meta-Analysis", url="https://other.example/paper")
+        third = entry("Unrelated onboarding study")
+        with redirect_stderr(io.StringIO()) as errors:
+            kept = news.deduplicate(news.validate_entries([first, second, third], TODAY), {})
+        self.assertEqual([item["title"] for item in kept], [first["title"], third["title"]])
+        self.assertEqual(errors.getvalue(), "Skipped 1 previously featured or repeated items.\n")
+        with redirect_stderr(io.StringIO()) as errors:
+            news.deduplicate(news.validate_entries([third], TODAY), {})
+        self.assertEqual(errors.getvalue(), "")
+
+    def test_retitled_published_version_of_an_old_preprint_is_skipped(self):
+        old = TODAY - timedelta(days=90)
+        self.save_day(old, [entry("Pay transparency and the gender pay gap in job postings", published=old)])
+        published = entry("Pay Transparency and the Gender Pay Gap in Job Postings: Evidence from Austria",
+                          url="https://published.example/pay-transparency", doi="10.1000/new")
+        fresh = entry("Onboarding speed and first-year retention")
+        raw = response([published, fresh], sources=[published["url"], fresh["url"]])
+        with patch.object(news, "request_news", return_value=raw):
+            errors = self.collect()
+        saved = json.loads((self.root / "news_archive" / f"{TODAY}.json").read_text(encoding="utf-8"))["entries"]
+        self.assertEqual([item["title"] for item in saved], [fresh["title"]])
+        self.assertEqual(errors, "Skipped 1 previously featured or repeated items.\n")
 
     def test_rolling_window_and_parity_across_all_six_public_files(self):
         last_included = date(2026, 10, 14)
