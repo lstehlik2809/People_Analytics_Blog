@@ -36,6 +36,15 @@ INVALID_TEXT = re.compile(r"[\x00-\x1f\x7f-\x9f\ud800-\udfff\ufffe\uffff]")
 DOMAIN_LABEL = re.compile(r"[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?")
 DOI = re.compile(r"10\.\d{4,9}/\S+", re.ASCII)
 TRAILING_SOURCE_CITATION = re.compile(r"(?:^| )\(\[[^\[\]]+\]\((\S+)\)\)\Z")
+TITLE_WORD = re.compile(r"[^\W_]+")
+TITLE_STOPWORDS = frozenset(
+    "a an and are as at be by can do does for from how in into is it its of on or than that the their this to "
+    "vs what when where which who why with".split()
+)
+# Conservative thresholds: a missed near-duplicate repeats an item, but a false match silently drops a new one.
+TITLE_JACCARD = 0.8
+TITLE_CONTAINMENT = 0.9
+TITLE_CONTAINMENT_MIN_WORDS = 5
 ENTRY_PROPERTIES = {
     **{field: {"type": "string"} for field in TEXT_LIMITS},
     "url": {"type": "string"},
@@ -175,21 +184,51 @@ def entry_keys(entry):
         yield "doi", url.path[1:].casefold()
 
 
+def title_words(title):
+    words = set()
+    for word in TITLE_WORD.findall(unicodedata.normalize("NFKC", title).casefold()):
+        if word in TITLE_STOPWORDS:
+            continue
+        if len(word) > 3 and word.endswith("s") and not word.endswith("ss"):
+            word = word[:-1]
+        words.add(word)
+    return frozenset(words)
+
+
+def similar_titles(first, second):
+    """Match reworded titles, such as a preprint published with an added or dropped subtitle."""
+    shared = len(first & second)
+    if not shared:
+        return False
+    smaller = min(len(first), len(second))
+    return (
+        shared / len(first | second) >= TITLE_JACCARD
+        or (smaller >= TITLE_CONTAINMENT_MIN_WORDS and shared / smaller >= TITLE_CONTAINMENT)
+    )
+
+
 def deduplicate(entries, archive):
-    seen = {key for day in archive.values() for entry in day for key in entry_keys(entry)}
+    previous = [entry for day in archive.values() for entry in day]
+    seen = {key for entry in previous for key in entry_keys(entry)}
+    seen_titles = [title_words(entry["title"]) for entry in previous]
     selected = []
     for entry in entries:
         keys = set(entry_keys(entry))
-        if seen.isdisjoint(keys):
+        words = title_words(entry["title"])
+        if seen.isdisjoint(keys) and not any(similar_titles(words, other) for other in seen_titles):
             selected.append(entry)
         seen.update(keys)
+        seen_titles.append(words)
+    if len(selected) < len(entries):
+        print(f"Skipped {len(entries) - len(selected)} previously featured or repeated items.", file=sys.stderr)
     return selected
 
 
 def request_payload(day, archive):
     recent = window_start(day, PUBLIC_DAYS)
-    prior_titles = [
-        entry["title"] for archive_day, entries in sorted(archive.items())
+    prior_items = [
+        {"title": entry["title"], "url": entry["url"], "doi": entry["doi"]}
+        for archive_day, entries in sorted(archive.items())
         if recent <= archive_day <= day for entry in entries
     ]
     return {
@@ -201,7 +240,7 @@ def request_payload(day, archive):
         "input": json.dumps({
             "collection_date": day.isoformat(),
             "earliest_publication_date": window_start(day, RECENT_DAYS).isoformat(),
-            "previously_featured_titles": prior_titles,
+            "previously_featured_items": prior_items,
         }, ensure_ascii=False),
         "tools": [{"type": "web_search"}],
         "tool_choice": "required",
