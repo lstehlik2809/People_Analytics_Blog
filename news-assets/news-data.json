@@ -1,6 +1,41 @@
 {
-  "as_of": "2026-12-09",
+  "as_of": "2026-12-10",
   "days": [
+    {
+      "date": "2026-12-10",
+      "entries": [
+        {
+          "title": "Resume optimization with large language models disrupts candidate rankings in recruitment",
+          "source": "arXiv",
+          "summary": "Across eight occupations, three language models and four prompting strategies, simulated resume rewriting substantially changed similarity-based shortlists, even after unsupported content was corrected or removed. The grounding comparison makes this preprint useful for screening audits, but ranking instability alone does not establish worse or less fair hiring.",
+          "why_it_matters": "When validating resume-screening tools, compare shortlist membership before and after fact-preserving AI rewriting, rather than checking only average match scores or fabricated claims. Test this on the actual screening system: the study used semantic similarity rather than recruiter judgments or hiring outcomes.",
+          "url": "https://arxiv.org/abs/2612.05930",
+          "published_date": "2026-12-03",
+          "source_type": "Preprint",
+          "doi": "10.48550/arxiv.2612.05930"
+        },
+        {
+          "title": "Tele-Yoga and Psychosocial Education for Stress and Work–Life Balance in Remote IT Professionals During the COVID-19 Pandemic: A Randomized Controlled Trial",
+          "source": "Stress and Health",
+          "summary": "A 12-week randomized trial with 150 remote IT professionals found lower perceived stress with tele-yoga plus psychosocial education than with education alone, but no statistically significant sleep-quality difference. An active comparator, intention-to-treat analysis and directionally consistent adherence sensitivity analysis strengthen the evidence, although the pandemic setting limits generalization.",
+          "why_it_matters": "For remote-worker well-being pilots, evaluate whether adding a voluntary activity component improves outcomes beyond education alone. Measure stress and sleep separately, and replicate locally before scaling rather than assuming improvements across all well-being outcomes.",
+          "url": "https://onlinelibrary.wiley.com/doi/10.1002/smi.70245?af=R",
+          "published_date": "2026-11-27",
+          "source_type": "Peer-reviewed research",
+          "doi": "10.1002/smi.70245"
+        },
+        {
+          "title": "Platform communication overload and employee voice withdrawal: psychological detachment and perceived managerial responsiveness in digitally managed work",
+          "source": "Frontiers in Psychology",
+          "summary": "Three survey waves in Chinese internet SMEs linked communication overload with later recovery difficulties and self-reported reluctance to speak up. Baseline-adjusted analyses of 618 retained employees and attrition-weighting checks support prospective associations, but self-reports and ambiguous ordering of the recovery measures prevent causal conclusions.",
+          "why_it_matters": "When investigating declining employee voice in digitally intensive teams, measure perceived communication overload, after-hours intrusion and detachment alongside speaking-up outcomes. Use repeated measurements and baseline adjustment to identify patterns for intervention testing, not to conclude that messaging demands caused withdrawal.",
+          "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.2005381/full",
+          "published_date": "2026-11-30",
+          "source_type": "Peer-reviewed research",
+          "doi": "10.3389/fpsyg.2026.2005381"
+        }
+      ]
+    },
     {
       "date": "2026-12-09",
       "entries": [

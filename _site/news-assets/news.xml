@@ -5,8 +5,32 @@
     <link>https://blog-about-people-analytics.netlify.app/news.html</link>
     <description>Recent research and writing with practical implications for people analytics.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 09 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://blog-about-people-analytics.netlify.app/news-assets/news.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Resume optimization with large language models disrupts candidate rankings in recruitment</title>
+      <link>https://arxiv.org/abs/2612.05930</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.05930</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Preprint</category>
+      <description>&lt;p&gt;arXiv · Preprint · 2026-12-03&lt;/p&gt;&lt;p&gt;Across eight occupations, three language models and four prompting strategies, simulated resume rewriting substantially changed similarity-based shortlists, even after unsupported content was corrected or removed. The grounding comparison makes this preprint useful for screening audits, but ranking instability alone does not establish worse or less fair hiring.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters for practice&lt;/strong&gt; — When validating resume-screening tools, compare shortlist membership before and after fact-preserving AI rewriting, rather than checking only average match scores or fabricated claims. Test this on the actual screening system: the study used semantic similarity rather than recruiter judgments or hiring outcomes.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Tele-Yoga and Psychosocial Education for Stress and Work–Life Balance in Remote IT Professionals During the COVID-19 Pandemic: A Randomized Controlled Trial</title>
+      <link>https://onlinelibrary.wiley.com/doi/10.1002/smi.70245?af=R</link>
+      <guid isPermaLink="true">https://onlinelibrary.wiley.com/doi/10.1002/smi.70245?af=R</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Peer-reviewed research</category>
+      <description>&lt;p&gt;Stress and Health · Peer-reviewed research · 2026-11-27&lt;/p&gt;&lt;p&gt;A 12-week randomized trial with 150 remote IT professionals found lower perceived stress with tele-yoga plus psychosocial education than with education alone, but no statistically significant sleep-quality difference. An active comparator, intention-to-treat analysis and directionally consistent adherence sensitivity analysis strengthen the evidence, although the pandemic setting limits generalization.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters for practice&lt;/strong&gt; — For remote-worker well-being pilots, evaluate whether adding a voluntary activity component improves outcomes beyond education alone. Measure stress and sleep separately, and replicate locally before scaling rather than assuming improvements across all well-being outcomes.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Platform communication overload and employee voice withdrawal: psychological detachment and perceived managerial responsiveness in digitally managed work</title>
+      <link>https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.2005381/full</link>
+      <guid isPermaLink="true">https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.2005381/full</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Peer-reviewed research</category>
+      <description>&lt;p&gt;Frontiers in Psychology · Peer-reviewed research · 2026-11-30&lt;/p&gt;&lt;p&gt;Three survey waves in Chinese internet SMEs linked communication overload with later recovery difficulties and self-reported reluctance to speak up. Baseline-adjusted analyses of 618 retained employees and attrition-weighting checks support prospective associations, but self-reports and ambiguous ordering of the recovery measures prevent causal conclusions.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters for practice&lt;/strong&gt; — When investigating declining employee voice in digitally intensive teams, measure perceived communication overload, after-hours intrusion and detachment alongside speaking-up outcomes. Use repeated measurements and baseline adjustment to identify patterns for intervention testing, not to conclude that messaging demands caused withdrawal.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Work-life balance disclosure in sustainability reporting: evidence from European companies, 2019–2024</title>
       <link>https://link.springer.com/article/10.1007/s44282-026-00703-0</link>

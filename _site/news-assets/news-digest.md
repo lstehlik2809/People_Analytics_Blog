@@ -1,6 +1,32 @@
 # People Analytics News
 
-30-day digest through 2026-12-09 (Europe/Prague).
+30-day digest through 2026-12-10 (Europe/Prague).
+
+## 2026-12-10
+
+### [Resume optimization with large language models disrupts candidate rankings in recruitment](<https://arxiv.org/abs/2612.05930>)
+
+arXiv · Preprint · 2026-12-03
+
+Across eight occupations, three language models and four prompting strategies, simulated resume rewriting substantially changed similarity-based shortlists, even after unsupported content was corrected or removed. The grounding comparison makes this preprint useful for screening audits, but ranking instability alone does not establish worse or less fair hiring.
+
+**Why it matters for practice** — When validating resume-screening tools, compare shortlist membership before and after fact-preserving AI rewriting, rather than checking only average match scores or fabricated claims. Test this on the actual screening system: the study used semantic similarity rather than recruiter judgments or hiring outcomes.
+
+### [Tele-Yoga and Psychosocial Education for Stress and Work–Life Balance in Remote IT Professionals During the COVID-19 Pandemic: A Randomized Controlled Trial](<https://onlinelibrary.wiley.com/doi/10.1002/smi.70245?af=R>)
+
+Stress and Health · Peer-reviewed research · 2026-11-27
+
+A 12-week randomized trial with 150 remote IT professionals found lower perceived stress with tele-yoga plus psychosocial education than with education alone, but no statistically significant sleep-quality difference. An active comparator, intention-to-treat analysis and directionally consistent adherence sensitivity analysis strengthen the evidence, although the pandemic setting limits generalization.
+
+**Why it matters for practice** — For remote-worker well-being pilots, evaluate whether adding a voluntary activity component improves outcomes beyond education alone. Measure stress and sleep separately, and replicate locally before scaling rather than assuming improvements across all well-being outcomes.
+
+### [Platform communication overload and employee voice withdrawal: psychological detachment and perceived managerial responsiveness in digitally managed work](<https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.2005381/full>)
+
+Frontiers in Psychology · Peer-reviewed research · 2026-11-30
+
+Three survey waves in Chinese internet SMEs linked communication overload with later recovery difficulties and self-reported reluctance to speak up. Baseline-adjusted analyses of 618 retained employees and attrition-weighting checks support prospective associations, but self-reports and ambiguous ordering of the recovery measures prevent causal conclusions.
+
+**Why it matters for practice** — When investigating declining employee voice in digitally intensive teams, measure perceived communication overload, after-hours intrusion and detachment alongside speaking-up outcomes. Use repeated measurements and baseline adjustment to identify patterns for intervention testing, not to conclude that messaging demands caused withdrawal.
 
 ## 2026-12-09
 
