@@ -1,0 +1,44 @@
+{
+  "name": "hierarchical",
+  "numpyro_version": "0.22.0",
+  "jax_version": "0.12.1",
+  "seed": 20261210,
+  "chains": 4,
+  "warmup_per_chain": 1000,
+  "draws_per_chain": 1000,
+  "elapsed_seconds": 207.41461603200014,
+  "global_parameters": {
+    "max_rhat": 1.0055412085956572,
+    "min_ess_bulk": 485.33651913808234,
+    "min_ess_tail": 1063.7638821213623
+  },
+  "random_effects": {
+    "z_creator": {
+      "max_rhat": 1.0056746740897424,
+      "min_ess_bulk": 3237.347815704485,
+      "min_ess_tail": 2327.2898491766146,
+      "rhat_over_1_01": 0
+    },
+    "z_ad": {
+      "max_rhat": 1.0082460279802168,
+      "min_ess_bulk": 5966.01161305161,
+      "min_ess_tail": 1944.308018538349,
+      "rhat_over_1_01": 0
+    },
+    "z_rater": {
+      "max_rhat": 1.0063008310966193,
+      "min_ess_bulk": 4123.228472771514,
+      "min_ess_tail": 2067.9992846157834,
+      "rhat_over_1_01": 0
+    }
+  },
+  "divergences": 0,
+  "tree_depth_limit_events": 0,
+  "mean_accept_prob": 0.9259177127008319,
+  "energy_bfmi_by_chain": [
+    0.626490290553301,
+    0.6693218674178117,
+    0.6165814933402608,
+    0.5898838102497262
+  ]
+}

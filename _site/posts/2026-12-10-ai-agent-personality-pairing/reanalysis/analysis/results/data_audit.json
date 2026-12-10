@@ -1,0 +1,66 @@
+{
+  "all_participants": 1258,
+  "complete_trait_participants": 1250,
+  "submitted_ads": 7537,
+  "rated_ads": 7266,
+  "unrated_submissions": 271,
+  "all_rating_rows": 30126,
+  "eligible_rating_rows": 29925,
+  "eligible_creators": 1215,
+  "eligible_ads": 7219,
+  "eligible_raters": 1168,
+  "excluded_rating_rows": 201,
+  "participants_without_eligible_rated_output": 43,
+  "duplicate_rater_ad_pairs": 0,
+  "human_mean": {
+    "openness": 0.7123456790123457,
+    "conscientiousness": 0.7876543209876543,
+    "extraversion": 0.5521457965902411,
+    "agreeableness": 0.7036449147560258,
+    "neuroticism": 0.49782480893591996
+  },
+  "human_sd": {
+    "openness": 0.19268320765098743,
+    "conscientiousness": 0.16233044637764896,
+    "extraversion": 0.2030622976247251,
+    "agreeableness": 0.18670054452101933,
+    "neuroticism": 0.21957343243066796
+  },
+  "composite_mean": 4.354140907825118,
+  "composite_sd": 1.4708793272927552,
+  "rounded_counts": {
+    "1": 930,
+    "2": 2710,
+    "3": 5254,
+    "4": 6570,
+    "5": 6848,
+    "6": 5793,
+    "7": 1820
+  },
+  "ratings_per_ad": {
+    "count": 7219.0,
+    "mean": 4.145310984900956,
+    "std": 1.0553121227773645,
+    "min": 1.0,
+    "25%": 4.0,
+    "50%": 4.0,
+    "75%": 5.0,
+    "max": 9.0
+  },
+  "ads_per_creator": {
+    "count": 1215.0,
+    "mean": 5.94156378600823,
+    "std": 5.266290410336495,
+    "min": 1.0,
+    "25%": 3.0,
+    "50%": 5.0,
+    "75%": 8.0,
+    "max": 78.0
+  },
+  "provenance": {
+    "osf": "https://osf.io/qr5ae/",
+    "download": "https://osf.io/download/cyh46/",
+    "archive_sha256": "75c2928eca3781c2c99ff5eb6f62f1237f49436ed4cf56db63eb040f80447576",
+    "original_code_commit": "5031eea6ddb4aa5dc070a7e6b06c86b8bba82c23"
+  }
+}

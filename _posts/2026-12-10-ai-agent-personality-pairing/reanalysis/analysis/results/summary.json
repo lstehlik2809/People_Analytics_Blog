@@ -1,0 +1,91 @@
+{
+  "primary_intervals_including_zero": 25,
+  "diffuse_intervals_including_zero": 24,
+  "tau_median": 0.010400848485885097,
+  "tau_95_interval": [
+    0.0004937512191282229,
+    0.03626008341223564
+  ],
+  "headline_marginal_contrasts": [
+    {
+      "model": "primary",
+      "human": "extraversion",
+      "ai": "conscientiousness",
+      "median": -0.0007782628674970482,
+      "mean": -0.002461289168560992,
+      "lower": -0.02277602648159883,
+      "upper": 0.012047487337972717,
+      "prob_negative": 0.601
+    },
+    {
+      "model": "primary",
+      "human": "conscientiousness",
+      "ai": "agreeableness",
+      "median": -0.0007230081233100538,
+      "mean": -0.0023006067799353357,
+      "lower": -0.023385674511405108,
+      "upper": 0.012451378201769545,
+      "prob_negative": 0.595875
+    },
+    {
+      "model": "primary",
+      "human": "neuroticism",
+      "ai": "conscientiousness",
+      "median": -0.00022888747557447964,
+      "mean": -0.0009605290692248114,
+      "lower": -0.019874050563396917,
+      "upper": 0.015457480039915912,
+      "prob_negative": 0.53825
+    },
+    {
+      "model": "diffuse",
+      "human": "extraversion",
+      "ai": "conscientiousness",
+      "median": -0.0393768036255524,
+      "mean": -0.03977308771848524,
+      "lower": -0.10020802844553396,
+      "upper": 0.021103362733543084,
+      "prob_negative": 0.90725
+    },
+    {
+      "model": "diffuse",
+      "human": "conscientiousness",
+      "ai": "agreeableness",
+      "median": -0.03745803655471103,
+      "mean": -0.03785410494953529,
+      "lower": -0.0983269920844882,
+      "upper": 0.022402745620906443,
+      "prob_negative": 0.893
+    },
+    {
+      "model": "diffuse",
+      "human": "neuroticism",
+      "ai": "conscientiousness",
+      "median": -0.032207210433985,
+      "mean": -0.03201546675300304,
+      "lower": -0.09396546479774967,
+      "upper": 0.03248612921344042,
+      "prob_negative": 0.8405
+    }
+  ],
+  "hyperprior_weight_checks": [
+    {
+      "tau_prior_scale": 0.15,
+      "importance_weight_ess": 7999.6908755983095,
+      "draws": 8000,
+      "largest_normalized_weight": 0.00012552395484097094
+    },
+    {
+      "tau_prior_scale": 0.3,
+      "importance_weight_ess": 7999.999999999998,
+      "draws": 8000,
+      "largest_normalized_weight": 0.000125
+    },
+    {
+      "tau_prior_scale": 0.6,
+      "importance_weight_ess": 7999.980189538179,
+      "draws": 8000,
+      "largest_normalized_weight": 0.00012723548296274606
+    }
+  ]
+}

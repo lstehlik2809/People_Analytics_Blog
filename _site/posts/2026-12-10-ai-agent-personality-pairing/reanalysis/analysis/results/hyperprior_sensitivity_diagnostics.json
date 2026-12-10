@@ -1,0 +1,23 @@
+{
+  "method": "Importance reweighting of same posterior draws by HalfNormal prior density ratio. Weight ESS is overlap diagnostics, not MCMC ESS; use alongside sampling ESS.",
+  "scenarios": [
+    {
+      "tau_prior_scale": 0.15,
+      "importance_weight_ess": 7999.6908755983095,
+      "draws": 8000,
+      "largest_normalized_weight": 0.00012552395484097094
+    },
+    {
+      "tau_prior_scale": 0.3,
+      "importance_weight_ess": 7999.999999999998,
+      "draws": 8000,
+      "largest_normalized_weight": 0.000125
+    },
+    {
+      "tau_prior_scale": 0.6,
+      "importance_weight_ess": 7999.980189538179,
+      "draws": 8000,
+      "largest_normalized_weight": 0.00012723548296274606
+    }
+  ]
+}

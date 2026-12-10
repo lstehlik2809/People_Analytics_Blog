@@ -1,0 +1,41 @@
+{
+  "definition": "New-group expected rounded score contrast: ([AI high-low at human +1SD]-[AI high-low at human -1SD])/2, averaging all16 other AI conditions; other human traits at creator means. Group effects integrated independently under fitted normal distributions. Illustrative model prediction, not policy value.",
+  "quadrature": [
+    {
+      "model": "primary",
+      "human": "extraversion",
+      "ai": "conscientiousness",
+      "max_abs_30_vs_50_point_difference": 8.43207654810385e-08
+    },
+    {
+      "model": "primary",
+      "human": "conscientiousness",
+      "ai": "agreeableness",
+      "max_abs_30_vs_50_point_difference": 5.364131494545177e-08
+    },
+    {
+      "model": "primary",
+      "human": "neuroticism",
+      "ai": "conscientiousness",
+      "max_abs_30_vs_50_point_difference": 9.226647268434363e-08
+    },
+    {
+      "model": "diffuse",
+      "human": "extraversion",
+      "ai": "conscientiousness",
+      "max_abs_30_vs_50_point_difference": 1.3561355505231631e-07
+    },
+    {
+      "model": "diffuse",
+      "human": "conscientiousness",
+      "ai": "agreeableness",
+      "max_abs_30_vs_50_point_difference": 1.344786766388495e-07
+    },
+    {
+      "model": "diffuse",
+      "human": "neuroticism",
+      "ai": "conscientiousness",
+      "max_abs_30_vs_50_point_difference": 1.0936716288156845e-07
+    }
+  ]
+}

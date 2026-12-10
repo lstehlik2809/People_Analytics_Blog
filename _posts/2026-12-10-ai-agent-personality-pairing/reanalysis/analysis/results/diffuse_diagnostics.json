@@ -1,0 +1,47 @@
+{
+  "name": "diffuse",
+  "numpyro_version": "0.22.0",
+  "jax_version": "0.12.1",
+  "seed": 20261212,
+  "main_prior_scale": 0.5,
+  "group_prior_scale": 0.75,
+  "interaction_prior": "Normal(0,1)",
+  "chains": 4,
+  "warmup_per_chain": 1000,
+  "draws_per_chain": 1000,
+  "elapsed_seconds": 340.2331736620001,
+  "global_parameters": {
+    "max_rhat": 1.005750834184728,
+    "min_ess_bulk": 421.10456988727077,
+    "min_ess_tail": 964.4942591372716
+  },
+  "random_effects": {
+    "z_creator": {
+      "max_rhat": 1.0063788765635664,
+      "min_ess_bulk": 3438.610056599696,
+      "min_ess_tail": 2398.000124266451,
+      "rhat_over_1_01": 0
+    },
+    "z_ad": {
+      "max_rhat": 1.0082599182793404,
+      "min_ess_bulk": 6211.727660198137,
+      "min_ess_tail": 2113.781669816899,
+      "rhat_over_1_01": 0
+    },
+    "z_rater": {
+      "max_rhat": 1.0080434952619088,
+      "min_ess_bulk": 4415.231221725247,
+      "min_ess_tail": 2189.066367599597,
+      "rhat_over_1_01": 0
+    }
+  },
+  "divergences": 0,
+  "tree_depth_limit_events": 0,
+  "mean_accept_prob": 0.9055551446855662,
+  "energy_bfmi_by_chain": [
+    0.5763585016145985,
+    0.691689690455737,
+    0.591877266297932,
+    0.6632051017456038
+  ]
+}

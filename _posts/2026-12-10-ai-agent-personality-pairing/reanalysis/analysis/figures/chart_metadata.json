@@ -1,0 +1,42 @@
+{
+  "status": "ready for final review",
+  "source_diagnostics": {
+    "primary": {
+      "draws_per_chain": 2000,
+      "max_global_rhat": 1.0087954284969558,
+      "min_global_bulk_ess": 646.6883549098077,
+      "divergences": 0,
+      "ready": true
+    },
+    "diffuse": {
+      "draws_per_chain": 1000,
+      "max_global_rhat": 1.005750834184728,
+      "min_global_bulk_ess": 421.10456988727077,
+      "divergences": 0,
+      "ready": true
+    }
+  },
+  "design": "Aligned dots and intervals preserve signed estimates and uncertainty; small multiples retain all 25 interactions. A heatmap was rejected because color alone would obscure interval width.",
+  "input_files": [
+    "results/original_ordinal.csv",
+    "results/primary_interactions.csv",
+    "results/diffuse_interactions.csv",
+    "methods_check_interactions.csv"
+  ],
+  "source_sha256": {
+    "results/original_ordinal.csv": "672e19b90400fd8945aeaa6750534b361334ff01d3a99b9e66bfc5bd3b073445",
+    "results/primary_interactions.csv": "1780daf8e24cf338bc1df5d2466ab57514595634a2be619a33e82c36c7ee37d9",
+    "results/diffuse_interactions.csv": "cb0ed6cd16fd6bfbc923b2a6964e4510e4173e2ea958859d742eb7bfcb9b5a8d",
+    "methods_check_interactions.csv": "68b4ad91289d790ea594ab3069b071a6d2ad7c5114d485c021914ae6c829a571"
+  },
+  "preview_pixels": [
+    1200,
+    630
+  ],
+  "headline_interactions_alt": "Three paper-highlighted human-trait by AI-prompt interactions, comparing original ordinal estimates with two crossed Bayesian models. The reanalysis estimates are closer to zero; uncertainty is shown, and shared shrinkage pulls estimates toward zero. Original confidence intervals and Bayesian credible intervals answer different questions.",
+  "dependence_and_weighting_alt": "Three highlighted interactions on the original rating-point scale. Creator-and-rater clustering widens the naive intervals without changing point estimates. Equal creator weighting also shifts the estimates toward zero. Intervals are pointwise and not multiplicity adjusted.",
+  "all_interactions_alt": "Five panels show all 25 human-trait by AI-prompt interactions on one scale. In the crossed model with independent priors, human conscientiousness by AI openness has a positive 95 percent interval excluding zero; the other 24 intervals include zero. All 25 intervals include zero under shared shrinkage.",
+  "primary_intervals_excluding_zero": 0,
+  "diffuse_intervals_excluding_zero": 1,
+  "limitations": "Exploratory reanalysis. Original and hierarchical ordinal coefficients are marginal and conditional, so changes cannot all be attributed to dependence correction. Negative interaction coefficients are not themselves negative total pairing effects. OLS weighting changes the estimand."
+}

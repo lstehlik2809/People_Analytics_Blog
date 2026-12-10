@@ -1,0 +1,43 @@
+{
+  "participant_rows": 1258,
+  "rated_rows_raw": 30126,
+  "eligible_rating_rows": 29925,
+  "eligible_creators": 1215,
+  "eligible_ads": 7219,
+  "eligible_raters": 1168,
+  "submitted_ads": 7537,
+  "raw_rated_ads": 7266,
+  "unrated_submissions": 271,
+  "unrated_creators": 36,
+  "missing_trait_creators_with_rated_ads": 7,
+  "dimensional_missing_counts": {
+    "text": 0,
+    "image": 0,
+    "click": 0
+  },
+  "ratings_per_ad_minimum": 1,
+  "rated_ads_with_less_than_three_ratings": 317,
+  "human_mean": {
+    "openness_human": 0.7123456790123456,
+    "conscientiousness_human": 0.7876543209876543,
+    "extraversion_human": 0.552145796590241,
+    "agreeableness_human": 0.7036449147560258,
+    "neuroticism_human": 0.49782480893591996
+  },
+  "human_sd": {
+    "openness_human": 0.19268320765098743,
+    "conscientiousness_human": 0.16233044637764896,
+    "extraversion_human": 0.2030622976247251,
+    "agreeableness_human": 0.18670054452101933,
+    "neuroticism_human": 0.21957343243066796
+  },
+  "notes": [
+    "OLS outcomes are unrounded composite means of three 1--7 ratings.",
+    "Two-way covariance clusters by creator and rater; creator subsumes ads.",
+    "All rating-OLS rows have identical point estimates; only covariance changes.",
+    "Creator-equal WLS inverse weights use eligible rating count per creator.",
+    "Creator/ad equal aggregate is weighting sensitivity only, ignoring shared raters.",
+    "All comparisons include all five human, five AI, and 25 interaction terms.",
+    "q_bh_25 is BH over all 25 interactions separately per model; 95% confidence intervals are unadjusted."
+  ]
+}
