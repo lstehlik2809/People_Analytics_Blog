@@ -7,7 +7,21 @@
     <description>Exploring People Analytics topics 
 </description>
     <generator>Distill</generator>
-    <lastBuildDate>Tue, 08 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>I asked AI if a paper was solid. Then I asked it to run the numbers.</title>
+      <dc:creator>Luděk Stehlík</dc:creator>
+      <link>https://blog-about-people-analytics.netlify.app/posts/2026-12-10-ai-agent-personality-pairing</link>
+      <description>A human–AI personality study, 29,925 ratings, and a one-off experiment in handing the follow-up to an agent.</description>
+      <category>agentic ai</category>
+      <category>human-ai interaction</category>
+      <category>personality</category>
+      <category>bayesian statistics</category>
+      <category>open science</category>
+      <guid>https://blog-about-people-analytics.netlify.app/posts/2026-12-10-ai-agent-personality-pairing</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <media:content url="https://blog-about-people-analytics.netlify.app/posts/2026-12-10-ai-agent-personality-pairing/./creator-intervals.png" medium="image" type="image/png" width="1881" height="1097"/>
+    </item>
     <item>
       <title>People Analytics that comes to you</title>
       <dc:creator>Luděk Stehlík</dc:creator>

@@ -1,0 +1,5 @@
+chain,draws,divergences,max_leapfrog_steps
+0,800,0,63
+1,800,0,63
+2,800,0,63
+3,800,0,31
