@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-12",
+  "entries": [
+    {
+      "title": "Validating the Decision Basis of LLM Resume Screeners",
+      "source": "arXiv",
+      "summary": "This preprint tests ten models across seven job postings using controlled qualification edits and name changes, with 32 repeated evaluations per input to distinguish systematic differences from scoring noise. It finds that apparently stable overall scores can conceal inconsistent weighting of qualifications; the tests do not establish overall hiring validity or legal compliance.",
+      "why_it_matters": "When evaluating an LLM resume screener, add paired tests that improve one qualification, substitute an explicitly accepted equivalent, or change only the applicant’s name. Check whether qualification effects remain consistent, rather than relying solely on candidate rankings or demographic selection-rate comparisons.",
+      "url": "https://arxiv.org/abs/2612.17139",
+      "published_date": "2026-12-10",
+      "source_type": "Preprint",
+      "doi": "10.48550/arxiv.2612.17139"
+    },
+    {
+      "title": "A Direct Method for Estimating Classification Accuracy and Consistency of Compensatory Composite Scaled Scores",
+      "source": "Journal of Educational Measurement",
+      "summary": "The paper introduces a simpler method for estimating classification accuracy and consistency when decisions use weighted composite scores from multiple tests. Simulation and empirical comparisons support computational savings without sacrificing estimation accuracy under the studied conditions; the approach relies on unidimensional item-response models.",
+      "why_it_matters": "For assessment batteries used in qualification or selection decisions, evaluate how accurately and consistently the composite assigns people to cutoff-based categories, rather than reporting score reliability alone. Consider this method when existing numerical integration makes those checks computationally burdensome and its measurement assumptions are appropriate.",
+      "url": "https://onlinelibrary.wiley.com/doi/10.1111/jedm.70076",
+      "published_date": "2026-12-03",
+      "source_type": "Peer-reviewed research",
+      "doi": "10.1111/jedm.70076"
+    },
+    {
+      "title": "Efficient nurse rostering via feasibility restoration and lexicographic optimization",
+      "source": "Annals of Operations Research",
+      "summary": "Using 16 real scheduling instances from one Korean hospital, the researchers compare methods for diagnosing incompatible constraints and generating rosters with explicitly ordered priorities. Computational comparisons and sensitivity analyses support the proposed approach in this setting, but do not demonstrate improvements in employee or patient outcomes.",
+      "why_it_matters": "When a staffing model cannot produce a feasible roster, identify conflicting groups of requirements and present specific input adjustments instead of reverting immediately to manual scheduling. Test alternative priority orders for coverage, shift patterns, fairness, and preferences, making the resulting trade-offs visible to decision-makers.",
+      "url": "https://link.springer.com/article/10.1007/s10479-026-07458-6",
+      "published_date": "2026-12-10",
+      "source_type": "Peer-reviewed research",
+      "doi": "10.1007/s10479-026-07458-6"
+    }
+  ]
+}
