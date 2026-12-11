@@ -1,6 +1,24 @@
 # People Analytics News
 
-30-day digest through 2026-12-10 (Europe/Prague).
+30-day digest through 2026-12-11 (Europe/Prague).
+
+## 2026-12-11
+
+### [A new gender gap in remote working? The role of occupational characteristics across 29 European countries](<https://link.springer.com/article/10.1007/s11205-026-03978-7>)
+
+Social Indicators Research · Peer-reviewed research · 2026-12-01
+
+Using European Labour Force Survey data from 2019 and 2024, the authors combine regression and Oaxaca–Blinder decomposition to show how occupational composition accounts for gender differences in remote-work use. The repeated cross-sectional design distinguishes compositional contributions but does not establish why individual employees receive or use flexibility.
+
+**Why it matters for practice** — When auditing remote-work participation, compare gender gaps within occupational groups and skill levels alongside the overall gap. Separate workforce composition from within-role differences before interpreting an aggregate participation gap as evidence of unequal policy implementation.
+
+### [Decomposing Responses and Response Times into Psychological Constructs and Response Style by Integrating Psychometric and Computational Modeling](<https://www.cambridge.org/core/journals/psychometrika/article/decomposing-responses-and-response-times-into-psychological-constructs-and-response-style-by-integrating-psychometric-and-computational-modeling/36D15A55E243237C1BEAA0D5A6F9D83B>)
+
+Psychometrika · Peer-reviewed research · 2026-12-09
+
+This model jointly analyzes questionnaire answers and response times to separate psychological traits from tendencies to select extreme response categories. Parameter-recovery and model-comparison simulations, plus applications to distress and Big Five questionnaires, support its measurement potential; workplace applications still require validation.
+
+**Why it matters for practice** — When validating a digital employee questionnaire with item-level timing data, compare models with and without an extreme-response-style component before treating score differences as substantive trait differences. Use this as a measurement-validation approach rather than automatically correcting employee scores or labeling respondents as careless.
 
 ## 2026-12-10
 

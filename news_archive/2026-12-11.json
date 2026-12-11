@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-11",
+  "entries": [
+    {
+      "title": "A new gender gap in remote working? The role of occupational characteristics across 29 European countries",
+      "source": "Social Indicators Research",
+      "summary": "Using European Labour Force Survey data from 2019 and 2024, the authors combine regression and Oaxaca–Blinder decomposition to show how occupational composition accounts for gender differences in remote-work use. The repeated cross-sectional design distinguishes compositional contributions but does not establish why individual employees receive or use flexibility.",
+      "why_it_matters": "When auditing remote-work participation, compare gender gaps within occupational groups and skill levels alongside the overall gap. Separate workforce composition from within-role differences before interpreting an aggregate participation gap as evidence of unequal policy implementation.",
+      "url": "https://link.springer.com/article/10.1007/s11205-026-03978-7",
+      "published_date": "2026-12-01",
+      "source_type": "Peer-reviewed research",
+      "doi": "10.1007/s11205-026-03978-7"
+    },
+    {
+      "title": "Decomposing Responses and Response Times into Psychological Constructs and Response Style by Integrating Psychometric and Computational Modeling",
+      "source": "Psychometrika",
+      "summary": "This model jointly analyzes questionnaire answers and response times to separate psychological traits from tendencies to select extreme response categories. Parameter-recovery and model-comparison simulations, plus applications to distress and Big Five questionnaires, support its measurement potential; workplace applications still require validation.",
+      "why_it_matters": "When validating a digital employee questionnaire with item-level timing data, compare models with and without an extreme-response-style component before treating score differences as substantive trait differences. Use this as a measurement-validation approach rather than automatically correcting employee scores or labeling respondents as careless.",
+      "url": "https://www.cambridge.org/core/journals/psychometrika/article/decomposing-responses-and-response-times-into-psychological-constructs-and-response-style-by-integrating-psychometric-and-computational-modeling/36D15A55E243237C1BEAA0D5A6F9D83B",
+      "published_date": "2026-12-09",
+      "source_type": "Peer-reviewed research",
+      "doi": "10.1017/psy.2026.10164"
+    }
+  ]
+}
