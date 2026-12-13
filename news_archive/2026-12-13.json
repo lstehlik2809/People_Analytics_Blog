@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-13",
+  "entries": [
+    {
+      "title": "Ambient heat and severe construction injuries in the United States",
+      "source": "Scientific Reports",
+      "summary": "Linking 17,287 severe construction-injury reports to weather records, this case-crossover study found that hotter days were associated with higher odds of an injury report, with results surviving multiple exposure and modeling checks. Matched comparison days strengthen the analysis, but the surveillance system does not represent all U.S. injuries and the study does not establish which preventive interventions work.",
+      "why_it_matters": "For construction safety analytics, link daily temperature to severe-injury events rather than monitoring heat illness alone. Use the findings to inform weather-sensitive task scheduling and evaluate additional controls locally, not to infer a universal safe-temperature threshold.",
+      "url": "https://www.nature.com/articles/s41598-026-83778-8_reference.pdf",
+      "published_date": "2026-12-05",
+      "source_type": "Peer-reviewed research",
+      "doi": "10.1038/s41598-026-83778-8"
+    },
+    {
+      "title": "It Takes Two: The Effects of Contrasting Co-Leader Behaviors on Team Functioning",
+      "source": "Journal of Organizational Behavior",
+      "summary": "A field study and an experiment both supported an association between contrasting levels of task-structuring behavior among formal co-leaders and better team coordination. Evidence for contrasting consideration behaviors improving cohesion was less consistent, making the task-coordination finding the stronger reason to open the paper.",
+      "why_it_matters": "When evaluating job-sharing managers or other formal co-leadership arrangements, measure each leader's behavior separately and examine their joint pattern rather than averaging leadership ratings. Assess coordination and cohesion separately before deciding whether matching leadership styles should be a development goal.",
+      "url": "https://onlinelibrary.wiley.com/doi/10.1002/job.70140",
+      "published_date": "2026-12-08",
+      "source_type": "Peer-reviewed research",
+      "doi": "10.1002/job.70140"
+    },
+    {
+      "title": "Open science practices in IO/OB/HR: A survey and call to action",
+      "source": "Journal of Business and Psychology",
+      "summary": "A survey of 557 researchers, practitioners, and doctoral students found limited use of many transparency practices despite generally favorable beliefs about their effectiveness. The authors combine these adoption findings with a selective review of methodological evidence to distinguish recommended practices from those requiring caveats; the survey itself does not demonstrate improved research quality.",
+      "why_it_matters": "When setting standards for internal people studies or academic partnerships, distinguish advance analysis plans and reproducible code from unrestricted employee-data sharing. Use the paper's practice-by-practice appraisal to establish transparency requirements that accommodate proprietary data, rather than adopting an all-or-nothing openness policy.",
+      "url": "https://link.springer.com/article/10.1007/s10869-026-10171-7",
+      "published_date": "2026-12-09",
+      "source_type": "Peer-reviewed research",
+      "doi": "10.1007/s10869-026-10171-7"
+    },
+    {
+      "title": "Infection risk at work, automatability, and employment",
+      "source": "The European Journal of Health Economics",
+      "summary": "Using Austrian employment data from 2015–2021, the authors found pandemic-period employment declines associated with infection exposure in automatable occupations but not in non-automatable occupations. Comparisons across occupation groups, hours-worked analyses, and extensive robustness checks support the proposed interaction, although employment changes do not directly establish that firms adopted automation.",
+      "why_it_matters": "For workforce resilience scenarios, analyze occupational infection exposure jointly with task automatability rather than treating either as a standalone vulnerability score. Track hours worked alongside headcount, especially where job-retention arrangements can conceal reductions in labor demand.",
+      "url": "https://link.springer.com/article/10.1007/s10198-026-02019-x",
+      "published_date": "2026-12-05",
+      "source_type": "Peer-reviewed research",
+      "doi": "10.1007/s10198-026-02019-x"
+    }
+  ]
+}

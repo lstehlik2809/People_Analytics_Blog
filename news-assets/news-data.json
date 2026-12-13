@@ -1,6 +1,51 @@
 {
-  "as_of": "2026-12-12",
+  "as_of": "2026-12-13",
   "days": [
+    {
+      "date": "2026-12-13",
+      "entries": [
+        {
+          "title": "Ambient heat and severe construction injuries in the United States",
+          "source": "Scientific Reports",
+          "summary": "Linking 17,287 severe construction-injury reports to weather records, this case-crossover study found that hotter days were associated with higher odds of an injury report, with results surviving multiple exposure and modeling checks. Matched comparison days strengthen the analysis, but the surveillance system does not represent all U.S. injuries and the study does not establish which preventive interventions work.",
+          "why_it_matters": "For construction safety analytics, link daily temperature to severe-injury events rather than monitoring heat illness alone. Use the findings to inform weather-sensitive task scheduling and evaluate additional controls locally, not to infer a universal safe-temperature threshold.",
+          "url": "https://www.nature.com/articles/s41598-026-83778-8_reference.pdf",
+          "published_date": "2026-12-05",
+          "source_type": "Peer-reviewed research",
+          "doi": "10.1038/s41598-026-83778-8"
+        },
+        {
+          "title": "It Takes Two: The Effects of Contrasting Co-Leader Behaviors on Team Functioning",
+          "source": "Journal of Organizational Behavior",
+          "summary": "A field study and an experiment both supported an association between contrasting levels of task-structuring behavior among formal co-leaders and better team coordination. Evidence for contrasting consideration behaviors improving cohesion was less consistent, making the task-coordination finding the stronger reason to open the paper.",
+          "why_it_matters": "When evaluating job-sharing managers or other formal co-leadership arrangements, measure each leader's behavior separately and examine their joint pattern rather than averaging leadership ratings. Assess coordination and cohesion separately before deciding whether matching leadership styles should be a development goal.",
+          "url": "https://onlinelibrary.wiley.com/doi/10.1002/job.70140",
+          "published_date": "2026-12-08",
+          "source_type": "Peer-reviewed research",
+          "doi": "10.1002/job.70140"
+        },
+        {
+          "title": "Open science practices in IO/OB/HR: A survey and call to action",
+          "source": "Journal of Business and Psychology",
+          "summary": "A survey of 557 researchers, practitioners, and doctoral students found limited use of many transparency practices despite generally favorable beliefs about their effectiveness. The authors combine these adoption findings with a selective review of methodological evidence to distinguish recommended practices from those requiring caveats; the survey itself does not demonstrate improved research quality.",
+          "why_it_matters": "When setting standards for internal people studies or academic partnerships, distinguish advance analysis plans and reproducible code from unrestricted employee-data sharing. Use the paper's practice-by-practice appraisal to establish transparency requirements that accommodate proprietary data, rather than adopting an all-or-nothing openness policy.",
+          "url": "https://link.springer.com/article/10.1007/s10869-026-10171-7",
+          "published_date": "2026-12-09",
+          "source_type": "Peer-reviewed research",
+          "doi": "10.1007/s10869-026-10171-7"
+        },
+        {
+          "title": "Infection risk at work, automatability, and employment",
+          "source": "The European Journal of Health Economics",
+          "summary": "Using Austrian employment data from 2015–2021, the authors found pandemic-period employment declines associated with infection exposure in automatable occupations but not in non-automatable occupations. Comparisons across occupation groups, hours-worked analyses, and extensive robustness checks support the proposed interaction, although employment changes do not directly establish that firms adopted automation.",
+          "why_it_matters": "For workforce resilience scenarios, analyze occupational infection exposure jointly with task automatability rather than treating either as a standalone vulnerability score. Track hours worked alongside headcount, especially where job-retention arrangements can conceal reductions in labor demand.",
+          "url": "https://link.springer.com/article/10.1007/s10198-026-02019-x",
+          "published_date": "2026-12-05",
+          "source_type": "Peer-reviewed research",
+          "doi": "10.1007/s10198-026-02019-x"
+        }
+      ]
+    },
     {
       "date": "2026-12-12",
       "entries": [
@@ -963,61 +1008,6 @@
           "published_date": "2026-11-10",
           "source_type": "Peer-reviewed research",
           "doi": "10.1177/10519815261504405"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-13",
-      "entries": [
-        {
-          "title": "Role uncertainty in AI-enabled organizational change: linking perceived AI adoption to job stress",
-          "source": "Journal of Organizational Change Management",
-          "summary": "A three-wave survey of 355 employees in Japanese organizations found that perceived AI adoption was associated with greater role ambiguity and subsequent job stress. The association between adoption and ambiguity was weaker where change communication was rated more highly.",
-          "why_it_matters": "When evaluating an AI rollout, measure role clarity and change communication alongside stress. The observational design does not establish that communication caused the difference.",
-          "url": "https://www.emerald.com/jocm/article-abstract/doi/10.1108/JOCM-06-2026-0663/1407289/Role-uncertainty-in-AI-enabled-organizational?redirectedFrom=fulltext",
-          "published_date": "2026-11-06",
-          "source_type": "Peer-reviewed research",
-          "doi": "10.1108/jocm-06-2026-0663"
-        },
-        {
-          "title": "How Safety Incident Reporting Decisions Are Made: A Multilevel, Process-Oriented Perspective",
-          "source": "Occupational Health Science",
-          "summary": "Interviews with 34 shipbuilding and ship-repair employees examined how they decide whether to report safety incidents. Reasons for reporting and not reporting were not simply opposites, and workers described interacting personal, organizational and economic considerations.",
-          "why_it_matters": "Incident counts alone can miss reporting barriers. Safety teams could supplement them with confidential interviews about the effort, perceived consequences and practical constraints involved in reporting.",
-          "url": "https://link.springer.com/article/10.1007/s41542-026-00281-2",
-          "published_date": "2026-11-02",
-          "source_type": "Peer-reviewed research",
-          "doi": "10.1007/s41542-026-00281-2"
-        },
-        {
-          "title": "Mental distress diverges by gender across the transition to first parenthood and is not consistently buffered by working from home",
-          "source": "Scientific Reports",
-          "summary": "A UK household-panel event study found differing distress trajectories for employed women and men after first parenthood, but no consistent evidence that working from home beforehand buffered those trajectories. Results for mothers were affected by selection into continued employment, and remote-work estimates were imprecise.",
-          "why_it_matters": "When assessing support for new parents, track well-being and employment exits rather than assuming remote work is sufficient. Interpret gender comparisons cautiously when leave and workforce exits affect who remains observable.",
-          "url": "https://www.nature.com/articles/s41598-026-78590-3_reference.pdf",
-          "published_date": "2026-11-02",
-          "source_type": "Peer-reviewed research",
-          "doi": "10.1038/s41598-026-78590-3"
-        },
-        {
-          "title": "Associations between digital and automated work and psychosocial outcomes: Cross-sectional results from the Gutenberg Health Study",
-          "source": "International Archives of Occupational and Environmental Health",
-          "summary": "In a cross-sectional German study of 5,730 participants, digital work had mixed associations with job satisfaction, engagement and intentions to leave, while automated work was associated with higher burnout and lower satisfaction. Technical and skill-related demands were also associated with several adverse outcomes.",
-          "why_it_matters": "Workforce surveys can distinguish digital work, automation, technology-related demands and employees’ experiences instead of treating technology exposure as one measure. The associations do not establish that technology caused the outcomes.",
-          "url": "https://link.springer.com/article/10.1007/s00420-026-02252-0",
-          "published_date": "2026-11-10",
-          "source_type": "Peer-reviewed research",
-          "doi": "10.1007/s00420-026-02252-0"
-        },
-        {
-          "title": "Today's Work, Tomorrow's Workforce: Incentivizing Learning in AI-Assisted Work",
-          "source": "arXiv",
-          "summary": "This preprint models how choosing between independent work and AI answers could affect skill acquisition and retention over repeated tasks. Under its assumptions, incentives for independent practice can help sustain skill even when AI-assisted task accuracy remains high.",
-          "why_it_matters": "The model can inform decisions about protected practice time and how to measure skill retention during AI deployment. Its predictions need empirical testing before being treated as evidence of workplace effects.",
-          "url": "https://arxiv.org/abs/2611.06346",
-          "published_date": "2026-11-04",
-          "source_type": "Preprint",
-          "doi": null
         }
       ]
     }

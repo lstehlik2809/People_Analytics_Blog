@@ -1,6 +1,40 @@
 # People Analytics News
 
-30-day digest through 2026-12-12 (Europe/Prague).
+30-day digest through 2026-12-13 (Europe/Prague).
+
+## 2026-12-13
+
+### [Ambient heat and severe construction injuries in the United States](<https://www.nature.com/articles/s41598-026-83778-8_reference.pdf>)
+
+Scientific Reports · Peer-reviewed research · 2026-12-05
+
+Linking 17,287 severe construction-injury reports to weather records, this case-crossover study found that hotter days were associated with higher odds of an injury report, with results surviving multiple exposure and modeling checks. Matched comparison days strengthen the analysis, but the surveillance system does not represent all U.S. injuries and the study does not establish which preventive interventions work.
+
+**Why it matters for practice** — For construction safety analytics, link daily temperature to severe-injury events rather than monitoring heat illness alone. Use the findings to inform weather-sensitive task scheduling and evaluate additional controls locally, not to infer a universal safe-temperature threshold.
+
+### [It Takes Two: The Effects of Contrasting Co-Leader Behaviors on Team Functioning](<https://onlinelibrary.wiley.com/doi/10.1002/job.70140>)
+
+Journal of Organizational Behavior · Peer-reviewed research · 2026-12-08
+
+A field study and an experiment both supported an association between contrasting levels of task-structuring behavior among formal co-leaders and better team coordination. Evidence for contrasting consideration behaviors improving cohesion was less consistent, making the task-coordination finding the stronger reason to open the paper.
+
+**Why it matters for practice** — When evaluating job-sharing managers or other formal co-leadership arrangements, measure each leader's behavior separately and examine their joint pattern rather than averaging leadership ratings. Assess coordination and cohesion separately before deciding whether matching leadership styles should be a development goal.
+
+### [Open science practices in IO/OB/HR: A survey and call to action](<https://link.springer.com/article/10.1007/s10869-026-10171-7>)
+
+Journal of Business and Psychology · Peer-reviewed research · 2026-12-09
+
+A survey of 557 researchers, practitioners, and doctoral students found limited use of many transparency practices despite generally favorable beliefs about their effectiveness. The authors combine these adoption findings with a selective review of methodological evidence to distinguish recommended practices from those requiring caveats; the survey itself does not demonstrate improved research quality.
+
+**Why it matters for practice** — When setting standards for internal people studies or academic partnerships, distinguish advance analysis plans and reproducible code from unrestricted employee-data sharing. Use the paper's practice-by-practice appraisal to establish transparency requirements that accommodate proprietary data, rather than adopting an all-or-nothing openness policy.
+
+### [Infection risk at work, automatability, and employment](<https://link.springer.com/article/10.1007/s10198-026-02019-x>)
+
+The European Journal of Health Economics · Peer-reviewed research · 2026-12-05
+
+Using Austrian employment data from 2015–2021, the authors found pandemic-period employment declines associated with infection exposure in automatable occupations but not in non-automatable occupations. Comparisons across occupation groups, hours-worked analyses, and extensive robustness checks support the proposed interaction, although employment changes do not directly establish that firms adopted automation.
+
+**Why it matters for practice** — For workforce resilience scenarios, analyze occupational infection exposure jointly with task automatability rather than treating either as a standalone vulnerability score. Track hours worked alongside headcount, especially where job-retention arrangements can conceal reductions in labor demand.
 
 ## 2026-12-12
 
@@ -715,45 +749,3 @@ WORK · Peer-reviewed research · 2026-11-10
 Interviews with 20 employees in one agile organization found that participants valued autonomy but also described constraints and demands associated with self-organization and responsibility.
 
 **Why it matters for practice** — Work-design assessments could distinguish advertised autonomy from employees’ experienced discretion, support, and workload. The interviews provide context for survey design rather than evidence of effects across organizations.
-
-## 2026-11-13
-
-### [Role uncertainty in AI-enabled organizational change: linking perceived AI adoption to job stress](<https://www.emerald.com/jocm/article-abstract/doi/10.1108/JOCM-06-2026-0663/1407289/Role-uncertainty-in-AI-enabled-organizational?redirectedFrom=fulltext>)
-
-Journal of Organizational Change Management · Peer-reviewed research · 2026-11-06
-
-A three-wave survey of 355 employees in Japanese organizations found that perceived AI adoption was associated with greater role ambiguity and subsequent job stress. The association between adoption and ambiguity was weaker where change communication was rated more highly.
-
-**Why it matters for practice** — When evaluating an AI rollout, measure role clarity and change communication alongside stress. The observational design does not establish that communication caused the difference.
-
-### [How Safety Incident Reporting Decisions Are Made: A Multilevel, Process-Oriented Perspective](<https://link.springer.com/article/10.1007/s41542-026-00281-2>)
-
-Occupational Health Science · Peer-reviewed research · 2026-11-02
-
-Interviews with 34 shipbuilding and ship-repair employees examined how they decide whether to report safety incidents. Reasons for reporting and not reporting were not simply opposites, and workers described interacting personal, organizational and economic considerations.
-
-**Why it matters for practice** — Incident counts alone can miss reporting barriers. Safety teams could supplement them with confidential interviews about the effort, perceived consequences and practical constraints involved in reporting.
-
-### [Mental distress diverges by gender across the transition to first parenthood and is not consistently buffered by working from home](<https://www.nature.com/articles/s41598-026-78590-3_reference.pdf>)
-
-Scientific Reports · Peer-reviewed research · 2026-11-02
-
-A UK household-panel event study found differing distress trajectories for employed women and men after first parenthood, but no consistent evidence that working from home beforehand buffered those trajectories. Results for mothers were affected by selection into continued employment, and remote-work estimates were imprecise.
-
-**Why it matters for practice** — When assessing support for new parents, track well-being and employment exits rather than assuming remote work is sufficient. Interpret gender comparisons cautiously when leave and workforce exits affect who remains observable.
-
-### [Associations between digital and automated work and psychosocial outcomes: Cross-sectional results from the Gutenberg Health Study](<https://link.springer.com/article/10.1007/s00420-026-02252-0>)
-
-International Archives of Occupational and Environmental Health · Peer-reviewed research · 2026-11-10
-
-In a cross-sectional German study of 5,730 participants, digital work had mixed associations with job satisfaction, engagement and intentions to leave, while automated work was associated with higher burnout and lower satisfaction. Technical and skill-related demands were also associated with several adverse outcomes.
-
-**Why it matters for practice** — Workforce surveys can distinguish digital work, automation, technology-related demands and employees’ experiences instead of treating technology exposure as one measure. The associations do not establish that technology caused the outcomes.
-
-### [Today's Work, Tomorrow's Workforce: Incentivizing Learning in AI-Assisted Work](<https://arxiv.org/abs/2611.06346>)
-
-arXiv · Preprint · 2026-11-04
-
-This preprint models how choosing between independent work and AI answers could affect skill acquisition and retention over repeated tasks. Under its assumptions, incentives for independent practice can help sustain skill even when AI-assisted task accuracy remains high.
-
-**Why it matters for practice** — The model can inform decisions about protected practice time and how to measure skill retention during AI deployment. Its predictions need empirical testing before being treated as evidence of workplace effects.
