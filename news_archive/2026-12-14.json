@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-14",
+  "entries": [
+    {
+      "title": "“No Biggie”: the asymmetric cost of managerial slang for employee help-seeking",
+      "source": "Journal of Business and Psychology",
+      "summary": "Four experiments involving 1,367 US working professionals, three preregistered, found that managerial slang reduced perceived competence and work-related help-seeking intentions. A comparison separating slang from general informality strengthens the practical interpretation, although the outcomes concern initial impressions and intentions rather than observed workplace behavior.",
+      "why_it_matters": "When testing manager onboarding messages or invitations to ask for help, compare professional, informal-without-slang, and slang-heavy versions rather than treating informality as one category. Measure perceived competence and task-related help-seeking separately from warmth, and validate any messaging change against actual requests for assistance.",
+      "url": "https://link.springer.com/article/10.1007/s10869-026-10170-8",
+      "published_date": "2026-12-05",
+      "source_type": "Peer-reviewed research",
+      "doi": "10.1007/s10869-026-10170-8"
+    },
+    {
+      "title": "Cross-Lingual Parity in Candidate-Job Matching: Twin-Rank Evaluation of Multilingual Resume Retrieval",
+      "source": "arXiv",
+      "summary": "This preprint tested two resume-retrieval models using 2,500 synthetic candidates represented in four languages and 100 job descriptions, replacing one English resume at a time with its content-matched non-English version. Shortlist retention deteriorated sharply despite strong results in single-language pools, making the controlled language-swap comparison useful for auditing retrieval systems; the findings do not establish effects on real hiring outcomes.",
+      "why_it_matters": "Before deploying a multilingual candidate matcher, test whether translating one otherwise unchanged resume alters its rank within the actual applicant-language mix. Track top-shortlist retention by language and job family rather than relying only on aggregate retrieval accuracy or tests where every resume uses the same language.",
+      "url": "https://arxiv.org/abs/2612.16923",
+      "published_date": "2026-12-10",
+      "source_type": "Preprint",
+      "doi": null
+    },
+    {
+      "title": "A Positive Psychology Randomized Controlled Intervention to Understand How Emotional Styles Are Related to Well-Being at the Workplace",
+      "source": "The Spanish Journal of Psychology",
+      "summary": "A randomized waitlist-controlled study of 89 employees in two service organizations found improved work engagement following a two-month emotional-skills intervention, with independent questionnaire validation in 1,939 employees. Six-month sensitivity analyses add useful evidence, but only 41 employees completed follow-up, both groups had then received training, and the inactive control cannot separate training content from attention or social support.",
+      "why_it_matters": "For a workplace well-being pilot, measure engagement separately from burnout and happiness rather than assuming they improve together. Use a comparison group, retain longer-term follow-up, and examine missing-data sensitivity before interpreting immediate gains as durable benefits or expanding the program.",
+      "url": "https://www.cambridge.org/core/journals/spanish-journal-of-psychology/article/positive-psychology-randomized-controlled-intervention-to-understand-how-emotional-styles-are-related-to-wellbeing-at-the-workplace/302F7B583C91F5FBF01A308CCD3B2187",
+      "published_date": "2026-12-07",
+      "source_type": "Peer-reviewed research",
+      "doi": "10.1017/sjp.2026.10051"
+    }
+  ]
+}
