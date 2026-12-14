@@ -1,4 +1,4 @@
-name: Render Distill paywall publication
+name: Apply reviewed Distill publication
 
 on:
   push:
@@ -6,101 +6,77 @@ on:
       - "publish/paywall-2026-12-14"
     paths:
       - ".github/workflows/render-distill-paywall.yml"
-      - "_posts/**"
-      - "_site.yml"
-      - "*.Rmd"
-      - "_subscribe.html"
-      - "_news-rss.html"
 
 permissions:
-  contents: read
+  contents: write
+  actions: read
 
 concurrency:
-  group: render-distill-paywall
-  cancel-in-progress: true
+  group: apply-reviewed-distill-paywall
+  cancel-in-progress: false
 
 jobs:
-  render:
+  apply-reviewed-render:
     runs-on: ubuntu-24.04
-    timeout-minutes: 30
+    timeout-minutes: 10
     steps:
-      - name: Check out publication source
+      - name: Check out publication branch
         uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
         with:
-          persist-credentials: false
+          fetch-depth: 2
 
-      - name: Set up R
-        uses: r-lib/actions/setup-r@f9a764fea8d5c63df6ef9a5c7795bf7deb5d7e05
-        with:
-          r-version: "release"
-          use-public-rspm: true
-
-      - name: Install rendering packages and Pandoc
-        uses: r-lib/actions/setup-r-dependencies@f9a764fea8d5c63df6ef9a5c7795bf7deb5d7e05
-        with:
-          packages: |
-            any::distill
-            any::rmarkdown
-          dependencies: '"hard"'
-          install-pandoc: true
-          install-quarto: false
-          cache: false
-
-      - name: Knit selected posts and rebuild the site
-        shell: Rscript {0}
+      - name: Download the reviewed render
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
-          posts <- c(
-            "_posts/2026-12-14-paying-to-peek-behind-a-paywall/paying-to-peek-behind-a-paywall.Rmd",
-            "_posts/2026-11-11-face-reader/face-reader.Rmd",
-            "_posts/2026-11-10-detecting-personality-in-the-face-app/detecting-personality-in-the-face-app.Rmd",
-            "_posts/2026-12-08-people-analytics-that-comes-to-you/people-analytics-that-comes-to-you.Rmd"
-          )
-          stopifnot(all(file.exists(posts)))
-          for (post in posts) {
-            rmarkdown::render(post, envir = new.env(parent = globalenv()), quiet = FALSE)
-          }
-          rmarkdown::render_site(quiet = FALSE)
+          gh run download 49249561602 --repo lstehlik2809/People_Analytics_Blog --name distill-render --dir "$RUNNER_TEMP/reviewed-distill"
 
-      - name: Verify that existing news assets are unchanged
-        shell: bash
-        run: |
-          git diff --exit-code -- news_archive news-assets _site/news-assets
-
-      - name: Package generated changes for review
+      - name: Verify source and apply only reviewed files
         shell: python
         run: |
-          import hashlib, json, pathlib, subprocess, tarfile
-          root = pathlib.Path(".")
-          def git(*args):
-              return subprocess.check_output(["git", *args])
-          changed = git("diff", "--name-only", "-z", "--", "_posts", "_site").decode().split("\0")
-          untracked = git("ls-files", "--others", "--exclude-standard", "-z", "--", "_posts", "_site").decode().split("\0")
-          paths = sorted(set(changed + untracked) - {""})
-          if not paths:
-              raise SystemExit("Render produced no changes")
-          manifest = []
-          with tarfile.open("distill-render.tar.gz", "w:gz") as archive:
-              for name in paths:
-                  path = root / name
-                  if not path.exists():
-                      manifest.append({"path": name, "deleted": True})
-                      continue
-                  if not path.is_file() or path.is_symlink():
-                      raise SystemExit("Unexpected output: " + name)
-                  data = path.read_bytes()
-                  manifest.append({"path": name, "bytes": len(data), "sha256": hashlib.sha256(data).hexdigest()})
-                  archive.add(path, arcname=name, recursive=False)
-          pathlib.Path("distill-render-files.json").write_text(json.dumps(manifest, indent=2), encoding="utf-8")
-          pathlib.Path("distill-render-source-sha.txt").write_bytes(git("rev-parse", "HEAD"))
-          print(json.dumps(manifest, indent=2))
+          import hashlib, json, os, pathlib, subprocess, tarfile
+          expected = {"_posts/2026-11-10-detecting-personality-in-the-face-app/detecting-personality-in-the-face-app.html":"04395df89a1c64364cf38308ff57eb8d780578cfbcd202cae2869dc074cba717","_posts/2026-11-11-face-reader/face-reader.html":"5a14d621e0428b8f65710b4892075d09d478c6c34ef366eb1e332ec10514b39e","_posts/2026-12-08-people-analytics-that-comes-to-you/people-analytics-that-comes-to-you.html":"308142216c47ed6120e2d49f10c6537a8ff5a9bec1f478d64aa10c2056d961b7","_posts/2026-12-14-paying-to-peek-behind-a-paywall/paying-to-peek-behind-a-paywall.html":"dec3410bd92fe6d059d62e9ba1bfdfab17937ba21027fc428787470fc160cf68","_site/index.html":"5ef9c55c5b957ccc119c2a0d1e70fde12488ea4713b516bccf8ed2baafc54fd7","_site/index.xml":"22ea71aa77374dde8ad2ac7b412a72a55e33c382274742be281fa52b3f1bb238","_site/posts/2026-11-10-detecting-personality-in-the-face-app/index.html":"435df22f1a53a8304e284ba8cd3d7df86a9ef11620e3349aa8dca078f2184069","_site/posts/2026-11-11-face-reader/index.html":"d1be8ba739e25d1a5623a32de1043bf7a3109c81f604bb2284a870955de73cb7","_site/posts/2026-12-08-people-analytics-that-comes-to-you/index.html":"59f60b2f289ec25d6cf681b708f05a0479d60e0afe90dd2c037da7e79b411845","_site/posts/2026-12-14-paying-to-peek-behind-a-paywall/human-ai-manuscript.png":"52475eb84d1d091f94484a65fceb5fcfa06eca8ef8ead0c5796d28c0a8b4b7b7","_site/posts/2026-12-14-paying-to-peek-behind-a-paywall/index.html":"8507b0c95cad1e6ce5d12c5c372c6069315ca45fe50204ff189cdd4d5afbed67","_site/posts/posts.json":"fa8f65473c373b9f9b0198bdf9b3deee2783fd20ac843faf7d67dcea4f5f0ab5","_site/search.json":"e5a39f2225a5fe111cc7f60cc2ba0c5a9d5f6d33714bb846e14bcc2d07535032","_site/site_libs/header-attrs-2.32/header-attrs.js":"be245fcc9632775ccafa5b6eab2651ad01d4bf076d85ea8800b1e6cd4e665ed0","_site/sitemap.xml":"c3db34f415d00334665e2aa12088a51d1f0a9f0baabd72a10b302b549aaba0b1"}
+          source_sha = "5812fd247663a5e17c4e329918b536ceb73aa23b"
+          artifact = pathlib.Path(os.environ["RUNNER_TEMP"]) / "reviewed-distill"
+          assert (artifact / "distill-render-source-sha.txt").read_text().strip() == source_sha
+          changed_sources = subprocess.check_output(["git", "diff", "--name-only", source_sha, "HEAD", "--", "_posts", "_site"]).strip()
+          assert not changed_sources, "Publication source changed since the reviewed render"
+          manifest = {row["path"]: row for row in json.loads((artifact / "distill-render-files.json").read_text())}
+          with tarfile.open(artifact / "distill-render.tar.gz") as archive:
+              for path, digest in expected.items():
+                  assert manifest[path]["sha256"] == digest
+                  member = archive.getmember(path)
+                  assert member.isfile()
+                  data = archive.extractfile(member).read()
+                  assert hashlib.sha256(data).hexdigest() == digest, path
+                  destination = pathlib.Path(path)
+                  destination.parent.mkdir(parents=True, exist_ok=True)
+                  destination.write_bytes(data)
+          subprocess.run(["git", "add", "--", *expected], check=True)
+          staged = set(subprocess.check_output(["git", "diff", "--cached", "--name-only"]).decode().splitlines())
+          assert staged == set(expected), staged
+          print("Applied and verified", len(expected), "reviewed generated files")
 
-      - name: Upload generated changes
+      - name: Capture the article layout
+        shell: bash
+        run: |
+          if command -v google-chrome >/dev/null; then
+            google-chrome --headless --no-sandbox --disable-gpu --hide-scrollbars --virtual-time-budget=5000 --window-size=1440,1000 --screenshot=post-desktop.png "file://$GITHUB_WORKSPACE/_site/posts/2026-12-14-paying-to-peek-behind-a-paywall/index.html"
+            google-chrome --headless --no-sandbox --disable-gpu --hide-scrollbars --virtual-time-budget=5000 --window-size=390,844 --screenshot=post-mobile.png "file://$GITHUB_WORKSPACE/_site/posts/2026-12-14-paying-to-peek-behind-a-paywall/index.html"
+          fi
+
+      - name: Upload layout previews
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
-          name: distill-render
+          name: distill-publication-preview
           path: |
-            distill-render.tar.gz
-            distill-render-files.json
-            distill-render-source-sha.txt
-          if-no-files-found: error
+            post-desktop.png
+            post-mobile.png
+          if-no-files-found: warn
           retention-days: 7
+
+      - name: Commit reviewed output to the publication branch
+        shell: bash
+        run: |
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -m "Render paywall post and update AI ethics listings"
+          git push origin HEAD:refs/heads/publish/paywall-2026-12-14
