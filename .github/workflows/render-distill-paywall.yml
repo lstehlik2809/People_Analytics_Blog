@@ -1,4 +1,4 @@
-name: Render responsive Distill publication
+name: Render updated post wording
 
 on:
   push:
@@ -36,7 +36,7 @@ jobs:
           install-quarto: false
           cache: false
 
-      - name: Re-knit the responsive image fix and rebuild indexes
+      - name: Re-knit the revised subtitle and reflection
         shell: Rscript {0}
         run: |
           rmarkdown::render("_posts/2026-12-14-paying-to-peek-behind-a-paywall/paying-to-peek-behind-a-paywall.Rmd", envir = new.env(parent = globalenv()), quiet = FALSE)
@@ -87,5 +87,5 @@ jobs:
 
       - name: Commit scoped output on the publication branch
         run: |
-          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -m "Render the responsive manuscript image"
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -m "Render the revised subtitle and reflective emoji"
           git push origin HEAD:refs/heads/publish/paywall-2026-12-14
