@@ -1,0 +1,106 @@
+name: Render Distill paywall publication
+
+on:
+  push:
+    branches:
+      - "publish/paywall-2026-12-14"
+    paths:
+      - ".github/workflows/render-distill-paywall.yml"
+      - "_posts/**"
+      - "_site.yml"
+      - "*.Rmd"
+      - "_subscribe.html"
+      - "_news-rss.html"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: render-distill-paywall
+  cancel-in-progress: true
+
+jobs:
+  render:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - name: Check out publication source
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+
+      - name: Set up R
+        uses: r-lib/actions/setup-r@f9a764fea8d5c63df6ef9a5c7795bf7deb5d7e05
+        with:
+          r-version: "release"
+          use-public-rspm: true
+
+      - name: Install rendering packages and Pandoc
+        uses: r-lib/actions/setup-r-dependencies@f9a764fea8d5c63df6ef9a5c7795bf7deb5d7e05
+        with:
+          packages: |
+            any::distill
+            any::rmarkdown
+          dependencies: '"hard"'
+          install-pandoc: true
+          install-quarto: false
+          cache: false
+
+      - name: Knit selected posts and rebuild the site
+        shell: Rscript {0}
+        run: |
+          posts <- c(
+            "_posts/2026-12-14-paying-to-peek-behind-a-paywall/paying-to-peek-behind-a-paywall.Rmd",
+            "_posts/2026-11-11-face-reader/face-reader.Rmd",
+            "_posts/2026-11-10-detecting-personality-in-the-face-app/detecting-personality-in-the-face-app.Rmd",
+            "_posts/2026-12-08-people-analytics-that-comes-to-you/people-analytics-that-comes-to-you.Rmd"
+          )
+          stopifnot(all(file.exists(posts)))
+          for (post in posts) {
+            rmarkdown::render(post, envir = new.env(parent = globalenv()), quiet = FALSE)
+          }
+          rmarkdown::render_site(quiet = FALSE)
+
+      - name: Verify that existing news assets are unchanged
+        shell: bash
+        run: |
+          git diff --exit-code -- news_archive news-assets _site/news-assets
+
+      - name: Package generated changes for review
+        shell: python
+        run: |
+          import hashlib, json, pathlib, subprocess, tarfile
+          root = pathlib.Path(".")
+          def git(*args):
+              return subprocess.check_output(["git", *args])
+          changed = git("diff", "--name-only", "-z", "--", "_posts", "_site").decode().split("\0")
+          untracked = git("ls-files", "--others", "--exclude-standard", "-z", "--", "_posts", "_site").decode().split("\0")
+          paths = sorted(set(changed + untracked) - {""})
+          if not paths:
+              raise SystemExit("Render produced no changes")
+          manifest = []
+          with tarfile.open("distill-render.tar.gz", "w:gz") as archive:
+              for name in paths:
+                  path = root / name
+                  if not path.exists():
+                      manifest.append({"path": name, "deleted": True})
+                      continue
+                  if not path.is_file() or path.is_symlink():
+                      raise SystemExit("Unexpected output: " + name)
+                  data = path.read_bytes()
+                  manifest.append({"path": name, "bytes": len(data), "sha256": hashlib.sha256(data).hexdigest()})
+                  archive.add(path, arcname=name, recursive=False)
+          pathlib.Path("distill-render-files.json").write_text(json.dumps(manifest, indent=2), encoding="utf-8")
+          pathlib.Path("distill-render-source-sha.txt").write_bytes(git("rev-parse", "HEAD"))
+          print(json.dumps(manifest, indent=2))
+
+      - name: Upload generated changes
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: distill-render
+          path: |
+            distill-render.tar.gz
+            distill-render-files.json
+            distill-render-source-sha.txt
+          if-no-files-found: error
+          retention-days: 7
