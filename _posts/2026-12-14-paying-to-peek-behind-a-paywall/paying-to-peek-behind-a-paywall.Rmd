@@ -22,7 +22,7 @@ output:
 ---
 
 <figure>
-<img src="./human-ai-manuscript.png" alt="Overhead illustration of a human hand and a matte-white robotic hand sharing a manuscript on a wooden desk." width="1536" height="1024">
+<img src="./human-ai-manuscript.png" alt="Overhead illustration of a human hand and a matte-white robotic hand sharing a manuscript on a wooden desk." width="1536" height="1024" style="width: 100%; height: auto;">
 <figcaption>Illustration generated with AI.</figcaption>
 </figure>
 
