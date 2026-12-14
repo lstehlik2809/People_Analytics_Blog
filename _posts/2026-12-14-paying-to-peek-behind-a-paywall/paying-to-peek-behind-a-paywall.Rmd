@@ -42,7 +42,7 @@ Below are the publicly available opening and the AI-generated continuation, firs
 
 ### Part 1: Publicly Available Opening (Original by David Navrátil, translated)
 
-**Why do we watch the next line at the supermarket?**  
+**Why do we watch the next line at the supermarket?**<br>
 *Why are we willing to pay for information that ruins our mood, while refusing information that could help us make a better decision, even for free?*
 
 When you choose a checkout line at the supermarket, do you notice who you would have stood behind if you had picked the next one? Say, a woman in a red coat.
@@ -193,7 +193,7 @@ Meanwhile, the woman in the red coat has already left the store.
 
 ### Část 1: Volně dostupný úvod (Originál: David Navrátil)
 
-**Proč v supermarketu sledujeme vedlejší frontu?**  
+**Proč v supermarketu sledujeme vedlejší frontu?**<br>
 *Proč jsme ochotni zaplatit za informaci, která nám zkazí náladu, a jinou, která by nám pomohla lépe se rozhodnout, nechceme ani zadarmo?*
 
 Když si v supermarketu vybíráte pokladnu, všimnete si, za kým byste stáli, kdybyste si vybrali tu vedlejší? Dejme tomu, že za paní v červeném kabátě.
