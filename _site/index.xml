@@ -7,7 +7,20 @@
     <description>Exploring People Analytics topics 
 </description>
     <generator>Distill</generator>
-    <lastBuildDate>Thu, 10 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>Paying to peek behind a paywall</title>
+      <dc:creator>Luděk Stehlík</dc:creator>
+      <link>https://blog-about-people-analytics.netlify.app/posts/2026-12-14-paying-to-peek-behind-a-paywall</link>
+      <description>I asked GenAI to write a hypothetical continuation from a paywalled article’s free preview, then wondered whether trying to satisfy my curiosity this way shortchanged the author.</description>
+      <category>generative ai</category>
+      <category>human-ai interaction</category>
+      <category>behavioral science</category>
+      <category>ai ethics</category>
+      <guid>https://blog-about-people-analytics.netlify.app/posts/2026-12-14-paying-to-peek-behind-a-paywall</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <media:content url="https://blog-about-people-analytics.netlify.app/posts/2026-12-14-paying-to-peek-behind-a-paywall/./human-ai-manuscript.png" medium="image" type="image/png" width="1536" height="1024"/>
+    </item>
     <item>
       <title>I asked AI if a paper was solid. Then I asked it to run the numbers.</title>
       <dc:creator>Luděk Stehlík</dc:creator>
@@ -34,6 +47,7 @@
       <category>employee experience</category>
       <category>evidence-based management</category>
       <category>human-ai interaction</category>
+      <category>ai ethics</category>
       <guid>https://blog-about-people-analytics.netlify.app/posts/2026-12-08-people-analytics-that-comes-to-you</guid>
       <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
       <media:content url="https://blog-about-people-analytics.netlify.app/posts/2026-12-08-people-analytics-that-comes-to-you/./manager_agent_email_screenshot.png" medium="image" type="image/png" width="2160" height="2700"/>
@@ -68,20 +82,6 @@
       <media:content url="https://blog-about-people-analytics.netlify.app/posts/2026-11-29-github-copilot-and-junior-technical-hiring/./rf_hiring_by_role_seniority_q4_levels_bars.png" medium="image" type="image/png" width="2021" height="1169"/>
     </item>
     <item>
-      <title>Tabular Foundation Models in People Analytics?</title>
-      <dc:creator>Luděk Stehlík</dc:creator>
-      <link>https://blog-about-people-analytics.netlify.app/posts/2026-11-24-tabular-foundation-models-in-people-analytics</link>
-      <description>Exploring whether TFMs can make predictive People Analytics easier - with a small browser app to try them out.</description>
-      <category>machine learning</category>
-      <category>ai</category>
-      <category>predictive analytics</category>
-      <category>web apps</category>
-      <category>employee turnover</category>
-      <guid>https://blog-about-people-analytics.netlify.app/posts/2026-11-24-tabular-foundation-models-in-people-analytics</guid>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
-      <media:content url="https://blog-about-people-analytics.netlify.app/posts/2026-11-24-tabular-foundation-models-in-people-analytics/./app_screenshot.png" medium="image" type="image/png" width="1336" height="1179"/>
-    </item>
-    <item>
       <title>Wow, even mindfulness might have some “contraindications” 😯</title>
       <dc:creator>Luděk Stehlík</dc:creator>
       <link>https://blog-about-people-analytics.netlify.app/posts/2026-11-24-mindfulness-and-machiavellianism</link>
@@ -94,6 +94,20 @@
       <guid>https://blog-about-people-analytics.netlify.app/posts/2026-11-24-mindfulness-and-machiavellianism</guid>
       <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
       <media:content url="https://blog-about-people-analytics.netlify.app/posts/2026-11-24-mindfulness-and-machiavellianism/./study_fig2_chart.png" medium="image" type="image/png" width="685" height="684"/>
+    </item>
+    <item>
+      <title>Tabular Foundation Models in People Analytics?</title>
+      <dc:creator>Luděk Stehlík</dc:creator>
+      <link>https://blog-about-people-analytics.netlify.app/posts/2026-11-24-tabular-foundation-models-in-people-analytics</link>
+      <description>Exploring whether TFMs can make predictive People Analytics easier - with a small browser app to try them out.</description>
+      <category>machine learning</category>
+      <category>ai</category>
+      <category>predictive analytics</category>
+      <category>web apps</category>
+      <category>employee turnover</category>
+      <guid>https://blog-about-people-analytics.netlify.app/posts/2026-11-24-tabular-foundation-models-in-people-analytics</guid>
+      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
+      <media:content url="https://blog-about-people-analytics.netlify.app/posts/2026-11-24-tabular-foundation-models-in-people-analytics/./app_screenshot.png" medium="image" type="image/png" width="1336" height="1179"/>
     </item>
     <item>
       <title>Personality in motion: body language and the Big Five</title>
@@ -173,6 +187,7 @@
       <category>fun with data</category>
       <category>validity</category>
       <category>computer vision</category>
+      <category>ai ethics</category>
       <guid>https://blog-about-people-analytics.netlify.app/posts/2026-11-11-face-reader</guid>
       <pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
       <media:content url="https://blog-about-people-analytics.netlify.app/posts/2026-11-11-face-reader/./face_reader_pic.png" medium="image" type="image/png" width="818" height="540"/>
@@ -192,6 +207,7 @@
       <category>agentic ai</category>
       <category>validity</category>
       <category>computer vision</category>
+      <category>ai ethics</category>
       <guid>https://blog-about-people-analytics.netlify.app/posts/2026-11-10-detecting-personality-in-the-face-app</guid>
       <pubDate>Wed, 11 Nov 2026 00:00:00 +0000</pubDate>
       <media:content url="https://blog-about-people-analytics.netlify.app/posts/2026-11-10-detecting-personality-in-the-face-app/./personality_in_face_app.png" medium="image" type="image/png" width="666" height="870"/>
@@ -1965,7 +1981,6 @@
       <category>meta-analysis</category>
       <guid>https://blog-about-people-analytics.netlify.app/posts/2024-04-21-feedback-effect-on-performance</guid>
       <pubDate>Sun, 21 Apr 2024 00:00:00 +0000</pubDate>
-      <media:content url="https://blog-about-people-analytics.netlify.app/posts/2024-04-21-feedback-effect-on-performance/./effects_distribution.png" medium="image" type="image/png" width="839" height="689"/>
     </item>
     <item>
       <title>If you are a leader, don't be afraid to be a nice one</title>
@@ -2025,7 +2040,6 @@
       <category>cognitive biases</category>
       <guid>https://blog-about-people-analytics.netlify.app/posts/2024-02-15-video-interviews-and-biases</guid>
       <pubDate>Thu, 15 Feb 2024 00:00:00 +0000</pubDate>
-      <media:content url="https://blog-about-people-analytics.netlify.app/posts/2024-02-15-video-interviews-and-biases/./video_backgrounds.png" medium="image" type="image/png" width="1336" height="771"/>
     </item>
     <item>
       <title>Creating new candidate topic labels on the fly during topic analysis with GenAI</title>

@@ -2098,7 +2098,7 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
   </script>
 
   <!--/radix_placeholder_distill-->
-  <script src="site_libs/header-attrs-2.30/header-attrs.js"></script>
+  <script src="site_libs/header-attrs-2.32/header-attrs.js"></script>
   <script src="site_libs/popper-2.6.0/popper.min.js"></script>
   <link href="site_libs/tippy-6.2.7/tippy.css" rel="stylesheet" />
   <link href="site_libs/tippy-6.2.7/tippy-light-border.css" rel="stylesheet" />
@@ -2148,141 +2148,163 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
 <!--radix_placeholder_site_before_body-->
 <!--/radix_placeholder_site_before_body-->
 <!--radix_placeholder_article_listing-->
-
-
-<script type="application/javascript">
-
-function init_posts_list() {
-
-  function load_image(img) {
-    var src = $(img).attr('data-src');
-    if (src) {
-      $(img).attr('src', src);
-      $(img).on("load", function() {
-        img.removeAttribute('data-src');
-      });
-    }
-  }
-
-  function set_posts_visible(posts, visible) {
-    if (visible) {
-
-      // show bottom border by default
-      $(posts).removeClass('post-preview-last');
-
-      // apply limits if need be
-      var max_posts = 25;
-      var apply_limits = $('.posts-container').hasClass('posts-apply-limit');
-      if (apply_limits && posts.length > max_posts) {
-        posts = $(posts).slice(0, max_posts);
-      } else {
-        $('.posts-more a').addClass('hidden');
-      }
-
-      // apply last style
-      $(posts.slice(-1)[0]).addClass('post-preview-last');
-
-      $(posts).removeClass('hidden');
-      $(posts).find('img[data-src]').each(function(i, img) {
-        load_image(img);
-      });
-    } else {
-      $(posts).addClass('hidden');
-    }
-  }
-
-  function apply_hash_filter() {
-
-    // clear active state
-    $('.categories .active').removeClass('active');
-
-    // mark all posts invisible to start
-    set_posts_visible($('.posts-list').children('a'), false);
-
-    // if we have a hash filter
-    if (window.location.hash && window.location.hash.startsWith("#category:")) {
-
-      // mark posts that match the category visible
-      var page_category = window.location.hash.replace(/^#category:/, "");
-      page_category = decodeURIComponent(page_category)
-      var posts = $('.post-metadata').map(function(idx, script) {
-        var metadata = $.parseJSON($(script).html());
-        var post = null;
-        $.each(metadata.categories, function(idx, category) {
-          category = category.replace(/ /g,"_");
-          if ((page_category || '').toLowerCase() === "articles" || category === page_category) {
-            post = $(script).parent().get();
-            return false;
-          }
-        });
-        return post;
-      });
-      set_posts_visible(posts, true);
-
-      // mark the hash active
-      $('.categories li>a[href="' + decodeURIComponent(window.location.hash) + '"]').addClass('active');
-
-      // update the list_caption
-      var list_caption = $('.posts-list-caption');
-      var caption = (page_category || '').toLowerCase() === "articles"
-        ? list_caption.attr('data-caption')
-        : ('Category: ' + page_category.replace(/_/g," "));
-      list_caption.text(caption);
-
-    } else {
-
-      // no hash filter, make all posts visible (subject to max display)
-      set_posts_visible($('.posts-list').children(), true);
-
-      // reset list caption
-      var list_caption = $('.posts-list-caption');
-      list_caption.text(list_caption.attr('data-caption'));
-
-
-    }
-  }
-
-  // more articles
-  function apply_post_limits(apply) {
-    if (apply) {
-      $('.posts-container').addClass('posts-apply-limit');
-      $('.posts-more a').removeClass('hidden');
-    } else {
-      $('.posts-container').removeClass('posts-apply-limit');
-      $('.posts-more a').addClass('hidden');
-    }
-  }
-
-  // click handling for tags
-  $('.dt-tag').click(function(ev) {
-    window.location.hash = '#category:' + $(this).text().replace(/ /g, "_");
-    return false;
-  })
-
-  // hash filter handling
-  apply_hash_filter();
-  $(window).on('hashchange',function() {
-    apply_post_limits(true);
-    apply_hash_filter();
-  });
-
-  // more articles link
-  $('.posts-more a').click(function(e) {
-    e.preventDefault();
-    apply_post_limits(false);
-    apply_hash_filter();
-    return false;
-  });
-
-}
-
-</script>
-
-
+
+
+<script type="application/javascript">
+
+function init_posts_list() {
+
+  function load_image(img) {
+    var src = $(img).attr('data-src');
+    if (src) {
+      $(img).attr('src', src);
+      $(img).on("load", function() {
+        img.removeAttribute('data-src');
+      });
+    }
+  }
+
+  function set_posts_visible(posts, visible) {
+    if (visible) {
+
+      // show bottom border by default
+      $(posts).removeClass('post-preview-last');
+
+      // apply limits if need be
+      var max_posts = 25;
+      var apply_limits = $('.posts-container').hasClass('posts-apply-limit');
+      if (apply_limits && posts.length > max_posts) {
+        posts = $(posts).slice(0, max_posts);
+      } else {
+        $('.posts-more a').addClass('hidden');
+      }
+
+      // apply last style
+      $(posts.slice(-1)[0]).addClass('post-preview-last');
+
+      $(posts).removeClass('hidden');
+      $(posts).find('img[data-src]').each(function(i, img) {
+        load_image(img);
+      });
+    } else {
+      $(posts).addClass('hidden');
+    }
+  }
+
+  function apply_hash_filter() {
+
+    // clear active state
+    $('.categories .active').removeClass('active');
+
+    // mark all posts invisible to start
+    set_posts_visible($('.posts-list').children('a'), false);
+
+    // if we have a hash filter
+    if (window.location.hash && window.location.hash.startsWith("#category:")) {
+
+      // mark posts that match the category visible
+      var page_category = window.location.hash.replace(/^#category:/, "");
+      page_category = decodeURIComponent(page_category)
+      var posts = $('.post-metadata').map(function(idx, script) {
+        var metadata = $.parseJSON($(script).html());
+        var post = null;
+        $.each(metadata.categories, function(idx, category) {
+          category = category.replace(/ /g,"_");
+          if ((page_category || '').toLowerCase() === "articles" || category === page_category) {
+            post = $(script).parent().get();
+            return false;
+          }
+        });
+        return post;
+      });
+      set_posts_visible(posts, true);
+
+      // mark the hash active
+      $('.categories li>a[href="' + decodeURIComponent(window.location.hash) + '"]').addClass('active');
+
+      // update the list_caption
+      var list_caption = $('.posts-list-caption');
+      var caption = (page_category || '').toLowerCase() === "articles"
+        ? list_caption.attr('data-caption')
+        : ('Category: ' + page_category.replace(/_/g," "));
+      list_caption.text(caption);
+
+    } else {
+
+      // no hash filter, make all posts visible (subject to max display)
+      set_posts_visible($('.posts-list').children(), true);
+
+      // reset list caption
+      var list_caption = $('.posts-list-caption');
+      list_caption.text(list_caption.attr('data-caption'));
+
+
+    }
+  }
+
+  // more articles
+  function apply_post_limits(apply) {
+    if (apply) {
+      $('.posts-container').addClass('posts-apply-limit');
+      $('.posts-more a').removeClass('hidden');
+    } else {
+      $('.posts-container').removeClass('posts-apply-limit');
+      $('.posts-more a').addClass('hidden');
+    }
+  }
+
+  // click handling for tags
+  $('.dt-tag').click(function(ev) {
+    window.location.hash = '#category:' + $(this).text().replace(/ /g, "_");
+    return false;
+  })
+
+  // hash filter handling
+  apply_hash_filter();
+  $(window).on('hashchange',function() {
+    apply_post_limits(true);
+    apply_hash_filter();
+  });
+
+  // more articles link
+  $('.posts-more a').click(function(e) {
+    e.preventDefault();
+    apply_post_limits(false);
+    apply_hash_filter();
+    return false;
+  });
+
+}
+
+</script>
+
+
 
 <div class="posts-container posts-with-sidebar posts-apply-limit l-screen-inset">
 <div class="posts-list">
 <h1 class="posts-list-caption" data-caption="Ludek&#39;s Blog About People Analytics">Ludek's Blog About People Analytics</h1>
+<a href="posts/2026-12-14-paying-to-peek-behind-a-paywall/" class="post-preview">
+<script class="post-metadata" type="text/json">{"categories":["generative ai","human-ai interaction","behavioral science","ai ethics"]}</script>
+<div class="metadata">
+<div class="publishedDate">Dec. 14, 2026</div>
+<div class="dt-authors">
+<div class="dt-author">Luděk Stehlík</div>
+</div>
+</div>
+<div class="thumbnail">
+<img src="posts/2026-12-14-paying-to-peek-behind-a-paywall/./human-ai-manuscript.png"/>
+</div>
+<div class="description">
+<h2>Paying to peek behind a paywall</h2>
+<div class="dt-tags">
+<div class="dt-tag">generative ai</div>
+<div class="dt-tag">human-ai interaction</div>
+<div class="dt-tag">behavioral science</div>
+<div class="dt-tag">ai ethics</div>
+</div>
+<p>I asked GenAI to write a hypothetical continuation from a paywalled article’s free preview, then wondered whether trying to satisfy my curiosity this way shortchanged the author.</p>
+</div>
+</a>
 <a href="posts/2026-12-10-ai-agent-personality-pairing/" class="post-preview">
 <script class="post-metadata" type="text/json">{"categories":["agentic ai","human-ai interaction","personality","bayesian statistics","open science"]}</script>
 <div class="metadata">
@@ -2307,7 +2329,7 @@ function init_posts_list() {
 </div>
 </a>
 <a href="posts/2026-12-08-people-analytics-that-comes-to-you/" class="post-preview">
-<script class="post-metadata" type="text/json">{"categories":["web apps","people analytics practice","agentic ai","people management","employee experience","evidence-based management","human-ai interaction"]}</script>
+<script class="post-metadata" type="text/json">{"categories":["web apps","people analytics practice","agentic ai","people management","employee experience","evidence-based management","human-ai interaction","ai ethics"]}</script>
 <div class="metadata">
 <div class="publishedDate">Dec. 8, 2026</div>
 <div class="dt-authors">
@@ -2327,6 +2349,7 @@ function init_posts_list() {
 <div class="dt-tag">employee experience</div>
 <div class="dt-tag">evidence-based management</div>
 <div class="dt-tag">human-ai interaction</div>
+<div class="dt-tag">ai ethics</div>
 </div>
 <p>You’re managing a fictional team for a quarter. An AI agent sends you five briefs. Which ones would you act on?</p>
 </div>
@@ -2378,29 +2401,6 @@ function init_posts_list() {
 <p>About an interesting paper on how AI affects hiring for junior technical folks, using what I'd consider a pretty credible causal identification strategy.</p>
 </div>
 </a>
-<a href="posts/2026-11-24-tabular-foundation-models-in-people-analytics/" class="post-preview">
-<script class="post-metadata" type="text/json">{"categories":["machine learning","ai","predictive analytics","web apps","employee turnover"]}</script>
-<div class="metadata">
-<div class="publishedDate">Nov. 24, 2026</div>
-<div class="dt-authors">
-<div class="dt-author">Luděk Stehlík</div>
-</div>
-</div>
-<div class="thumbnail">
-<img src="posts/2026-11-24-tabular-foundation-models-in-people-analytics/./app_screenshot.png"/>
-</div>
-<div class="description">
-<h2>Tabular Foundation Models in People Analytics?</h2>
-<div class="dt-tags">
-<div class="dt-tag">machine learning</div>
-<div class="dt-tag">ai</div>
-<div class="dt-tag">predictive analytics</div>
-<div class="dt-tag">web apps</div>
-<div class="dt-tag">employee turnover</div>
-</div>
-<p>Exploring whether TFMs can make predictive People Analytics easier - with a small browser app to try them out.</p>
-</div>
-</a>
 <a href="posts/2026-11-24-mindfulness-and-machiavellianism/" class="post-preview">
 <script class="post-metadata" type="text/json">{"categories":["personality","well-being","experiments","causal inference","mindfulness"]}</script>
 <div class="metadata">
@@ -2422,6 +2422,29 @@ function init_posts_list() {
 <div class="dt-tag">mindfulness</div>
 </div>
 <p>...at least when it’s used at work…</p>
+</div>
+</a>
+<a href="posts/2026-11-24-tabular-foundation-models-in-people-analytics/" class="post-preview">
+<script class="post-metadata" type="text/json">{"categories":["machine learning","ai","predictive analytics","web apps","employee turnover"]}</script>
+<div class="metadata">
+<div class="publishedDate">Nov. 24, 2026</div>
+<div class="dt-authors">
+<div class="dt-author">Luděk Stehlík</div>
+</div>
+</div>
+<div class="thumbnail">
+<img data-src="posts/2026-11-24-tabular-foundation-models-in-people-analytics/./app_screenshot.png"/>
+</div>
+<div class="description">
+<h2>Tabular Foundation Models in People Analytics?</h2>
+<div class="dt-tags">
+<div class="dt-tag">machine learning</div>
+<div class="dt-tag">ai</div>
+<div class="dt-tag">predictive analytics</div>
+<div class="dt-tag">web apps</div>
+<div class="dt-tag">employee turnover</div>
+</div>
+<p>Exploring whether TFMs can make predictive People Analytics easier - with a small browser app to try them out.</p>
 </div>
 </a>
 <a href="posts/2026-11-22-personality-and-body-language/" class="post-preview">
@@ -2538,7 +2561,7 @@ function init_posts_list() {
 </div>
 </a>
 <a href="posts/2026-11-11-face-reader/" class="post-preview">
-<script class="post-metadata" type="text/json">{"categories":["web apps","meetings","fun with data","validity","computer vision"]}</script>
+<script class="post-metadata" type="text/json">{"categories":["web apps","meetings","fun with data","validity","computer vision","ai ethics"]}</script>
 <div class="metadata">
 <div class="publishedDate">Nov. 12, 2026</div>
 <div class="dt-authors">
@@ -2556,12 +2579,13 @@ function init_posts_list() {
 <div class="dt-tag">fun with data</div>
 <div class="dt-tag">validity</div>
 <div class="dt-tag">computer vision</div>
+<div class="dt-tag">ai ethics</div>
 </div>
 <p>A week of tracking my facial expressions with a webcam.</p>
 </div>
 </a>
 <a href="posts/2026-11-10-detecting-personality-in-the-face-app/" class="post-preview">
-<script class="post-metadata" type="text/json">{"categories":["personality","big five","web apps","machine learning","embeddings","generative ai","fun with data","agentic ai","validity","computer vision"]}</script>
+<script class="post-metadata" type="text/json">{"categories":["personality","big five","web apps","machine learning","embeddings","generative ai","fun with data","agentic ai","validity","computer vision","ai ethics"]}</script>
 <div class="metadata">
 <div class="publishedDate">Nov. 11, 2026</div>
 <div class="dt-authors">
@@ -2584,6 +2608,7 @@ function init_posts_list() {
 <div class="dt-tag">agentic ai</div>
 <div class="dt-tag">validity</div>
 <div class="dt-tag">computer vision</div>
+<div class="dt-tag">ai ethics</div>
 </div>
 <p>Please still don't take it seriously 😉</p>
 </div>
@@ -5544,7 +5569,7 @@ function init_posts_list() {
 </div>
 </div>
 <div class="thumbnail">
-<img data-src="posts/2024-04-21-feedback-effect-on-performance/./effects_distribution.png"/>
+<img/>
 </div>
 <div class="description">
 <h2>Feedback can be a gift or a curse...</h2>
@@ -5650,7 +5675,7 @@ function init_posts_list() {
 </div>
 </div>
 <div class="thumbnail">
-<img data-src="posts/2024-02-15-video-interviews-and-biases/./video_backgrounds.png"/>
+<img/>
 </div>
 <div class="description">
 <h2>Biases introduced by video backgrounds during video interviews</h2>
@@ -7684,13 +7709,13 @@ function init_posts_list() {
 <div class="posts-sidebar">
 <div class="sidebar-section subscribe">
 <h3>Subscribe</h3>
-<form method='post' action='https://blogtrottr.com'>
-  <p>Enjoy this blog? Get notified of new posts via email:</p>
-  <input type='text' name='btr_email' />
-  <input type='hidden' name='btr_url'
-         value='https://blog-about-people-analytics.netlify.app/index.xml'/>
-  <input type='hidden' name='schedule_type' value='0' />
-  <input type='submit' value='Subscribe' />
+<form method='post' action='https://blogtrottr.com'>
+  <p>Enjoy this blog? Get notified of new posts via email:</p>
+  <input type='text' name='btr_email' />
+  <input type='hidden' name='btr_url'
+         value='https://blog-about-people-analytics.netlify.app/index.xml'/>
+  <input type='hidden' name='schedule_type' value='0' />
+  <input type='submit' value='Subscribe' />
 </form>
 </div>
 <div class="sidebar-section categories">
@@ -7698,7 +7723,7 @@ function init_posts_list() {
 <ul>
 <li>
 <a href="#category:articles">articles</a>
-<span class="category-count">(243)</span>
+<span class="category-count">(244)</span>
 </li>
 <li>
 <a href="#category:adaptive_methods">adaptive methods</a>
@@ -7717,6 +7742,10 @@ function init_posts_list() {
 <span class="category-count">(10)</span>
 </li>
 <li>
+<a href="#category:ai_ethics">ai ethics</a>
+<span class="category-count">(4)</span>
+</li>
+<li>
 <a href="#category:bayesian_networks">bayesian networks</a>
 <span class="category-count">(1)</span>
 </li>
@@ -7726,7 +7755,7 @@ function init_posts_list() {
 </li>
 <li>
 <a href="#category:behavioral_science">behavioral science</a>
-<span class="category-count">(5)</span>
+<span class="category-count">(6)</span>
 </li>
 <li>
 <a href="#category:big_five">big five</a>
@@ -7882,7 +7911,7 @@ function init_posts_list() {
 </li>
 <li>
 <a href="#category:generative_ai">generative ai</a>
-<span class="category-count">(34)</span>
+<span class="category-count">(35)</span>
 </li>
 <li>
 <a href="#category:glassdoor">glassdoor</a>
@@ -7902,7 +7931,7 @@ function init_posts_list() {
 </li>
 <li>
 <a href="#category:human-ai_interaction">human-ai interaction</a>
-<span class="category-count">(17)</span>
+<span class="category-count">(18)</span>
 </li>
 <li>
 <a href="#category:i/o_psychology">i/o psychology</a>
@@ -8151,35 +8180,7 @@ function init_posts_list() {
 <a href="#">More articles &raquo;</a>
 </div>
 </div>
-<!--/radix_placeholder_article_listing-->
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+<!--/radix_placeholder_article_listing-->
 
 <div class="d-title">
 <h1>Ludek’s Blog About People Analytics</h1>
