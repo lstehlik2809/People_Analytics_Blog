@@ -1,6 +1,40 @@
 # People Analytics News
 
-30-day digest through 2026-12-14 (Europe/Prague).
+30-day digest through 2026-12-15 (Europe/Prague).
+
+## 2026-12-15
+
+### [Coding agents in the social sciences](<https://www.anthropic.com/research/working-papers/2026-03>)
+
+The Anthropic Institute · Preprint · 2026-12-07
+
+A randomized trial involving 960 social scientists found that offering coding-agent access increased project starts but produced no detectable increase in completed papers after six months. Preregistered analyses distinguish adoption effects from early-adopter differences, although the follow-up is short and paper-quality measures rely on an LLM grader. (\[anthropic.com\](https://www.anthropic.com/research/working-papers/2026-03/coding-agents-in-the-social-sciences.pdf\#page=1))
+
+**Why it matters for practice** — When piloting coding agents in a people analytics team, measure completed, quality-checked analyses and downstream bottlenecks—not just adoption or projects started. Compare randomly assigned access groups rather than treating existing power users as evidence of productivity gains.
+
+### [The Agreement Trap in Human-AI Decision-Making](<https://arxiv.org/abs/2612.17588>)
+
+arXiv · Preprint · 2026-12-10
+
+This preprint derives conditions under which agreement between a screener and final assessor can reduce selection quality, illustrating the model with approximately 799,000 application records and testing sensitivity to assumed stage accuracy. Actual candidate quality is unobserved, so its estimated harm probabilities are model-dependent scenarios, not measured hiring losses.
+
+**Why it matters for practice** — For algorithmic shortlisting followed by human assessment, evaluate the combined pipeline rather than rewarding agreement with hiring managers alone. Consider independently assessing a random sample from the full applicant pool to estimate stage overlap and investigate whether screening adds useful information. (\[arxiv.org\](https://arxiv.org/html/2612.17588v1))
+
+### [Network methods outperform PCA in recovering dimensional structure from large language model item embeddings](<https://www.nature.com/articles/s44271-026-00559-9.pdf>)
+
+Communications Psychology · Peer-reviewed research · 2026-12-12
+
+Simulations crossing three item-generating LLMs with two embedding models found that exploratory graph analysis recovered dimensionality more accurately than PCA-based workflows, with a replication using an established questionnaire. The evidence concerns semantic item structure, not a replacement for validation using employee responses.
+
+**Why it matters for practice** — When screening AI-generated employee-survey or assessment items before a pilot, compare graph-based dimensionality estimates with PCA rather than accepting PCA-derived dimensions by default. Use the results to flag redundant or overlapping content, then validate the retained items with human response data.
+
+### [From Trust to Understanding: How AI Literacy Mediates Explainable AI effectiveness -- Experimental Evidence from HR Professionals](<https://arxiv.org/abs/2612.06582>)
+
+arXiv · Preprint · 2026-12-03
+
+In dashboard experiments with 410 German HR managers, explanation formats affected objective comprehension differently, and favorable perceptions did not reliably indicate understanding. Randomized comparisons between explanation formats support interface testing, but mock dashboards and measured—not randomized—AI literacy limit conclusions about workplace decisions or training effects. (\[arxiv.org\](https://arxiv.org/html/2612.06582v1))
+
+**Why it matters for practice** — Before releasing an AI-supported recruiting or workforce dashboard, test whether HR users correctly interpret outputs and limitations rather than relying on trust or usefulness ratings. Compare explanation formats across user groups instead of assuming that adding more explanation improves understanding.
 
 ## 2026-12-14
 
@@ -691,45 +725,3 @@ Journal of International Business Studies · Peer-reviewed research · 2026-11-0
 Researchers compared five language models’ country-level cultural estimates with a survey-based index covering 102 countries and territories. Despite strong overall alignment, the models systematically overstated Western individualism and understated it in Confucian East Asian societies relative to the benchmark.
 
 **Why it matters for practice** — Before using AI-generated cultural profiles to design a multinational employee survey or management program, compare them with current, context-specific evidence and avoid treating national averages as individual traits.
-
-## 2026-11-15
-
-### [Triggers of job insecurity: a latent transition approach to understanding how people construe threats to their jobs](<https://link.springer.com/article/10.1007/s10869-026-10162-8>)
-
-Journal of Business and Psychology · Peer-reviewed research · 2026-11-12
-
-Using worker surveys and latent profile and transition analyses, the researchers found that specific combinations of perceived threats were associated with greater job insecurity than diffuse uncertainty. Profiles also changed over time.
-
-**Why it matters for practice** — Employee surveys could distinguish concerns about personal job prospects, organizational changes and wider economic threats rather than relying on a single insecurity score. Repeated measurement may help teams see how concerns change during restructuring.
-
-### [Confidence intervals for the difference between proportions after multiple imputation: a simulation study comparing different strategies](<https://link.springer.com/article/10.1186/s12874-026-03072-z>)
-
-BMC Medical Research Methodology · Peer-reviewed research · 2026-11-11
-
-Simulations compared three confidence-interval methods for differences between proportions after multiple imputation. Wald intervals had inadequate coverage in small samples with extreme proportions, while Agresti-Caffo and Newcombe-Wilson methods performed better.
-
-**Why it matters for practice** — Analysts comparing promotion or attrition rates with missing data can consider alternatives to Wald intervals, especially for small groups or rare outcomes. The findings apply to the missing-data scenarios tested, not every imputation setting.
-
-### [The power of perception: the impact of inclusivity policies and diversity climate on employee well-being](<https://www.emerald.com/edi/article-abstract/doi/10.1108/EDI-02-2026-0123/1408508/The-power-of-perception-the-impact-of-inclusivity?redirectedFrom=fulltext>)
-
-Equality, Diversity and Inclusion: An International Journal · Peer-reviewed research · 2026-11-13
-
-A survey of 361 faculty and staff at a southeastern US university examined perceptions of inclusion policies, diversity climate and well-being. Favorable policy perceptions and diversity climate were associated with better reported outcomes, including job satisfaction and turnover intentions.
-
-**Why it matters for practice** — An inclusion assessment could measure employees’ experiences of policies and workplace climate alongside whether policies exist. The single-university survey cannot establish that policy perceptions caused the outcomes.
-
-### [Who Perceives Work Performance Improvements from Generative AI Use in Government, Early-Stage Diffusion? Exploring the Roles of Organizational Power and Motivation on Work Performance](<https://link.springer.com/article/10.1007/s11115-026-01060-x>)
-
-Public Organization Review · Peer-reviewed research · 2026-11-12
-
-In survey responses from 1,608 Korean civil servants, more frequent generative AI use and intrinsic motivation were associated with greater perceived performance benefits. The outcome was self-reported improvement, not independently measured productivity.
-
-**Why it matters for practice** — AI rollout evaluations can compare perceived benefits across usage and motivation levels while collecting separate evidence of work quality and productivity. The associations alone do not show that greater use causes better performance.
-
-### [The Coordination of Both Volunteers and Paid Staff in Nonprofit Organizations: A Scoping Review and Future Research Agenda](<https://onlinelibrary.wiley.com/doi/10.1002/nml.70073?af=R>)
-
-Nonprofit Management and Leadership · Peer-reviewed research · 2026-11-11
-
-A scoping review of 23 articles organized research on volunteer–staff coordination around organizational design, identity and culture, and relationships and communication. It found that structural and relational approaches are often studied separately.
-
-**Why it matters for practice** — Nonprofit workforce assessments can examine role boundaries and reporting structures alongside communication between volunteers and paid staff. The review identifies ways to frame an assessment rather than proving that a particular coordination practice works.

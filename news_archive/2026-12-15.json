@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-15",
+  "entries": [
+    {
+      "title": "Coding agents in the social sciences",
+      "source": "The Anthropic Institute",
+      "summary": "A randomized trial involving 960 social scientists found that offering coding-agent access increased project starts but produced no detectable increase in completed papers after six months. Preregistered analyses distinguish adoption effects from early-adopter differences, although the follow-up is short and paper-quality measures rely on an LLM grader. ([anthropic.com](https://www.anthropic.com/research/working-papers/2026-03/coding-agents-in-the-social-sciences.pdf#page=1))",
+      "why_it_matters": "When piloting coding agents in a people analytics team, measure completed, quality-checked analyses and downstream bottlenecks—not just adoption or projects started. Compare randomly assigned access groups rather than treating existing power users as evidence of productivity gains.",
+      "url": "https://www.anthropic.com/research/working-papers/2026-03",
+      "published_date": "2026-12-07",
+      "source_type": "Preprint",
+      "doi": null
+    },
+    {
+      "title": "The Agreement Trap in Human-AI Decision-Making",
+      "source": "arXiv",
+      "summary": "This preprint derives conditions under which agreement between a screener and final assessor can reduce selection quality, illustrating the model with approximately 799,000 application records and testing sensitivity to assumed stage accuracy. Actual candidate quality is unobserved, so its estimated harm probabilities are model-dependent scenarios, not measured hiring losses.",
+      "why_it_matters": "For algorithmic shortlisting followed by human assessment, evaluate the combined pipeline rather than rewarding agreement with hiring managers alone. Consider independently assessing a random sample from the full applicant pool to estimate stage overlap and investigate whether screening adds useful information. ([arxiv.org](https://arxiv.org/html/2612.17588v1))",
+      "url": "https://arxiv.org/abs/2612.17588",
+      "published_date": "2026-12-10",
+      "source_type": "Preprint",
+      "doi": "10.48550/arxiv.2612.17588"
+    },
+    {
+      "title": "Network methods outperform PCA in recovering dimensional structure from large language model item embeddings",
+      "source": "Communications Psychology",
+      "summary": "Simulations crossing three item-generating LLMs with two embedding models found that exploratory graph analysis recovered dimensionality more accurately than PCA-based workflows, with a replication using an established questionnaire. The evidence concerns semantic item structure, not a replacement for validation using employee responses.",
+      "why_it_matters": "When screening AI-generated employee-survey or assessment items before a pilot, compare graph-based dimensionality estimates with PCA rather than accepting PCA-derived dimensions by default. Use the results to flag redundant or overlapping content, then validate the retained items with human response data.",
+      "url": "https://www.nature.com/articles/s44271-026-00559-9.pdf",
+      "published_date": "2026-12-12",
+      "source_type": "Peer-reviewed research",
+      "doi": "10.1038/s44271-026-00559-9"
+    },
+    {
+      "title": "From Trust to Understanding: How AI Literacy Mediates Explainable AI effectiveness -- Experimental Evidence from HR Professionals",
+      "source": "arXiv",
+      "summary": "In dashboard experiments with 410 German HR managers, explanation formats affected objective comprehension differently, and favorable perceptions did not reliably indicate understanding. Randomized comparisons between explanation formats support interface testing, but mock dashboards and measured—not randomized—AI literacy limit conclusions about workplace decisions or training effects. ([arxiv.org](https://arxiv.org/html/2612.06582v1))",
+      "why_it_matters": "Before releasing an AI-supported recruiting or workforce dashboard, test whether HR users correctly interpret outputs and limitations rather than relying on trust or usefulness ratings. Compare explanation formats across user groups instead of assuming that adding more explanation improves understanding.",
+      "url": "https://arxiv.org/abs/2612.06582",
+      "published_date": "2026-12-03",
+      "source_type": "Preprint",
+      "doi": "10.48550/arxiv.2612.06582"
+    }
+  ]
+}
