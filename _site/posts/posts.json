@@ -1,5 +1,33 @@
 [
   {
+    "path": "posts/2026-12-15-night-shift/",
+    "title": "Night Shift: A People Analytics Escape Room",
+    "description": "Eight names are missing from the roster. You have £24,000 to spend and a train to catch. How many people actually quit?",
+    "author": [
+      {
+        "name": "Luděk Stehlík",
+        "url": "https://www.linkedin.com/in/ludekstehlik/"
+      }
+    ],
+    "date": "2026-12-15",
+    "categories": [
+      "web apps",
+      "people analytics practice",
+      "employee turnover",
+      "decision making",
+      "critical thinking",
+      "causal inference",
+      "generative ai",
+      "fun with data"
+    ],
+    "contents": "\nAs part of my exploration of the capabilities of OpenAI's new ChatGPT Astra 6.3, I created a lightweight digital version of a People Analytics escape room game.\nIt's 11:40 p.m. and you're at a railway station. Eight names have disappeared from the night-shift roster, and the station director is considering spending the entire staffing budget on a night-shift bonus. She'd like your advice. You'd quite like to catch the last train home at midnight 😧\nIt covers some key concepts PA folks come across pretty regularly - small samples, selection bias, correlation vs. causation, belief updating...\nStill, take it as a bit of fun rather than anything too serious. If your kids (or your parents) still have a rather vague idea of what you actually do in People Analytics, you can use it as a gentle and relatively entertaining intro to that. Or if, over the holidays, you get the feeling that you're starting to forget what your job is, just play it once and you'll be OK and ready for the next season 😉\nIt takes about 10-15 minutes, works on your phone and is available in English, French, German, Spanish and Czech. No sign-up needed.\n👉 https://lstehlik2809.github.io/night-shift/\nEnjoy!\n\n\n",
+    "preview": "posts/2026-12-15-night-shift/./night-shift.png",
+    "last_modified": "2026-12-15T12:38:15+00:00",
+    "input_file": {},
+    "preview_width": 1080,
+    "preview_height": 1350
+  },
+  {
     "path": "posts/2026-12-14-paying-to-peek-behind-a-paywall/",
     "title": "Paying to peek behind a paywall",
     "description": "I asked GenAI to write a hypothetical continuation from a paywalled article’s free preview. Then I had second thoughts 🤔",

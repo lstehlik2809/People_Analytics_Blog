@@ -7,7 +7,24 @@
     <description>Exploring People Analytics topics 
 </description>
     <generator>Distill</generator>
-    <lastBuildDate>Mon, 14 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>Night Shift: A People Analytics Escape Room</title>
+      <dc:creator>Luděk Stehlík</dc:creator>
+      <link>https://blog-about-people-analytics.netlify.app/posts/2026-12-15-night-shift</link>
+      <description>Eight names are missing from the roster. You have £24,000 to spend and a train to catch. How many people actually quit?</description>
+      <category>web apps</category>
+      <category>people analytics practice</category>
+      <category>employee turnover</category>
+      <category>decision making</category>
+      <category>critical thinking</category>
+      <category>causal inference</category>
+      <category>generative ai</category>
+      <category>fun with data</category>
+      <guid>https://blog-about-people-analytics.netlify.app/posts/2026-12-15-night-shift</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <media:content url="https://blog-about-people-analytics.netlify.app/posts/2026-12-15-night-shift/night-shift.png" medium="image" type="image/png" width="1080" height="1350"/>
+    </item>
     <item>
       <title>Paying to peek behind a paywall</title>
       <dc:creator>Luděk Stehlík</dc:creator>
