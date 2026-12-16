@@ -1,6 +1,48 @@
 # People Analytics News
 
-30-day digest through 2026-12-15 (Europe/Prague).
+30-day digest through 2026-12-16 (Europe/Prague).
+
+## 2026-12-16
+
+### [Getting the Measure of Socio-Economic Background in Organizations](<https://onlinelibrary.wiley.com/doi/full/10.1111/1748-8583.70084>)
+
+Human Resource Management Journal · Peer-reviewed research · 2026-12-07
+
+A comparison of socioeconomic-background indicators using 4,374 UK workers finds parental occupation the soundest measure for examining access to top jobs. The study evaluates data quality and predictive validity with demographic and qualification controls, although its weighted online-panel sample and UK context limit generalization.
+
+**Why it matters for practice** — When designing a UK social-mobility dashboard, consider prioritizing parental occupation rather than treating parental education, school type, and free-school-meal eligibility as interchangeable indicators. Use the paper's evaluation framework to assess missingness and relevance before extending the measure internationally.
+
+### [AI-Augmented Human Collaboration: A Field Experiment in Meeting Intentionality](<https://arxiv.org/abs/2612.18618>)
+
+arXiv · Preprint · 2026-12-11
+
+This preprint reports a randomized field experiment with 156 participants across 624 workplace meetings: AI-guided reflection improved self-reported goal clarity and preparedness compared with an AI logistics checklist. An active control and missing-data sensitivity analyses strengthen the comparison, but downstream behavioral evidence was mixed and better meeting effectiveness was not established.
+
+**Why it matters for practice** — For an AI meeting-support pilot, test preparation around purpose and success criteria rather than evaluating only automated notes or scheduling. Measure readiness separately from subsequent actions and meeting effectiveness, so improved preparation ratings are not mistaken for productivity gains.
+
+### [Motivational Antecedents of Counterproductive Work Behavior: An Organizing Framework for Hostile and Instrumental Motives](<https://onlinelibrary.wiley.com/doi/10.1111/peps.70050?af=R>)
+
+Personnel Psychology · Peer-reviewed research · 2026-12-05
+
+Interviews with 62 employees informed a measure distinguishing affiliation, conformity, status, and personal-assets motives for harmful workplace behavior. Subsequent measurement validation and latent-class analyses distinguish these motives from hostility and identify different combinations for interpersonal versus organization-directed behavior; this supports richer diagnosis, not claims about which intervention works.
+
+**Why it matters for practice** — When investigating misconduct patterns, consider measuring peer conformity, affiliation, and instrumental incentives alongside resentment rather than assuming harmful behavior reflects hostility alone. Use these dimensions to guide aggregate diagnostic research, not to infer an individual employee's motives from an incident.
+
+### [When challenges collide: How the co-occurrence of time pressure and competitive climate yields differential effects across timescales](<https://bpspsychub.onlinelibrary.wiley.com/doi/10.1111/joop.70175>)
+
+Journal of Occupational and Organizational Psychology · Peer-reviewed research · 2026-12-03
+
+Five weekly surveys of 282 employees separate within-person fluctuations from between-person differences in time pressure and competitive climate. Their combination was associated with rumination or lower self-worth at different timescales, without corresponding engagement amplification; the observational design does not establish causal effects.
+
+**Why it matters for practice** — When evaluating deadline-heavy work or internal competitions, collect repeated measures of rumination and self-worth alongside engagement. Analyze unusually competitive weeks separately from employees' typical perceptions instead of combining both into one cross-sectional interaction.
+
+### [When Job Demands Meet Job Resources: An (In)congruence Perspective on Work Design and Employee Well-Being](<https://onlinelibrary.wiley.com/doi/10.1111/1748-8583.70083>)
+
+Human Resource Management Journal · Peer-reviewed research · 2026-12-08
+
+Two-wave data from 205 healthcare employees use polynomial regression and response-surface analysis to examine cognitive demands jointly with psychosocial safety climate, finding high demands paired with low safety climate particularly unfavorable for strain. Self-reports from one Australian provider and concurrent measurement of strain and downstream outcomes limit causal and mediation interpretations.
+
+**Why it matters for practice** — In healthcare workforce diagnostics, examine the joint pattern of cognitive workload and perceived organizational commitment to psychological health rather than ranking workload alone. Consider response-surface analysis for this question, treating high-demand, low-support groups as priorities for further investigation rather than assuming the study proves an intervention effect.
 
 ## 2026-12-15
 
@@ -691,37 +733,3 @@ Personnel Review · Peer-reviewed research · 2026-11-06
 Three-wave data from 340 employees and 111 supervisors in India linked workplace and community embeddedness with resources, thriving, and supervisor-rated performance. Multiple sources strengthen the evidence beyond a single employee questionnaire, but both proposed mediators were measured together, leaving their sequence and causality unresolved.
 
 **Why it matters for practice** — When investigating why well-connected employees perform better, distinguish workplace embeddedness from community ties and add autonomy, collaboration, development opportunities, learning, and vitality to the measurement plan. Measure these repeatedly before using mediation results to justify a particular intervention.
-
-## 2026-11-16
-
-### [Does AI Reinforce Gender Stereotypes? Gender Bias in Job Descriptions Generated by 40+ Large Language Models](<https://onlinelibrary.wiley.com/doi/abs/10.1111/gwao.70291>)
-
-Gender, Work & Organization · Peer-reviewed research · 2026-11-10
-
-An audit of 48 language models compared 4,608 job descriptions generated from matched gender-neutral and gender-coded titles. Some measured differences persisted despite prompt changes; salary differences were not robust across all analyses, and applicant outcomes were not measured.
-
-**Why it matters for practice** — When using AI to draft vacancies, start with gender-neutral job titles and audit the resulting language and salary suggestions rather than relying on prompt corrections alone.
-
-### [When Does Workload Undermine Innovative Behavior? The Joint Moderating Roles of Empowering Leadership and Perceived Organizational Support](<https://onlinelibrary.wiley.com/doi/10.1111/jasp.70118?af=R>)
-
-Journal of Applied Social Psychology · Peer-reviewed research · 2026-11-10
-
-Across three waves of data from 349 employees and 30 supervisors at one Chinese firm, workload was associated with greater exhaustion and lower innovative behavior. The observational design does not establish that workload caused either outcome.
-
-**Why it matters for practice** — When investigating a decline in innovation, analyze workload and exhaustion alongside employees’ perceptions of managerial and organizational support rather than treating innovation scores in isolation.
-
-### [Between support and effort: how managerial need support and employee need crafting longitudinally associate with employee basic psychological needs](<https://link.springer.com/article/10.1007/s11031-026-10290-x>)
-
-Motivation and Emotion · Peer-reviewed research · 2026-11-03
-
-In a three-wave study of US and UK employees, managerial support and employees’ own job-crafting behaviors had different associations with autonomy, competence, and relatedness. Of 796 initial participants, 500 completed the final wave; the associations do not establish causation.
-
-**Why it matters for practice** — In an employee-listening program, measure autonomy, competence, and connection separately, alongside manager support and employees’ opportunities to shape their work, rather than relying on a single needs score.
-
-### [When AI thinks about culture: comparing language-based and empirical measures of individualism–collectivism](<https://link.springer.com/article/10.1057/s41267-026-00913-3>)
-
-Journal of International Business Studies · Peer-reviewed research · 2026-11-09
-
-Researchers compared five language models’ country-level cultural estimates with a survey-based index covering 102 countries and territories. Despite strong overall alignment, the models systematically overstated Western individualism and understated it in Confucian East Asian societies relative to the benchmark.
-
-**Why it matters for practice** — Before using AI-generated cultural profiles to design a multinational employee survey or management program, compare them with current, context-specific evidence and avoid treating national averages as individual traits.
