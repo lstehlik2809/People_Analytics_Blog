@@ -21,7 +21,7 @@ from zoneinfo import ZoneInfo, ZoneInfoNotFoundError
 
 ROOT = Path(__file__).resolve().parents[1]
 PROMPT = Path(__file__).with_name("news_prompt.txt")
-MODEL = "gpt-6.1-sol"
+MODEL = "gpt-6.2-sol"
 TITLE = "People Analytics News"
 BASE_URL = "https://blog-about-people-analytics.netlify.app/"
 MAX_ENTRIES = 5
