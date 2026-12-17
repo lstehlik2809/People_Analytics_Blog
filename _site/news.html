@@ -2231,20 +2231,44 @@ Enable JavaScript to see the news here, or open the RSS feed or Markdown digest 
     return time;
   }
 
-  function buildEntry(entry) {
-    const url = new URL(entry.url);
-    if (!['https:', 'http:'].includes(url.protocol) || url.username || url.password) {
-      throw new Error('Invalid source URL');
+  function newsLink(label, address) {
+    let url;
+    try {
+      url = new URL(address);
+    } catch {
+      return null;
     }
-
-    const article = document.createElement('article');
-    article.className = 'news-entry';
-    const heading = document.createElement('h3');
+    if (!['https:', 'http:'].includes(url.protocol) || url.username || url.password) {
+      return null;
+    }
     const link = document.createElement('a');
     link.href = url.href;
     link.target = '_blank';
     link.rel = 'noopener';
-    link.textContent = entry.title;
+    link.textContent = label;
+    return link;
+  }
+
+  function appendNewsText(parent, text) {
+    // Support inline links only. Keep all other content as literal text.
+    const pattern = /\[([^\[\]]+)\]\((https?:\/\/(?:[^\s()<>]|\([^\s()<>]*\))+)\)/gi;
+    let start = 0;
+    for (const match of text.matchAll(pattern)) {
+      const link = newsLink(match[1], match[2]);
+      if (!link) continue;
+      parent.append(text.slice(start, match.index), link);
+      start = match.index + match[0].length;
+    }
+    parent.append(text.slice(start));
+  }
+
+  function buildEntry(entry) {
+    const link = newsLink(entry.title, entry.url);
+    if (!link) throw new Error('Invalid source URL');
+
+    const article = document.createElement('article');
+    article.className = 'news-entry';
+    const heading = document.createElement('h3');
     heading.append(link);
 
     const source = document.createElement('p');
@@ -2252,11 +2276,12 @@ Enable JavaScript to see the news here, or open the RSS feed or Markdown digest 
     source.append(`${entry.source} · ${entry.source_type} · `, timeLabel(entry.published_date));
 
     const summary = document.createElement('p');
-    summary.textContent = entry.summary;
+    appendNewsText(summary, entry.summary);
     const practice = document.createElement('p');
     const label = document.createElement('strong');
     label.textContent = 'Why it matters for practice';
-    practice.append(label, ` — ${entry.why_it_matters}`);
+    practice.append(label, ' — ');
+    appendNewsText(practice, entry.why_it_matters);
 
     article.append(heading, source, summary, practice);
     return article;
