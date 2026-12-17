@@ -1,6 +1,32 @@
 # People Analytics News
 
-30-day digest through 2026-12-16 (Europe/Prague).
+30-day digest through 2026-12-17 (Europe/Prague).
+
+## 2026-12-17
+
+### [Multi-source Process Data Boosts Bayesian Item Compromise Detection: Integrating Responses, Response Times, and Fixation Counts](<https://www.cambridge.org/core/journals/psychometrika/article/multisource-process-data-boosts-bayesian-item-compromise-detection-integrating-responses-response-times-and-fixation-counts/7BADA1FE3CAD0894572F1AB6F8DAF472>)
+
+Psychometrika · Peer-reviewed research · 2026-12-14
+
+Simulation comparisons, including one calibrated from observed assessment data, found that response times substantially improved detection of compromised test items beyond accuracy alone; eye-fixation counts generally added modest gains. Deliberately normalized response times defeated accurate change-point localization even when gaze retained a preknowledge signal.
+
+**Why it matters for practice** — For repeatedly administered hiring or certification assessments, evaluate item-level monitoring that combines accuracy and response times before investing in eye tracking. Use alerts to trigger item review rather than accuse candidates: the evidence is simulation-based and explicitly shows conditions where detection fails.
+
+### [Champion, bystander, or barrier? Investigating recruiters as gatekeepers of opportunity for older workers](<https://link.springer.com/article/10.1007/s10869-026-10169-1>)
+
+Journal of Business and Psychology · Peer-reviewed research · 2026-12-04
+
+Interviews with 16 Australian recruiters averaging 16 years of experience identified client resistance, commercial pressures, and coded suitability judgments as constraints on advocacy for older applicants. The cross-industry accounts offer concrete audit hypotheses, but describe recruiters’ interpretations rather than independently observed hiring behavior.
+
+**Why it matters for practice** — In agency-mediated recruitment, examine age-related differences separately at recruiter submission and client progression, and review rejection reasons such as overqualification or cultural fit against explicit job requirements. This can help locate potential barriers that an overall hiring-rate comparison would obscure.
+
+### [Deep Variational Cognitive Diagnosis: A Scalable and Monotonic Generative Framework for the Additive Log-Linear Generalized Diagnostic Model](<https://www.cambridge.org/core/journals/psychometrika/article/deep-variational-cognitive-diagnosis-a-scalable-and-monotonic-generative-framework-for-the-additive-loglinear-generalized-diagnostic-model/67A1B2792F99A1C29E8087AC433D1930>)
+
+Psychometrika · Peer-reviewed research · 2026-12-11
+
+A neural estimation method retained interpretable diagnostic item parameters while enabling fast scoring across many skills, with simulations extending to 25 attributes and applications to two educational assessments. Comparisons supported agreement with exact estimation where feasible, but the method assumes a correct item-to-skill mapping and additive skill effects.
+
+**Why it matters for practice** — For large-scale workforce learning assessments that classify mastery across many skills, benchmark this approach when conventional diagnostic estimation becomes computationally impractical. Validate the skill mapping and classification accuracy locally before using profiles to assign training; workplace applications were not tested.
 
 ## 2026-12-16
 
@@ -699,37 +725,3 @@ Journal of Occupational and Organizational Psychology · Peer-reviewed research 
 A daily diary study of 156 South Korean construction workers, providing 1,404 observations, linked daily task interdependence with task reflection and knowledge sharing. Within-person analyses distinguish day-to-day fluctuations from stable employee differences, although the observational design does not establish that increasing reflection causes sharing.
 
 **Why it matters for practice** — When investigating coordination problems in interdependent work, measure daily task demands, reflection, and knowledge sharing rather than relying only on a one-time engagement survey. Use the findings to motivate a controlled pilot of brief task reviews, not to justify a company-wide intervention without testing.
-
-## 2026-11-17
-
-### [A technical framework for HR-driven imbalanced classification: pipeline architecture, oversampling algorithms, ablation analysis, and threshold engineering for data scientist job-change prediction](<https://www.nature.com/articles/s41598-026-77466-w_reference.pdf>)
-
-Scientific Reports · Peer-reviewed research · 2026-11-15
-
-Using 19,158 records, the study compared 90 model–sampling configurations and directly demonstrated that oversampling before cross-validation inflated AUC enough to reverse model rankings. Feature ablations strengthen its engineering lessons, but the outcome is self-reported job-change propensity, not verified turnover.
-
-**Why it matters for practice** — When building retention-risk models, keep oversampling inside training folds and compare against an unresampled baseline before accepting apparent improvements. Evaluate decision thresholds separately rather than treating a model trained on intentions as a validated predictor of actual departures.
-
-### [A Taxonomy-Driven Synthetic Dataset for Retrieval Effectiveness and Fairness Evaluation in Hiring](<https://arxiv.org/abs/2611.09178>)
-
-arXiv · Preprint · 2026-11-06
-
-This preprint benchmarks candidate retrieval using multilingual synthetic profiles, demographic counterfactual twins, and comparisons with real historical interactions. General-purpose embedding rankings did not reliably predict hiring-task performance; applicability is limited by synthetic relevance labels, small-scale human validation, and coverage concentrated in European languages and technology roles.
-
-**Why it matters for practice** — When selecting a model for multilingual talent search, test job-specific ranking quality alongside gender-perturbation sensitivity in each deployment language. Use the benchmark as an initial diagnostic, then validate shortlisted models on representative local profiles rather than choosing from general leaderboard scores alone.
-
-### [Rethinking how employee innovation is enabled at work: a process analysis of HR bundles and innovative work behaviors](<https://www.emerald.com/joepp/article-abstract/doi/10.1108/JOEPP-03-2026-0337/1406752/Rethinking-how-employee-innovation-is-enabled-at?redirectedFrom=fulltext>)
-
-Journal of Organizational Effectiveness: People and Performance · Peer-reviewed research · 2026-11-04
-
-A three-firm consulting case study combined 34 interviews across hierarchical levels with organizational documents to examine how innovation opportunities evolve. It identifies reciprocal patterns in which demonstrated innovation changes employees’ subsequent discretion, offering a contextual explanation rather than a causal estimate of HR-practice effectiveness.
-
-**Why it matters for practice** — When comparing innovation ratings across career stages, measure permission and opportunity to innovate alongside idea generation and implementation. In consulting work, investigate whether low observed innovation reflects restricted discretion before interpreting it as an individual capability deficit.
-
-### [Job resources and thriving sequentially explain the effects of on- and off-the-job embeddedness on performance](<https://www.emerald.com/pr/article/doi/10.1108/PR-02-2026-0186/1407233/Job-resources-and-thriving-sequentially-explain>)
-
-Personnel Review · Peer-reviewed research · 2026-11-06
-
-Three-wave data from 340 employees and 111 supervisors in India linked workplace and community embeddedness with resources, thriving, and supervisor-rated performance. Multiple sources strengthen the evidence beyond a single employee questionnaire, but both proposed mediators were measured together, leaving their sequence and causality unresolved.
-
-**Why it matters for practice** — When investigating why well-connected employees perform better, distinguish workplace embeddedness from community ties and add autonomy, collaboration, development opportunities, learning, and vitality to the measurement plan. Measure these repeatedly before using mediation results to justify a particular intervention.

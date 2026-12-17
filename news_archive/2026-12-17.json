@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-17",
+  "entries": [
+    {
+      "title": "Multi-source Process Data Boosts Bayesian Item Compromise Detection: Integrating Responses, Response Times, and Fixation Counts",
+      "source": "Psychometrika",
+      "summary": "Simulation comparisons, including one calibrated from observed assessment data, found that response times substantially improved detection of compromised test items beyond accuracy alone; eye-fixation counts generally added modest gains. Deliberately normalized response times defeated accurate change-point localization even when gaze retained a preknowledge signal.",
+      "why_it_matters": "For repeatedly administered hiring or certification assessments, evaluate item-level monitoring that combines accuracy and response times before investing in eye tracking. Use alerts to trigger item review rather than accuse candidates: the evidence is simulation-based and explicitly shows conditions where detection fails.",
+      "url": "https://www.cambridge.org/core/journals/psychometrika/article/multisource-process-data-boosts-bayesian-item-compromise-detection-integrating-responses-response-times-and-fixation-counts/7BADA1FE3CAD0894572F1AB6F8DAF472",
+      "published_date": "2026-12-14",
+      "source_type": "Peer-reviewed research",
+      "doi": "10.1017/psy.2026.10168"
+    },
+    {
+      "title": "Champion, bystander, or barrier? Investigating recruiters as gatekeepers of opportunity for older workers",
+      "source": "Journal of Business and Psychology",
+      "summary": "Interviews with 16 Australian recruiters averaging 16 years of experience identified client resistance, commercial pressures, and coded suitability judgments as constraints on advocacy for older applicants. The cross-industry accounts offer concrete audit hypotheses, but describe recruiters’ interpretations rather than independently observed hiring behavior.",
+      "why_it_matters": "In agency-mediated recruitment, examine age-related differences separately at recruiter submission and client progression, and review rejection reasons such as overqualification or cultural fit against explicit job requirements. This can help locate potential barriers that an overall hiring-rate comparison would obscure.",
+      "url": "https://link.springer.com/article/10.1007/s10869-026-10169-1",
+      "published_date": "2026-12-04",
+      "source_type": "Peer-reviewed research",
+      "doi": "10.1007/s10869-026-10169-1"
+    },
+    {
+      "title": "Deep Variational Cognitive Diagnosis: A Scalable and Monotonic Generative Framework for the Additive Log-Linear Generalized Diagnostic Model",
+      "source": "Psychometrika",
+      "summary": "A neural estimation method retained interpretable diagnostic item parameters while enabling fast scoring across many skills, with simulations extending to 25 attributes and applications to two educational assessments. Comparisons supported agreement with exact estimation where feasible, but the method assumes a correct item-to-skill mapping and additive skill effects.",
+      "why_it_matters": "For large-scale workforce learning assessments that classify mastery across many skills, benchmark this approach when conventional diagnostic estimation becomes computationally impractical. Validate the skill mapping and classification accuracy locally before using profiles to assign training; workplace applications were not tested.",
+      "url": "https://www.cambridge.org/core/journals/psychometrika/article/deep-variational-cognitive-diagnosis-a-scalable-and-monotonic-generative-framework-for-the-additive-loglinear-generalized-diagnostic-model/67A1B2792F99A1C29E8087AC433D1930",
+      "published_date": "2026-12-11",
+      "source_type": "Peer-reviewed research",
+      "doi": "10.1017/psy.2026.10165"
+    }
+  ]
+}
