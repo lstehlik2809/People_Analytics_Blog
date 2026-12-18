@@ -1,6 +1,48 @@
 # People Analytics News
 
-30-day digest through 2026-12-17 (Europe/Prague).
+30-day digest through 2026-12-18 (Europe/Prague).
+
+## 2026-12-18
+
+### [Effects of a Smartphone-Based Well-being Training in Resident Physicians: A Randomized Clinical Trial](<https://link.springer.com/article/10.1007/s11606-026-11045-7>)
+
+Journal of General Internal Medicine · Peer-reviewed research · 2026-12-14
+
+The trial randomized 508 resident physicians to a four-week meditation app or to well-being resources. The app group reported greater improvements in stress and burnout at four weeks, but the differences were not sustained at the three-month follow-up.
+
+**Why it matters for practice** — If a residency program pilots an app during demanding rotations, measure stress and burnout both at the end of the pilot and three months later. Use the app as a short-term option, not a substitute for addressing workload or scheduling.
+
+### [The Effects of Teacher-Facing Generative AI: National K-12 Evidence](<https://bfi.uchicago.edu/working-papers/the-effects-of-teacher-facing-generative-ai-national-k-12-evidence/?occurrence_id=0>)
+
+Becker Friedman Institute · Preprint · 2026-12-14
+
+This working paper linked U.S. school district procurement records to student achievement and used differences in adoption timing to estimate gains of 0.066 standard deviations after two years, with larger estimates in middle schools. Platform logs and principal surveys showed increased use, but the nonrandom rollout does not isolate the contribution of teacher training.
+
+**Why it matters for practice** — When evaluating a district rollout, track whether teachers use the tools to adapt instructional materials, not just whether they log in. Compare student outcomes by grade band against schools that have not yet adopted, and test training separately if deciding how much to invest in it.
+
+### [Teachers' appraisals of organizational support practices in higher vocational colleges: preliminary measurement evaluation and priority needs assessment](<https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.1981357/full>)
+
+Frontiers in Psychology · Peer-reviewed research · 2026-12-14
+
+A survey of 364 teachers across 10 vocational colleges compared current and desired support practices. The same two support areas remained the leading priorities when each college was omitted in turn, though the exact order varied and the instrument has not been validated outside this setting.
+
+**Why it matters for practice** — When deciding which staff support practices to improve, ask teachers to rate both what they receive and what they need rather than relying on a single overall support score. Check whether the leading priorities hold when you leave out one campus at a time before committing resources.
+
+### [Imbalance at work: school justice variability as a dynamic risk factor for teacher stress and well-being](<https://www.nature.com/articles/s41599-026-09867-1?error=cookies_not_supported>)
+
+Humanities and Social Sciences Communications · Peer-reviewed research · 2026-12-07
+
+Five days of surveys from 172 secondary school teachers in China let researchers distinguish how fair treatment felt on average from how much it varied within each teacher's week. Greater fluctuation was associated with lower well-being at a short follow-up, but the study cannot establish causation.
+
+**Why it matters for practice** — If a school is investigating staff stress, use a brief daily pulse to measure both the average and the variability of perceived fairness. Use large swings as a prompt to investigate inconsistent treatment or communication, not as proof of a management problem.
+
+### [Virtual reality versus conventional warehouse safety training: a Kirkpatrick-based comparison of learner reactions, knowledge, and knowledge transfer](<https://www.nature.com/articles/s41598-026-79212-8?error=cookies_not_supported>)
+
+Scientific Reports · Peer-reviewed research · 2026-12-11
+
+A comparison of virtual reality and lecture-based warehouse safety training in 66 engineering students found no clear difference in knowledge or task performance. The study included observed tasks in a real warehouse three weeks later, but only 20 students took that test, so the result does not establish equivalence.
+
+**Why it matters for practice** — Before replacing classroom safety training with virtual reality, pilot both formats with warehouse staff and score how well they perform the same tasks on site several weeks later. Do not use enjoyment or an immediate quiz as a substitute for observed performance.
 
 ## 2026-12-17
 
@@ -683,45 +725,3 @@ European Journal of Futures Research · Peer-reviewed research · 2026-11-07
 A randomized trial of 67 psychotherapists compared six weeks of self-compassion-oriented writing, free writing, and a control condition, with both writing groups reporting greater reductions in emotional exhaustion than controls. The direct comparison and one-month follow-up are useful, but the small, non-preregistered study lacked an attention-matched control and found limited immediate superiority of structured over free writing.
 
 **Why it matters for practice** — For a psychotherapy workforce considering a voluntary writing-based support pilot, compare structured prompts with simpler free writing rather than assuming the specialized format adds value. Measure exhaustion and cynicism separately at baseline, completion, and follow-up before deciding whether to expand the program.
-
-## 2026-11-18
-
-### [Autism and personality testing: Improving reactions and mitigating adverse impact risk in hiring contexts](<https://bpspsychub.onlinelibrary.wiley.com/doi/10.1111/joop.70171>)
-
-Journal of Occupational and Organizational Psychology · Peer-reviewed research · 2026-11-14
-
-Comparing general and work-contextualized personality tests under applicant-like conditions, the study found that contextualization improved reactions but widened autistic–non-autistic score gaps and showed measurement bias. Testing both reactions and measurement invariance makes this useful for assessment design, although it does not establish effects on actual hiring outcomes.
-
-**Why it matters for practice** — Before replacing a general personality assessment with work-specific wording, evaluate subgroup score differences and measurement invariance alongside applicant reactions. Better acceptance of a test should not be treated as evidence of more equitable measurement.
-
-### [Age bias in resume screening: are HR professionals more biased than ChatGPT?](<https://link.springer.com/article/10.1007/s10869-026-10164-6>)
-
-Journal of Business and Psychology · Peer-reviewed research · 2026-11-14
-
-Two studies compared 800 HR professionals with 3,200 ChatGPT evaluations across younger and older applicants: the model penalized older applicants under both qualification conditions, while professionals did so when qualifications were ambiguous. The human–AI comparison and qualification contrast offer useful audit scenarios, but resume ratings do not establish real-world hiring effects or generalize automatically to other models.
-
-**Why it matters for practice** — When auditing resume screening, test age differences separately for clearly qualified and borderline applicants, including intersections with gender and job type. Compare human and automated evaluations rather than assuming either provides an unbiased benchmark.
-
-### [Meta-analysis with JASP, Part I: Classical approaches](<https://www.cambridge.org/core/journals/research-synthesis-methods/article/metaanalysis-with-jasp-part-i-classical-approaches/9366F63BD4692440C84AD0AA2C118939>)
-
-Research Synthesis Methods · Peer-reviewed research · 2026-11-06
-
-This tutorial demonstrates graphical workflows for meta-analysis through three worked datasets, including multilevel and multivariate models with cluster-robust standard errors. Its concrete treatment of dependent effect sizes makes it worth opening for evidence synthesis, rather than as new evidence about any particular workforce intervention.
-
-**Why it matters for practice** — When pooling training, selection, or wellbeing evaluations that report multiple outcomes from the same participants, model the dependence instead of treating every effect as independent. The worked examples provide an accessible route to examining heterogeneity and reporting prediction intervals.
-
-### [Auditing a Moving Target: Evidence Anchoring and the Expiry of Fairness Audits of Provider-Served Language Models](<https://arxiv.org/abs/2611.20901>)
-
-arXiv · Preprint · 2026-11-16
-
-This preprint repeats controlled founder-evaluation audits over 13 months, using 248,400 API calls, and finds that bias patterns changed even under an unchanged model identifier. Identical prompts, name-clustered inference, and a shorter-interval replication strengthen the comparison, but the task concerns investment rather than hiring and cannot identify the mechanism behind serving changes.
-
-**Why it matters for practice** — For LLM-assisted people decisions, retain a fixed audit set and rerun it periodically and after model replacements instead of treating an unchanged identifier as proof that earlier fairness results remain valid. Record the model identifier, collection date, prompts, and outputs so comparisons remain interpretable.
-
-### [Task reflexivity as a pathway linking task interdependence and knowledge sharing](<https://bpspsychub.onlinelibrary.wiley.com/doi/10.1111/joop.70173>)
-
-Journal of Occupational and Organizational Psychology · Peer-reviewed research · 2026-11-17
-
-A daily diary study of 156 South Korean construction workers, providing 1,404 observations, linked daily task interdependence with task reflection and knowledge sharing. Within-person analyses distinguish day-to-day fluctuations from stable employee differences, although the observational design does not establish that increasing reflection causes sharing.
-
-**Why it matters for practice** — When investigating coordination problems in interdependent work, measure daily task demands, reflection, and knowledge sharing rather than relying only on a one-time engagement survey. Use the findings to motivate a controlled pilot of brief task reviews, not to justify a company-wide intervention without testing.

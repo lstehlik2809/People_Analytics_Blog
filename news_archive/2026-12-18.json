@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-18",
+  "entries": [
+    {
+      "title": "Effects of a Smartphone-Based Well-being Training in Resident Physicians: A Randomized Clinical Trial",
+      "source": "Journal of General Internal Medicine",
+      "summary": "The trial randomized 508 resident physicians to a four-week meditation app or to well-being resources. The app group reported greater improvements in stress and burnout at four weeks, but the differences were not sustained at the three-month follow-up.",
+      "why_it_matters": "If a residency program pilots an app during demanding rotations, measure stress and burnout both at the end of the pilot and three months later. Use the app as a short-term option, not a substitute for addressing workload or scheduling.",
+      "url": "https://link.springer.com/article/10.1007/s11606-026-11045-7",
+      "published_date": "2026-12-14",
+      "source_type": "Peer-reviewed research",
+      "doi": "10.1007/s11606-026-11045-7"
+    },
+    {
+      "title": "The Effects of Teacher-Facing Generative AI: National K-12 Evidence",
+      "source": "Becker Friedman Institute",
+      "summary": "This working paper linked U.S. school district procurement records to student achievement and used differences in adoption timing to estimate gains of 0.066 standard deviations after two years, with larger estimates in middle schools. Platform logs and principal surveys showed increased use, but the nonrandom rollout does not isolate the contribution of teacher training.",
+      "why_it_matters": "When evaluating a district rollout, track whether teachers use the tools to adapt instructional materials, not just whether they log in. Compare student outcomes by grade band against schools that have not yet adopted, and test training separately if deciding how much to invest in it.",
+      "url": "https://bfi.uchicago.edu/working-papers/the-effects-of-teacher-facing-generative-ai-national-k-12-evidence/?occurrence_id=0",
+      "published_date": "2026-12-14",
+      "source_type": "Preprint",
+      "doi": null
+    },
+    {
+      "title": "Teachers' appraisals of organizational support practices in higher vocational colleges: preliminary measurement evaluation and priority needs assessment",
+      "source": "Frontiers in Psychology",
+      "summary": "A survey of 364 teachers across 10 vocational colleges compared current and desired support practices. The same two support areas remained the leading priorities when each college was omitted in turn, though the exact order varied and the instrument has not been validated outside this setting.",
+      "why_it_matters": "When deciding which staff support practices to improve, ask teachers to rate both what they receive and what they need rather than relying on a single overall support score. Check whether the leading priorities hold when you leave out one campus at a time before committing resources.",
+      "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.1981357/full",
+      "published_date": "2026-12-14",
+      "source_type": "Peer-reviewed research",
+      "doi": "10.3389/fpsyg.2026.1981357"
+    },
+    {
+      "title": "Imbalance at work: school justice variability as a dynamic risk factor for teacher stress and well-being",
+      "source": "Humanities and Social Sciences Communications",
+      "summary": "Five days of surveys from 172 secondary school teachers in China let researchers distinguish how fair treatment felt on average from how much it varied within each teacher's week. Greater fluctuation was associated with lower well-being at a short follow-up, but the study cannot establish causation.",
+      "why_it_matters": "If a school is investigating staff stress, use a brief daily pulse to measure both the average and the variability of perceived fairness. Use large swings as a prompt to investigate inconsistent treatment or communication, not as proof of a management problem.",
+      "url": "https://www.nature.com/articles/s41599-026-09867-1?error=cookies_not_supported",
+      "published_date": "2026-12-07",
+      "source_type": "Peer-reviewed research",
+      "doi": "10.1057/s41599-026-09867-1"
+    },
+    {
+      "title": "Virtual reality versus conventional warehouse safety training: a Kirkpatrick-based comparison of learner reactions, knowledge, and knowledge transfer",
+      "source": "Scientific Reports",
+      "summary": "A comparison of virtual reality and lecture-based warehouse safety training in 66 engineering students found no clear difference in knowledge or task performance. The study included observed tasks in a real warehouse three weeks later, but only 20 students took that test, so the result does not establish equivalence.",
+      "why_it_matters": "Before replacing classroom safety training with virtual reality, pilot both formats with warehouse staff and score how well they perform the same tasks on site several weeks later. Do not use enjoyment or an immediate quiz as a substitute for observed performance.",
+      "url": "https://www.nature.com/articles/s41598-026-79212-8?error=cookies_not_supported",
+      "published_date": "2026-12-11",
+      "source_type": "Peer-reviewed research",
+      "doi": "10.1038/s41598-026-79212-8"
+    }
+  ]
+}

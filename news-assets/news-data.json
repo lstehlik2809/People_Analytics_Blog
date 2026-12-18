@@ -1,6 +1,61 @@
 {
-  "as_of": "2026-12-17",
+  "as_of": "2026-12-18",
   "days": [
+    {
+      "date": "2026-12-18",
+      "entries": [
+        {
+          "title": "Effects of a Smartphone-Based Well-being Training in Resident Physicians: A Randomized Clinical Trial",
+          "source": "Journal of General Internal Medicine",
+          "summary": "The trial randomized 508 resident physicians to a four-week meditation app or to well-being resources. The app group reported greater improvements in stress and burnout at four weeks, but the differences were not sustained at the three-month follow-up.",
+          "why_it_matters": "If a residency program pilots an app during demanding rotations, measure stress and burnout both at the end of the pilot and three months later. Use the app as a short-term option, not a substitute for addressing workload or scheduling.",
+          "url": "https://link.springer.com/article/10.1007/s11606-026-11045-7",
+          "published_date": "2026-12-14",
+          "source_type": "Peer-reviewed research",
+          "doi": "10.1007/s11606-026-11045-7"
+        },
+        {
+          "title": "The Effects of Teacher-Facing Generative AI: National K-12 Evidence",
+          "source": "Becker Friedman Institute",
+          "summary": "This working paper linked U.S. school district procurement records to student achievement and used differences in adoption timing to estimate gains of 0.066 standard deviations after two years, with larger estimates in middle schools. Platform logs and principal surveys showed increased use, but the nonrandom rollout does not isolate the contribution of teacher training.",
+          "why_it_matters": "When evaluating a district rollout, track whether teachers use the tools to adapt instructional materials, not just whether they log in. Compare student outcomes by grade band against schools that have not yet adopted, and test training separately if deciding how much to invest in it.",
+          "url": "https://bfi.uchicago.edu/working-papers/the-effects-of-teacher-facing-generative-ai-national-k-12-evidence/?occurrence_id=0",
+          "published_date": "2026-12-14",
+          "source_type": "Preprint",
+          "doi": null
+        },
+        {
+          "title": "Teachers' appraisals of organizational support practices in higher vocational colleges: preliminary measurement evaluation and priority needs assessment",
+          "source": "Frontiers in Psychology",
+          "summary": "A survey of 364 teachers across 10 vocational colleges compared current and desired support practices. The same two support areas remained the leading priorities when each college was omitted in turn, though the exact order varied and the instrument has not been validated outside this setting.",
+          "why_it_matters": "When deciding which staff support practices to improve, ask teachers to rate both what they receive and what they need rather than relying on a single overall support score. Check whether the leading priorities hold when you leave out one campus at a time before committing resources.",
+          "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.1981357/full",
+          "published_date": "2026-12-14",
+          "source_type": "Peer-reviewed research",
+          "doi": "10.3389/fpsyg.2026.1981357"
+        },
+        {
+          "title": "Imbalance at work: school justice variability as a dynamic risk factor for teacher stress and well-being",
+          "source": "Humanities and Social Sciences Communications",
+          "summary": "Five days of surveys from 172 secondary school teachers in China let researchers distinguish how fair treatment felt on average from how much it varied within each teacher's week. Greater fluctuation was associated with lower well-being at a short follow-up, but the study cannot establish causation.",
+          "why_it_matters": "If a school is investigating staff stress, use a brief daily pulse to measure both the average and the variability of perceived fairness. Use large swings as a prompt to investigate inconsistent treatment or communication, not as proof of a management problem.",
+          "url": "https://www.nature.com/articles/s41599-026-09867-1?error=cookies_not_supported",
+          "published_date": "2026-12-07",
+          "source_type": "Peer-reviewed research",
+          "doi": "10.1057/s41599-026-09867-1"
+        },
+        {
+          "title": "Virtual reality versus conventional warehouse safety training: a Kirkpatrick-based comparison of learner reactions, knowledge, and knowledge transfer",
+          "source": "Scientific Reports",
+          "summary": "A comparison of virtual reality and lecture-based warehouse safety training in 66 engineering students found no clear difference in knowledge or task performance. The study included observed tasks in a real warehouse three weeks later, but only 20 students took that test, so the result does not establish equivalence.",
+          "why_it_matters": "Before replacing classroom safety training with virtual reality, pilot both formats with warehouse staff and score how well they perform the same tasks on site several weeks later. Do not use enjoyment or an immediate quiz as a substitute for observed performance.",
+          "url": "https://www.nature.com/articles/s41598-026-79212-8?error=cookies_not_supported",
+          "published_date": "2026-12-11",
+          "source_type": "Peer-reviewed research",
+          "doi": "10.1038/s41598-026-79212-8"
+        }
+      ]
+    },
     {
       "date": "2026-12-17",
       "entries": [
@@ -923,61 +978,6 @@
           "published_date": "2026-11-07",
           "source_type": "Peer-reviewed research",
           "doi": "10.1186/s40309-026-00311-w"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-18",
-      "entries": [
-        {
-          "title": "Autism and personality testing: Improving reactions and mitigating adverse impact risk in hiring contexts",
-          "source": "Journal of Occupational and Organizational Psychology",
-          "summary": "Comparing general and work-contextualized personality tests under applicant-like conditions, the study found that contextualization improved reactions but widened autistic–non-autistic score gaps and showed measurement bias. Testing both reactions and measurement invariance makes this useful for assessment design, although it does not establish effects on actual hiring outcomes.",
-          "why_it_matters": "Before replacing a general personality assessment with work-specific wording, evaluate subgroup score differences and measurement invariance alongside applicant reactions. Better acceptance of a test should not be treated as evidence of more equitable measurement.",
-          "url": "https://bpspsychub.onlinelibrary.wiley.com/doi/10.1111/joop.70171",
-          "published_date": "2026-11-14",
-          "source_type": "Peer-reviewed research",
-          "doi": "10.1111/joop.70171"
-        },
-        {
-          "title": "Age bias in resume screening: are HR professionals more biased than ChatGPT?",
-          "source": "Journal of Business and Psychology",
-          "summary": "Two studies compared 800 HR professionals with 3,200 ChatGPT evaluations across younger and older applicants: the model penalized older applicants under both qualification conditions, while professionals did so when qualifications were ambiguous. The human–AI comparison and qualification contrast offer useful audit scenarios, but resume ratings do not establish real-world hiring effects or generalize automatically to other models.",
-          "why_it_matters": "When auditing resume screening, test age differences separately for clearly qualified and borderline applicants, including intersections with gender and job type. Compare human and automated evaluations rather than assuming either provides an unbiased benchmark.",
-          "url": "https://link.springer.com/article/10.1007/s10869-026-10164-6",
-          "published_date": "2026-11-14",
-          "source_type": "Peer-reviewed research",
-          "doi": "10.1007/s10869-026-10164-6"
-        },
-        {
-          "title": "Meta-analysis with JASP, Part I: Classical approaches",
-          "source": "Research Synthesis Methods",
-          "summary": "This tutorial demonstrates graphical workflows for meta-analysis through three worked datasets, including multilevel and multivariate models with cluster-robust standard errors. Its concrete treatment of dependent effect sizes makes it worth opening for evidence synthesis, rather than as new evidence about any particular workforce intervention.",
-          "why_it_matters": "When pooling training, selection, or wellbeing evaluations that report multiple outcomes from the same participants, model the dependence instead of treating every effect as independent. The worked examples provide an accessible route to examining heterogeneity and reporting prediction intervals.",
-          "url": "https://www.cambridge.org/core/journals/research-synthesis-methods/article/metaanalysis-with-jasp-part-i-classical-approaches/9366F63BD4692440C84AD0AA2C118939",
-          "published_date": "2026-11-06",
-          "source_type": "Peer-reviewed research",
-          "doi": "10.1017/rsm.2026.10127"
-        },
-        {
-          "title": "Auditing a Moving Target: Evidence Anchoring and the Expiry of Fairness Audits of Provider-Served Language Models",
-          "source": "arXiv",
-          "summary": "This preprint repeats controlled founder-evaluation audits over 13 months, using 248,400 API calls, and finds that bias patterns changed even under an unchanged model identifier. Identical prompts, name-clustered inference, and a shorter-interval replication strengthen the comparison, but the task concerns investment rather than hiring and cannot identify the mechanism behind serving changes.",
-          "why_it_matters": "For LLM-assisted people decisions, retain a fixed audit set and rerun it periodically and after model replacements instead of treating an unchanged identifier as proof that earlier fairness results remain valid. Record the model identifier, collection date, prompts, and outputs so comparisons remain interpretable.",
-          "url": "https://arxiv.org/abs/2611.20901",
-          "published_date": "2026-11-16",
-          "source_type": "Preprint",
-          "doi": null
-        },
-        {
-          "title": "Task reflexivity as a pathway linking task interdependence and knowledge sharing",
-          "source": "Journal of Occupational and Organizational Psychology",
-          "summary": "A daily diary study of 156 South Korean construction workers, providing 1,404 observations, linked daily task interdependence with task reflection and knowledge sharing. Within-person analyses distinguish day-to-day fluctuations from stable employee differences, although the observational design does not establish that increasing reflection causes sharing.",
-          "why_it_matters": "When investigating coordination problems in interdependent work, measure daily task demands, reflection, and knowledge sharing rather than relying only on a one-time engagement survey. Use the findings to motivate a controlled pilot of brief task reviews, not to justify a company-wide intervention without testing.",
-          "url": "https://bpspsychub.onlinelibrary.wiley.com/doi/10.1111/joop.70173",
-          "published_date": "2026-11-17",
-          "source_type": "Peer-reviewed research",
-          "doi": "10.1111/joop.70173"
         }
       ]
     }
