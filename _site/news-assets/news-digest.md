@@ -1,6 +1,48 @@
 # People Analytics News
 
-30-day digest through 2026-12-18 (Europe/Prague).
+30-day digest through 2026-12-19 (Europe/Prague).
+
+## 2026-12-19
+
+### [Benchmarking Parallel Trends Violations in Regression Imputation Difference-in-Differences](<https://www.cambridge.org/core/journals/political-analysis/article/benchmarking-parallel-trends-violations-in-regression-imputation-differenceindifferences/C4C411652765794714808E1B62E2F846>)
+
+Political Analysis · Peer-reviewed research · 2026-12-14
+
+The authors show mathematically why in-sample imputation can make pre-rollout differences look smaller than they are. In a published study they reanalyzed, holding out the periods being tested produced substantially larger pre-trend estimates and weakened the causal conclusion.
+
+**Why it matters for practice** — When evaluating a staggered HR rollout, such as a new scheduling policy, rerun pre-trend checks using a common baseline and comparison cohorts that adopt later or never. Report how large a pre-existing trend would have to be to explain away the estimated effect.
+
+### [Workplace improvement and the risk of turnover: a web-based prospective study of Japanese employees](<https://academic.oup.com/joh/advance-article/doi/10.1093/joccuh/uiag083/9244532?login=false>)
+
+Journal of Occupational Health · Peer-reviewed research · 2026-12-15
+
+Among 7,970 Japanese employees followed for up to two years, those who reported the most workplace improvements had a 30% lower adjusted turnover hazard than those who reported the fewest. The study measured improvements before exits, but substantial loss to follow-up and self-reported exits limit causal interpretation.
+
+**Why it matters for practice** — When evaluating a retention initiative, measure which improvements employees actually experienced and link those responses to recorded exits rather than relying on intent-to-leave scores alone. Check whether the pattern differs by baseline stress before deciding where to pilot further changes.
+
+### [Closing the Gaps: The Role of Screening Questions and Self-Reporting in Measuring Women’s and Youths’ Employment and Work](<https://academic.oup.com/wber/advance-article/doi/10.1093/wber/lhag044/9242036?searchresult=1>)
+
+The World Bank Economic Review · Peer-reviewed research · 2026-12-15
+
+A randomized survey experiment in El Salvador separately tested activity-specific prompts and direct rather than proxy reporting. The prompts narrowed the measured gender gap in reported work by 8.2 percentage points, showing that questionnaire design can change the apparent gap without any change in underlying employment.
+
+**Why it matters for practice** — If a workforce survey needs to capture intermittent or informal work, pilot a concrete activity checklist alongside the usual employment question. Compare reporting rates by gender and age before replacing the old question or interpreting a break in the trend.
+
+### [Ambivalence, communication gaps, and coping in employees’ experiences of workplace change](<https://www.nature.com/articles/s41598-026-80849-8.pdf>)
+
+Scientific Reports · Peer-reviewed research · 2026-12-11
+
+Communication gaps were the most frequently coded issue in both 176 internal comments and 38 interviews across six Saudi energy organizations. Employees could be adapting to a change while still expressing reservations, a pattern the qualitative study can surface but not estimate across the workforce.
+
+**Why it matters for practice** — During a reorganization, ask separately whether employees understand what is changing and whether they can work effectively under the new process. Use confidential interviews to probe why those answers diverge rather than treating criticism as evidence that employees have not adapted.
+
+### [Evidence from scaling agents at Anthropic](<https://www.anthropic.com/institute/scaling-agents>)
+
+Anthropic · Company case study · 2026-12-15
+
+In a March-to-October sample of internal code changes, about 75% of agent-authored changes and 85% of human-authored changes were still largely intact a month later. That follow-up adds context to raw output counts, but the work was not randomly assigned, and a change that gets replaced was not necessarily poor quality.
+
+**Why it matters for practice** — When evaluating AI-assisted engineering, compare similar tasks and track review time, rework, and whether changes remain in use after 30 days. Use those measures alongside throughput before changing staffing or review capacity.
 
 ## 2026-12-18
 
@@ -707,21 +749,3 @@ OpenAI and Upwork · Preprint · 2026-11-10
 This preprint separates project budgets, posted hourly rates, and realized contract hours: AI-related work had approximately 52% higher fixed-price budgets and 41% more first-90-day hours after adjustment for work subcategory and month, but little hourly-rate difference. The distinction is useful for interpreting contractor spending, although these platform-specific observational comparisons do not identify AI’s causal effects.
 
 **Why it matters for practice** — When budgeting AI-related contractor work, analyze project scope, task combinations, hourly prices, and purchased hours separately. A larger project budget should prompt a scope-and-capacity review rather than automatically being interpreted as an AI skills pay premium.
-
-## 2026-11-19
-
-### [AI Exposure and the Changing Responsibilities in Job Postings](<https://arxiv.org/abs/2611.09870>)
-
-arXiv · Preprint · 2026-11-06
-
-This preprint analyzes 50,000 job advertisements from 33 firms, finding that growing AI mentions often describe qualifications or company context rather than actual responsibilities. Human-annotation validation and checks on posting templates make its measurement approach worth examining, although advertised duties cannot establish actual task displacement.
-
-**Why it matters for practice** — When using job postings to plan skills investments, distinguish AI-related responsibilities from generic AI language and normalize for changes in posting length and templates. Otherwise, apparent changes in task demand may reflect rewritten advertisements rather than redesigned jobs.
-
-### [Effects of writing-based interventions on self-compassion and job burnout among psychotherapists: a three-arm randomized controlled trial and mediation analysis](<https://link.springer.com/article/10.1186/s40309-026-00311-w>)
-
-European Journal of Futures Research · Peer-reviewed research · 2026-11-07
-
-A randomized trial of 67 psychotherapists compared six weeks of self-compassion-oriented writing, free writing, and a control condition, with both writing groups reporting greater reductions in emotional exhaustion than controls. The direct comparison and one-month follow-up are useful, but the small, non-preregistered study lacked an attention-matched control and found limited immediate superiority of structured over free writing.
-
-**Why it matters for practice** — For a psychotherapy workforce considering a voluntary writing-based support pilot, compare structured prompts with simpler free writing rather than assuming the specialized format adds value. Measure exhaustion and cynicism separately at baseline, completion, and follow-up before deciding whether to expand the program.

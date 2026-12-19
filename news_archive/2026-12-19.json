@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-19",
+  "entries": [
+    {
+      "title": "Benchmarking Parallel Trends Violations in Regression Imputation Difference-in-Differences",
+      "source": "Political Analysis",
+      "summary": "The authors show mathematically why in-sample imputation can make pre-rollout differences look smaller than they are. In a published study they reanalyzed, holding out the periods being tested produced substantially larger pre-trend estimates and weakened the causal conclusion.",
+      "why_it_matters": "When evaluating a staggered HR rollout, such as a new scheduling policy, rerun pre-trend checks using a common baseline and comparison cohorts that adopt later or never. Report how large a pre-existing trend would have to be to explain away the estimated effect.",
+      "url": "https://www.cambridge.org/core/journals/political-analysis/article/benchmarking-parallel-trends-violations-in-regression-imputation-differenceindifferences/C4C411652765794714808E1B62E2F846",
+      "published_date": "2026-12-14",
+      "source_type": "Peer-reviewed research",
+      "doi": "10.1017/pan.2026.10074"
+    },
+    {
+      "title": "Workplace improvement and the risk of turnover: a web-based prospective study of Japanese employees",
+      "source": "Journal of Occupational Health",
+      "summary": "Among 7,970 Japanese employees followed for up to two years, those who reported the most workplace improvements had a 30% lower adjusted turnover hazard than those who reported the fewest. The study measured improvements before exits, but substantial loss to follow-up and self-reported exits limit causal interpretation.",
+      "why_it_matters": "When evaluating a retention initiative, measure which improvements employees actually experienced and link those responses to recorded exits rather than relying on intent-to-leave scores alone. Check whether the pattern differs by baseline stress before deciding where to pilot further changes.",
+      "url": "https://academic.oup.com/joh/advance-article/doi/10.1093/joccuh/uiag083/9244532?login=false",
+      "published_date": "2026-12-15",
+      "source_type": "Peer-reviewed research",
+      "doi": "10.1093/joccuh/uiag083"
+    },
+    {
+      "title": "Closing the Gaps: The Role of Screening Questions and Self-Reporting in Measuring Women’s and Youths’ Employment and Work",
+      "source": "The World Bank Economic Review",
+      "summary": "A randomized survey experiment in El Salvador separately tested activity-specific prompts and direct rather than proxy reporting. The prompts narrowed the measured gender gap in reported work by 8.2 percentage points, showing that questionnaire design can change the apparent gap without any change in underlying employment.",
+      "why_it_matters": "If a workforce survey needs to capture intermittent or informal work, pilot a concrete activity checklist alongside the usual employment question. Compare reporting rates by gender and age before replacing the old question or interpreting a break in the trend.",
+      "url": "https://academic.oup.com/wber/advance-article/doi/10.1093/wber/lhag044/9242036?searchresult=1",
+      "published_date": "2026-12-15",
+      "source_type": "Peer-reviewed research",
+      "doi": "10.1093/wber/lhag044"
+    },
+    {
+      "title": "Ambivalence, communication gaps, and coping in employees’ experiences of workplace change",
+      "source": "Scientific Reports",
+      "summary": "Communication gaps were the most frequently coded issue in both 176 internal comments and 38 interviews across six Saudi energy organizations. Employees could be adapting to a change while still expressing reservations, a pattern the qualitative study can surface but not estimate across the workforce.",
+      "why_it_matters": "During a reorganization, ask separately whether employees understand what is changing and whether they can work effectively under the new process. Use confidential interviews to probe why those answers diverge rather than treating criticism as evidence that employees have not adapted.",
+      "url": "https://www.nature.com/articles/s41598-026-80849-8.pdf",
+      "published_date": "2026-12-11",
+      "source_type": "Peer-reviewed research",
+      "doi": "10.1038/s41598-026-80849-8"
+    },
+    {
+      "title": "Evidence from scaling agents at Anthropic",
+      "source": "Anthropic",
+      "summary": "In a March-to-October sample of internal code changes, about 75% of agent-authored changes and 85% of human-authored changes were still largely intact a month later. That follow-up adds context to raw output counts, but the work was not randomly assigned, and a change that gets replaced was not necessarily poor quality.",
+      "why_it_matters": "When evaluating AI-assisted engineering, compare similar tasks and track review time, rework, and whether changes remain in use after 30 days. Use those measures alongside throughput before changing staffing or review capacity.",
+      "url": "https://www.anthropic.com/institute/scaling-agents",
+      "published_date": "2026-12-15",
+      "source_type": "Company case study",
+      "doi": null
+    }
+  ]
+}

@@ -5,8 +5,48 @@
     <link>https://blog-about-people-analytics.netlify.app/news.html</link>
     <description>Recent research and writing with practical implications for people analytics.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://blog-about-people-analytics.netlify.app/news-assets/news.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Benchmarking Parallel Trends Violations in Regression Imputation Difference-in-Differences</title>
+      <link>https://www.cambridge.org/core/journals/political-analysis/article/benchmarking-parallel-trends-violations-in-regression-imputation-differenceindifferences/C4C411652765794714808E1B62E2F846</link>
+      <guid isPermaLink="true">https://www.cambridge.org/core/journals/political-analysis/article/benchmarking-parallel-trends-violations-in-regression-imputation-differenceindifferences/C4C411652765794714808E1B62E2F846</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Peer-reviewed research</category>
+      <description>&lt;p&gt;Political Analysis · Peer-reviewed research · 2026-12-14&lt;/p&gt;&lt;p&gt;The authors show mathematically why in-sample imputation can make pre-rollout differences look smaller than they are. In a published study they reanalyzed, holding out the periods being tested produced substantially larger pre-trend estimates and weakened the causal conclusion.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters for practice&lt;/strong&gt; — When evaluating a staggered HR rollout, such as a new scheduling policy, rerun pre-trend checks using a common baseline and comparison cohorts that adopt later or never. Report how large a pre-existing trend would have to be to explain away the estimated effect.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Workplace improvement and the risk of turnover: a web-based prospective study of Japanese employees</title>
+      <link>https://academic.oup.com/joh/advance-article/doi/10.1093/joccuh/uiag083/9244532?login=false</link>
+      <guid isPermaLink="true">https://academic.oup.com/joh/advance-article/doi/10.1093/joccuh/uiag083/9244532?login=false</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Peer-reviewed research</category>
+      <description>&lt;p&gt;Journal of Occupational Health · Peer-reviewed research · 2026-12-15&lt;/p&gt;&lt;p&gt;Among 7,970 Japanese employees followed for up to two years, those who reported the most workplace improvements had a 30% lower adjusted turnover hazard than those who reported the fewest. The study measured improvements before exits, but substantial loss to follow-up and self-reported exits limit causal interpretation.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters for practice&lt;/strong&gt; — When evaluating a retention initiative, measure which improvements employees actually experienced and link those responses to recorded exits rather than relying on intent-to-leave scores alone. Check whether the pattern differs by baseline stress before deciding where to pilot further changes.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Closing the Gaps: The Role of Screening Questions and Self-Reporting in Measuring Women’s and Youths’ Employment and Work</title>
+      <link>https://academic.oup.com/wber/advance-article/doi/10.1093/wber/lhag044/9242036?searchresult=1</link>
+      <guid isPermaLink="true">https://academic.oup.com/wber/advance-article/doi/10.1093/wber/lhag044/9242036?searchresult=1</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Peer-reviewed research</category>
+      <description>&lt;p&gt;The World Bank Economic Review · Peer-reviewed research · 2026-12-15&lt;/p&gt;&lt;p&gt;A randomized survey experiment in El Salvador separately tested activity-specific prompts and direct rather than proxy reporting. The prompts narrowed the measured gender gap in reported work by 8.2 percentage points, showing that questionnaire design can change the apparent gap without any change in underlying employment.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters for practice&lt;/strong&gt; — If a workforce survey needs to capture intermittent or informal work, pilot a concrete activity checklist alongside the usual employment question. Compare reporting rates by gender and age before replacing the old question or interpreting a break in the trend.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Ambivalence, communication gaps, and coping in employees’ experiences of workplace change</title>
+      <link>https://www.nature.com/articles/s41598-026-80849-8.pdf</link>
+      <guid isPermaLink="true">https://www.nature.com/articles/s41598-026-80849-8.pdf</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Peer-reviewed research</category>
+      <description>&lt;p&gt;Scientific Reports · Peer-reviewed research · 2026-12-11&lt;/p&gt;&lt;p&gt;Communication gaps were the most frequently coded issue in both 176 internal comments and 38 interviews across six Saudi energy organizations. Employees could be adapting to a change while still expressing reservations, a pattern the qualitative study can surface but not estimate across the workforce.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters for practice&lt;/strong&gt; — During a reorganization, ask separately whether employees understand what is changing and whether they can work effectively under the new process. Use confidential interviews to probe why those answers diverge rather than treating criticism as evidence that employees have not adapted.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Evidence from scaling agents at Anthropic</title>
+      <link>https://www.anthropic.com/institute/scaling-agents</link>
+      <guid isPermaLink="true">https://www.anthropic.com/institute/scaling-agents</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Company case study</category>
+      <description>&lt;p&gt;Anthropic · Company case study · 2026-12-15&lt;/p&gt;&lt;p&gt;In a March-to-October sample of internal code changes, about 75% of agent-authored changes and 85% of human-authored changes were still largely intact a month later. That follow-up adds context to raw output counts, but the work was not randomly assigned, and a change that gets replaced was not necessarily poor quality.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters for practice&lt;/strong&gt; — When evaluating AI-assisted engineering, compare similar tasks and track review time, rework, and whether changes remain in use after 30 days. Use those measures alongside throughput before changing staffing or review capacity.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Effects of a Smartphone-Based Well-being Training in Resident Physicians: A Randomized Clinical Trial</title>
       <link>https://link.springer.com/article/10.1007/s11606-026-11045-7</link>
@@ -654,22 +694,6 @@
       <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
       <category>Preprint</category>
       <description>&lt;p&gt;OpenAI and Upwork · Preprint · 2026-11-10&lt;/p&gt;&lt;p&gt;This preprint separates project budgets, posted hourly rates, and realized contract hours: AI-related work had approximately 52% higher fixed-price budgets and 41% more first-90-day hours after adjustment for work subcategory and month, but little hourly-rate difference. The distinction is useful for interpreting contractor spending, although these platform-specific observational comparisons do not identify AI’s causal effects.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters for practice&lt;/strong&gt; — When budgeting AI-related contractor work, analyze project scope, task combinations, hourly prices, and purchased hours separately. A larger project budget should prompt a scope-and-capacity review rather than automatically being interpreted as an AI skills pay premium.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>AI Exposure and the Changing Responsibilities in Job Postings</title>
-      <link>https://arxiv.org/abs/2611.09870</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2611.09870</guid>
-      <pubDate>Thu, 19 Nov 2026 00:00:00 GMT</pubDate>
-      <category>Preprint</category>
-      <description>&lt;p&gt;arXiv · Preprint · 2026-11-06&lt;/p&gt;&lt;p&gt;This preprint analyzes 50,000 job advertisements from 33 firms, finding that growing AI mentions often describe qualifications or company context rather than actual responsibilities. Human-annotation validation and checks on posting templates make its measurement approach worth examining, although advertised duties cannot establish actual task displacement.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters for practice&lt;/strong&gt; — When using job postings to plan skills investments, distinguish AI-related responsibilities from generic AI language and normalize for changes in posting length and templates. Otherwise, apparent changes in task demand may reflect rewritten advertisements rather than redesigned jobs.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Effects of writing-based interventions on self-compassion and job burnout among psychotherapists: a three-arm randomized controlled trial and mediation analysis</title>
-      <link>https://link.springer.com/article/10.1186/s40309-026-00311-w</link>
-      <guid isPermaLink="true">https://link.springer.com/article/10.1186/s40309-026-00311-w</guid>
-      <pubDate>Thu, 19 Nov 2026 00:00:00 GMT</pubDate>
-      <category>Peer-reviewed research</category>
-      <description>&lt;p&gt;European Journal of Futures Research · Peer-reviewed research · 2026-11-07&lt;/p&gt;&lt;p&gt;A randomized trial of 67 psychotherapists compared six weeks of self-compassion-oriented writing, free writing, and a control condition, with both writing groups reporting greater reductions in emotional exhaustion than controls. The direct comparison and one-month follow-up are useful, but the small, non-preregistered study lacked an attention-matched control and found limited immediate superiority of structured over free writing.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters for practice&lt;/strong&gt; — For a psychotherapy workforce considering a voluntary writing-based support pilot, compare structured prompts with simpler free writing rather than assuming the specialized format adds value. Measure exhaustion and cynicism separately at baseline, completion, and follow-up before deciding whether to expand the program.&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
