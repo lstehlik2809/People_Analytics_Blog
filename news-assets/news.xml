@@ -5,8 +5,48 @@
     <link>https://blog-about-people-analytics.netlify.app/news.html</link>
     <description>Recent research and writing with practical implications for people analytics.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 19 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://blog-about-people-analytics.netlify.app/news-assets/news.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Generative AI as backup production under labor constraints: System-level gains despite inferior task performance</title>
+      <link>https://academic.oup.com/pnasnexus/article/5/12/pgag371/9231789</link>
+      <guid isPermaLink="true">https://academic.oup.com/pnasnexus/article/5/12/pgag371/9231789</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Peer-reviewed research</category>
+      <description>&lt;p&gt;PNAS Nexus · Peer-reviewed research · 2026-12-15&lt;/p&gt;&lt;p&gt;In a field deployment covering about 100,000 calls at a Chinese insurance platform, AI converted fewer calls than human agents but helped cover demand when trained staff were scarce. Routing was not fully random, and estimated revenue gains depended on how many calls staff could otherwise have handled.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters for practice&lt;/strong&gt; — When testing AI for weekend or holiday overflow, compare it with the actual staffing alternative, such as overtime or next-day callbacks. Track wait times, total conversions, and service quality alongside conversion per call.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Approximate Bayesian Inference for Structural Equation Models Using Integrated Nested Laplace Approximations</title>
+      <link>https://www.cambridge.org/core/journals/psychometrika/article/approximate-bayesian-inference-for-structural-equation-models-using-integrated-nested-laplace-approximations/D9670B517FC9CE5A8F8B63AEF8C9A4C0</link>
+      <guid isPermaLink="true">https://www.cambridge.org/core/journals/psychometrika/article/approximate-bayesian-inference-for-structural-equation-models-using-integrated-nested-laplace-approximations/D9670B517FC9CE5A8F8B63AEF8C9A4C0</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Peer-reviewed research</category>
+      <description>&lt;p&gt;Psychometrika · Peer-reviewed research · 2026-12-18&lt;/p&gt;&lt;p&gt;A benchmark and 18 simulation conditions compared a fast Bayesian approximation for structural equation models with converged sampling-based fits. Agreement was generally close, but deteriorated when factors were weakly measured or when estimating the lower tails of variances near zero.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters for practice&lt;/strong&gt; — When comparing Bayesian factor models for a continuous employee survey scale, try the approximation for initial model comparisons. Before reporting results, cross-check key estimates with a sampling-based fit, especially if indicators load weakly or a variance is near zero.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Trajectories of information and communication technology-related boundaries between work and personal life</title>
+      <link>https://iaap-journals.onlinelibrary.wiley.com/doi/10.1111/apps.70169?af=R</link>
+      <guid isPermaLink="true">https://iaap-journals.onlinelibrary.wiley.com/doi/10.1111/apps.70169?af=R</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Peer-reviewed research</category>
+      <description>&lt;p&gt;Applied Psychology · Peer-reviewed research · 2026-12-15&lt;/p&gt;&lt;p&gt;Four survey waves over a year followed 831 UK and US employees and distinguished persistently weak work–life boundaries from unstable ones. Weaker boundaries were associated with more after-hours technology use for work and lower personal life satisfaction, but the study did not test the effect of changing a policy.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters for practice&lt;/strong&gt; — When reviewing an after-hours messaging policy, use repeated surveys to distinguish teams with persistent boundary problems from those with temporary spikes. Measure perceived manager expectations and pressure to reply separately from how often employees actually connect.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Useful, Ubiquitous, Uneven: Findings from Google's AI &amp; Economy ATLAS 2.0</title>
+      <link>https://arxiv.org/abs/2612.24667</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.24667</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Preprint</category>
+      <description>&lt;p&gt;arXiv · Preprint · 2026-12-15&lt;/p&gt;&lt;p&gt;Google mapped work-related activity from a sample of 60 million de-identified AI interactions to a standard occupational task taxonomy and found that 250 activities accounted for 73% of work-related use. The logs exclude several enterprise products and show what people used AI for, not whether it improved their work.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters for practice&lt;/strong&gt; — When auditing an AI rollout, measure which tasks employees use it for, not just how many employees log in. Test time and quality gains on those tasks before using adoption data to inform staffing or job redesign.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Brief app-based interventions to reduce work-related rumination: A randomised controlled trial</title>
+      <link>https://iaap-journals.onlinelibrary.wiley.com/doi/10.1111/apps.70168?af=R</link>
+      <guid isPermaLink="true">https://iaap-journals.onlinelibrary.wiley.com/doi/10.1111/apps.70168?af=R</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Peer-reviewed research</category>
+      <description>&lt;p&gt;Applied Psychology · Peer-reviewed research · 2026-12-16&lt;/p&gt;&lt;p&gt;The trial randomly assigned 120 knowledge workers to four brief daily activities, including box breathing and colouring, and detected no significant differences between the groups. Without a no-activity group, it could not establish whether the activities worked better than doing nothing.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters for practice&lt;/strong&gt; — If piloting an app for employees who struggle to switch off after work, compare it with both a low-cost activity and usual practice. Measure after-hours rumination at baseline and follow-up before paying for a particular technique.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Benchmarking Parallel Trends Violations in Regression Imputation Difference-in-Differences</title>
       <link>https://www.cambridge.org/core/journals/political-analysis/article/benchmarking-parallel-trends-violations-in-regression-imputation-differenceindifferences/C4C411652765794714808E1B62E2F846</link>
@@ -678,22 +718,6 @@
       <pubDate>Sat, 21 Nov 2026 00:00:00 GMT</pubDate>
       <category>Peer-reviewed research</category>
       <description>&lt;p&gt;Mental Health: Global Challenges Journal · Peer-reviewed research · 2026-11-09&lt;/p&gt;&lt;p&gt;A validation study of 861 Chilean adults examined factor structure, reliability, gender measurement invariance, and associations with psychological distress for an eight-item well-being scale. Configural and metric invariance were supported, but mixed scalar-invariance evidence and a young, non-probability sample limit confidence in group-mean comparisons and workforce generalization.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters for practice&lt;/strong&gt; — Teams considering a brief Spanish-language well-being measure for Chilean employees can use this study to plan a local validation pilot. Check measurement equivalence in the actual workforce before interpreting gender differences in average scores.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>One Meeting That Should Not Be an Email: Manager–Direct Report One-on-One Meetings and Employee Engagement</title>
-      <link>https://onlinelibrary.wiley.com/doi/10.1002/job.70134?af=R</link>
-      <guid isPermaLink="true">https://onlinelibrary.wiley.com/doi/10.1002/job.70134?af=R</guid>
-      <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
-      <category>Peer-reviewed research</category>
-      <description>&lt;p&gt;Journal of Organizational Behavior · Peer-reviewed research · 2026-11-15&lt;/p&gt;&lt;p&gt;Two time-separated surveys of 303 employees found that one-on-one meeting quality was more consistently associated with engagement than meeting quantity, even after accounting for managers’ equivalent behaviors outside these meetings. That comparison makes the study useful for evaluating meeting practices, although the observational design cannot establish that better meetings cause higher engagement.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters for practice&lt;/strong&gt; — When evaluating manager one-on-ones, measure employees’ experience of task-focused and relationship-focused support alongside meeting frequency. Use those measures to identify practices to pilot and evaluate rather than assuming that adding meetings will improve engagement.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>The Rebundling of Freelance Work in the AI Age</title>
-      <link>https://arxiv.org/abs/2611.14708</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2611.14708</guid>
-      <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
-      <category>Preprint</category>
-      <description>&lt;p&gt;OpenAI and Upwork · Preprint · 2026-11-10&lt;/p&gt;&lt;p&gt;This preprint separates project budgets, posted hourly rates, and realized contract hours: AI-related work had approximately 52% higher fixed-price budgets and 41% more first-90-day hours after adjustment for work subcategory and month, but little hourly-rate difference. The distinction is useful for interpreting contractor spending, although these platform-specific observational comparisons do not identify AI’s causal effects.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters for practice&lt;/strong&gt; — When budgeting AI-related contractor work, analyze project scope, task combinations, hourly prices, and purchased hours separately. A larger project budget should prompt a scope-and-capacity review rather than automatically being interpreted as an AI skills pay premium.&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

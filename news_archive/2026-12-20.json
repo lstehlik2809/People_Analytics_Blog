@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-20",
+  "entries": [
+    {
+      "title": "Generative AI as backup production under labor constraints: System-level gains despite inferior task performance",
+      "source": "PNAS Nexus",
+      "summary": "In a field deployment covering about 100,000 calls at a Chinese insurance platform, AI converted fewer calls than human agents but helped cover demand when trained staff were scarce. Routing was not fully random, and estimated revenue gains depended on how many calls staff could otherwise have handled.",
+      "why_it_matters": "When testing AI for weekend or holiday overflow, compare it with the actual staffing alternative, such as overtime or next-day callbacks. Track wait times, total conversions, and service quality alongside conversion per call.",
+      "url": "https://academic.oup.com/pnasnexus/article/5/12/pgag371/9231789",
+      "published_date": "2026-12-15",
+      "source_type": "Peer-reviewed research",
+      "doi": "10.1093/pnasnexus/pgag371"
+    },
+    {
+      "title": "Approximate Bayesian Inference for Structural Equation Models Using Integrated Nested Laplace Approximations",
+      "source": "Psychometrika",
+      "summary": "A benchmark and 18 simulation conditions compared a fast Bayesian approximation for structural equation models with converged sampling-based fits. Agreement was generally close, but deteriorated when factors were weakly measured or when estimating the lower tails of variances near zero.",
+      "why_it_matters": "When comparing Bayesian factor models for a continuous employee survey scale, try the approximation for initial model comparisons. Before reporting results, cross-check key estimates with a sampling-based fit, especially if indicators load weakly or a variance is near zero.",
+      "url": "https://www.cambridge.org/core/journals/psychometrika/article/approximate-bayesian-inference-for-structural-equation-models-using-integrated-nested-laplace-approximations/D9670B517FC9CE5A8F8B63AEF8C9A4C0",
+      "published_date": "2026-12-18",
+      "source_type": "Peer-reviewed research",
+      "doi": "10.1017/psy.2026.10170"
+    },
+    {
+      "title": "Trajectories of information and communication technology-related boundaries between work and personal life",
+      "source": "Applied Psychology",
+      "summary": "Four survey waves over a year followed 831 UK and US employees and distinguished persistently weak work–life boundaries from unstable ones. Weaker boundaries were associated with more after-hours technology use for work and lower personal life satisfaction, but the study did not test the effect of changing a policy.",
+      "why_it_matters": "When reviewing an after-hours messaging policy, use repeated surveys to distinguish teams with persistent boundary problems from those with temporary spikes. Measure perceived manager expectations and pressure to reply separately from how often employees actually connect.",
+      "url": "https://iaap-journals.onlinelibrary.wiley.com/doi/10.1111/apps.70169?af=R",
+      "published_date": "2026-12-15",
+      "source_type": "Peer-reviewed research",
+      "doi": "10.1111/apps.70169"
+    },
+    {
+      "title": "Useful, Ubiquitous, Uneven: Findings from Google's AI & Economy ATLAS 2.0",
+      "source": "arXiv",
+      "summary": "Google mapped work-related activity from a sample of 60 million de-identified AI interactions to a standard occupational task taxonomy and found that 250 activities accounted for 73% of work-related use. The logs exclude several enterprise products and show what people used AI for, not whether it improved their work.",
+      "why_it_matters": "When auditing an AI rollout, measure which tasks employees use it for, not just how many employees log in. Test time and quality gains on those tasks before using adoption data to inform staffing or job redesign.",
+      "url": "https://arxiv.org/abs/2612.24667",
+      "published_date": "2026-12-15",
+      "source_type": "Preprint",
+      "doi": null
+    },
+    {
+      "title": "Brief app-based interventions to reduce work-related rumination: A randomised controlled trial",
+      "source": "Applied Psychology",
+      "summary": "The trial randomly assigned 120 knowledge workers to four brief daily activities, including box breathing and colouring, and detected no significant differences between the groups. Without a no-activity group, it could not establish whether the activities worked better than doing nothing.",
+      "why_it_matters": "If piloting an app for employees who struggle to switch off after work, compare it with both a low-cost activity and usual practice. Measure after-hours rumination at baseline and follow-up before paying for a particular technique.",
+      "url": "https://iaap-journals.onlinelibrary.wiley.com/doi/10.1111/apps.70168?af=R",
+      "published_date": "2026-12-16",
+      "source_type": "Peer-reviewed research",
+      "doi": "10.1111/apps.70168"
+    }
+  ]
+}
