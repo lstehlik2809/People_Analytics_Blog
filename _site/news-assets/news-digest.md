@@ -1,6 +1,48 @@
 # People Analytics News
 
-30-day digest through 2026-12-20 (Europe/Prague).
+30-day digest through 2026-12-21 (Europe/Prague).
+
+## 2026-12-21
+
+### [Beyond the surface: A meta‐analysis on the team Big Five, team cohesion and conflict](<https://bpspsychub.onlinelibrary.wiley.com/doi/10.1111/joop.70181?af=R>)
+
+Journal of Occupational and Organizational Psychology · Peer-reviewed research · 2026-12-18
+
+Across 44 independent samples covering 3,346 teams, average personality scores had more consistent links to team cohesion and conflict than the lowest score, highest score, or spread of scores. Personality was more consistently related to cohesion than conflict, and some comparisons had few studies.
+
+**Why it matters for practice** — If you already collect Big Five data for team development, start with team averages when testing links to cohesion. Measure conflict directly, and don't turn these correlations into staffing cutoffs.
+
+### [Automated Knowledge Graph Construction for Job Recommendation](<https://arxiv.org/abs/2612.22270>)
+
+arXiv · Preprint · 2026-12-15
+
+On historical data from one recruitment platform, graph-based recommenders built using three language models and three prompting strategies ranked recruiter-labeled matches better than text-only baselines. Candidate and vacancy fairness results varied by configuration, and the labels reflected recruiter judgments rather than hiring outcomes.
+
+**Why it matters for practice** — When evaluating a job-matching tool, compare it with a simpler text baseline on your own vacancies. Check who gets surfaced and which vacancies get exposure across configurations, rather than choosing on average ranking accuracy alone.
+
+### [Learning from the best? A coevolutionary perspective on leadership effectiveness and advice networks](<https://bpspsychub.onlinelibrary.wiley.com/doi/10.1111/joop.70183?af=R>)
+
+Journal of Occupational and Organizational Psychology · Peer-reviewed research · 2026-12-15
+
+Using three waves of network data from one consulting firm, the authors modeled both whom employees approached for advice and how their informal leadership effectiveness changed over time. Seeking advice from more effective colleagues was linked to later improvement, though the study did not randomly assign advisors.
+
+**Why it matters for practice** — When evaluating a mentoring pilot, track whom participants actually turn to for advice, not just how many contacts they make. Measure informal leadership before and after the pilot and use a comparison group to test whether facilitated introductions help.
+
+### [Happy-Productive Worker or Dissatisfied Warrior? A Configurational Approach to Well-Being and Job Performance among Middle Managers](<https://link.springer.com/article/10.1007/s10902-026-01142-z>)
+
+Journal of Happiness Studies · Peer-reviewed research · 2026-12-16
+
+In 104 manager–supervisor pairs, high engagement and low subjective well-being sometimes coexisted with strong supervisor-rated performance. Using separate sources for well-being and performance makes the pattern worth examining, but the one-time snapshot cannot show how long it lasts.
+
+**Why it matters for practice** — In a middle-manager pulse survey, measure well-being separately from engagement and review both alongside performance at an aggregate level. Strong ratings are not a reason to skip a well-being check.
+
+### [From shadow to sanctioned? company generative AI policy and employees’ anticipated use across locations and devices](<https://link.springer.com/article/10.1007/s43546-026-01622-7>)
+
+SN Business & Economics · Peer-reviewed research · 2026-12-09
+
+The study compared anticipated AI use across office, home, personal-device, and company-device settings among 453 employed U.S. survey respondents who had used generative AI. Reported policy status was more closely linked to anticipated use in the office than at home, but the survey measured intentions rather than actual use or the effect of a policy change.
+
+**Why it matters for practice** — If approved-tool usage looks low after rollout, add anonymous survey questions about policy awareness and actual AI use by location and device. Treat company-device logs as one measure of adoption, not the whole picture.
 
 ## 2026-12-20
 
@@ -747,29 +789,3 @@ Frontiers in Psychology · Peer-reviewed research · 2026-11-16
 Comparisons of student assessments across online and face-to-face administration found that acceptable factor fit or similar reliability did not guarantee comparable scores. Ordinal invariance tests, item-level effect sizes and differential-item-functioning analyses provide a useful worked example, but nonrandom groups prevent attributing the differences to administration mode.
 
 **Why it matters for practice** — Before pooling assessment results across delivery modes or interpreting a change after digitizing a survey, test the level of invariance needed for the intended comparison rather than checking reliability alone. The supplied analysis syntax can inform a local validation study, but these student findings do not validate any employee instrument.
-
-## 2026-11-21
-
-### [Musculoskeletal Pain Management in Physically Demanding Work: Workplace Practices, Social Relations, and Opportunities for Adjustment](<https://link.springer.com/article/10.1007/s10926-026-10466-9>)
-
-Journal of Occupational Rehabilitation · Peer-reviewed research · 2026-11-19
-
-Eighty interviews plus ethnographic fieldwork across eight Danish workplaces suggest that higher pain reporting can reflect greater openness, not simply worse working conditions. Sampling workplaces with different reported pain prevalence supports the comparison, although this qualitative design cannot establish causal effects.
-
-**Why it matters for practice** — When comparing occupational-health dashboards across sites, measure employees’ ability to discuss pain and obtain task adjustments alongside symptom prevalence. Avoid treating low reporting alone as evidence that a workplace is healthier.
-
-### [Right Reason, Wrong Advice: Evaluating Recourse in LLM Explanations of Denied Requests](<https://arxiv.org/abs/2611.21545>)
-
-arXiv · Preprint · 2026-11-16
-
-This preprint evaluates 20 language models against seven rule systems using an exact decision-function check, showing that a correct explanation can omit other barriers that would still prevent approval. The benchmark distinguishes factual correctness from actionable recourse, but uses abstractions of access-control and public-benefit policies rather than workplace deployments.
-
-**Why it matters for practice** — For AI-generated explanations of employee eligibility or access denials, test whether changing the cited factors could actually change the decision while preserving the original request. Add this outcome-based check rather than relying only on accurate rule citations or an AI judge’s assessment of correctness.
-
-### [Measurement Invariance of the Subjective Well-Being Scale in Low-Burden Settings: Psychometric Evaluation of the EBS-8 in Chile](<https://mhgcj.org/index.php/MHGCJ/article/view/376>)
-
-Mental Health: Global Challenges Journal · Peer-reviewed research · 2026-11-09
-
-A validation study of 861 Chilean adults examined factor structure, reliability, gender measurement invariance, and associations with psychological distress for an eight-item well-being scale. Configural and metric invariance were supported, but mixed scalar-invariance evidence and a young, non-probability sample limit confidence in group-mean comparisons and workforce generalization.
-
-**Why it matters for practice** — Teams considering a brief Spanish-language well-being measure for Chilean employees can use this study to plan a local validation pilot. Check measurement equivalence in the actual workforce before interpreting gender differences in average scores.

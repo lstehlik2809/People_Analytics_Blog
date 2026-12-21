@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-21",
+  "entries": [
+    {
+      "title": "Beyond the surface: A meta‐analysis on the team Big Five, team cohesion and conflict",
+      "source": "Journal of Occupational and Organizational Psychology",
+      "summary": "Across 44 independent samples covering 3,346 teams, average personality scores had more consistent links to team cohesion and conflict than the lowest score, highest score, or spread of scores. Personality was more consistently related to cohesion than conflict, and some comparisons had few studies.",
+      "why_it_matters": "If you already collect Big Five data for team development, start with team averages when testing links to cohesion. Measure conflict directly, and don't turn these correlations into staffing cutoffs.",
+      "url": "https://bpspsychub.onlinelibrary.wiley.com/doi/10.1111/joop.70181?af=R",
+      "published_date": "2026-12-18",
+      "source_type": "Peer-reviewed research",
+      "doi": "10.1111/joop.70181"
+    },
+    {
+      "title": "Automated Knowledge Graph Construction for Job Recommendation",
+      "source": "arXiv",
+      "summary": "On historical data from one recruitment platform, graph-based recommenders built using three language models and three prompting strategies ranked recruiter-labeled matches better than text-only baselines. Candidate and vacancy fairness results varied by configuration, and the labels reflected recruiter judgments rather than hiring outcomes.",
+      "why_it_matters": "When evaluating a job-matching tool, compare it with a simpler text baseline on your own vacancies. Check who gets surfaced and which vacancies get exposure across configurations, rather than choosing on average ranking accuracy alone.",
+      "url": "https://arxiv.org/abs/2612.22270",
+      "published_date": "2026-12-15",
+      "source_type": "Preprint",
+      "doi": "10.1145/3862322.3863701"
+    },
+    {
+      "title": "Learning from the best? A coevolutionary perspective on leadership effectiveness and advice networks",
+      "source": "Journal of Occupational and Organizational Psychology",
+      "summary": "Using three waves of network data from one consulting firm, the authors modeled both whom employees approached for advice and how their informal leadership effectiveness changed over time. Seeking advice from more effective colleagues was linked to later improvement, though the study did not randomly assign advisors.",
+      "why_it_matters": "When evaluating a mentoring pilot, track whom participants actually turn to for advice, not just how many contacts they make. Measure informal leadership before and after the pilot and use a comparison group to test whether facilitated introductions help.",
+      "url": "https://bpspsychub.onlinelibrary.wiley.com/doi/10.1111/joop.70183?af=R",
+      "published_date": "2026-12-15",
+      "source_type": "Peer-reviewed research",
+      "doi": "10.1111/joop.70183"
+    },
+    {
+      "title": "Happy-Productive Worker or Dissatisfied Warrior? A Configurational Approach to Well-Being and Job Performance among Middle Managers",
+      "source": "Journal of Happiness Studies",
+      "summary": "In 104 manager–supervisor pairs, high engagement and low subjective well-being sometimes coexisted with strong supervisor-rated performance. Using separate sources for well-being and performance makes the pattern worth examining, but the one-time snapshot cannot show how long it lasts.",
+      "why_it_matters": "In a middle-manager pulse survey, measure well-being separately from engagement and review both alongside performance at an aggregate level. Strong ratings are not a reason to skip a well-being check.",
+      "url": "https://link.springer.com/article/10.1007/s10902-026-01142-z",
+      "published_date": "2026-12-16",
+      "source_type": "Peer-reviewed research",
+      "doi": "10.1007/s10902-026-01142-z"
+    },
+    {
+      "title": "From shadow to sanctioned? company generative AI policy and employees’ anticipated use across locations and devices",
+      "source": "SN Business & Economics",
+      "summary": "The study compared anticipated AI use across office, home, personal-device, and company-device settings among 453 employed U.S. survey respondents who had used generative AI. Reported policy status was more closely linked to anticipated use in the office than at home, but the survey measured intentions rather than actual use or the effect of a policy change.",
+      "why_it_matters": "If approved-tool usage looks low after rollout, add anonymous survey questions about policy awareness and actual AI use by location and device. Treat company-device logs as one measure of adoption, not the whole picture.",
+      "url": "https://link.springer.com/article/10.1007/s43546-026-01622-7",
+      "published_date": "2026-12-09",
+      "source_type": "Peer-reviewed research",
+      "doi": "10.1007/s43546-026-01622-7"
+    }
+  ]
+}
