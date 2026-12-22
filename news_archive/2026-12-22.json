@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-22",
+  "entries": [
+    {
+      "title": "Context Matters: Gendered Language in Job Adverts",
+      "source": "Human Resource Management Journal",
+      "summary": "Two text-analysis methods applied to 19.7 million UK job ads found that gender-coded wording described the employer more often than the candidate. The study measures what ads say, not how applicants respond.",
+      "why_it_matters": "When auditing job ads, review employer descriptions separately from candidate requirements instead of relying on a single word count. If the goal is to change who applies, test revised wording and track applicant composition.",
+      "url": "https://onlinelibrary.wiley.com/doi/10.1111/1748-8583.70080?af=R",
+      "published_date": "2026-12-18",
+      "source_type": "Peer-reviewed research",
+      "doi": "10.1111/1748-8583.70080"
+    },
+    {
+      "title": "Gender tenure gap and equity prices",
+      "source": "Journal of Corporate Finance",
+      "summary": "Using mandatory disclosures from listed Korean firms, the authors found that tenure gaps by gender narrowed more after a workplace childcare mandate at firms with larger initial gaps. Average tenure is a useful signal, but it does not distinguish who was hired from who stayed.",
+      "why_it_matters": "Add tenure gaps to workforce equity dashboards alongside pay and representation. If a gap widens, compare exit rates within the same role and hiring cohort before treating it as a retention problem.",
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S0929119926001896",
+      "published_date": "2026-12-19",
+      "source_type": "Peer-reviewed research",
+      "doi": "10.1016/j.jcorpfin.2026.103131"
+    },
+    {
+      "title": "Patterns of skill acquisition and retention in safety training for healthcare workers: implications for quality improvement",
+      "source": "Frontiers in Psychiatry",
+      "summary": "Observers used the same structured checklist to score 55 hospital staff immediately after training and one month later, finding that some steps within a skill were forgotten faster than others. The single-site study measured demonstrated competence, not performance during actual incidents.",
+      "why_it_matters": "When evaluating safety training, add a delayed demonstration scored step by step rather than relying on completion or an immediate pass rate. Use the local results to decide what to emphasize in refresher sessions.",
+      "url": "https://www.frontiersin.org/journals/psychiatry/articles/10.3389/fpsyt.2026.1979735/full",
+      "published_date": "2026-12-15",
+      "source_type": "Peer-reviewed research",
+      "doi": "10.3389/fpsyt.2026.1979735"
+    },
+    {
+      "title": "Unlocking AI Usage Data for Labor Market Research: Design Choices and Tradeoffs",
+      "source": "arXiv",
+      "summary": "A side-by-side review of usage studies from four AI developers shows how differences in what they count and how they classify tasks make their figures hard to combine. The authors propose a reporting standard but do not test it.",
+      "why_it_matters": "When building an AI adoption dashboard across tools, report the share of eligible employees who are active using a common time window, and keep message or session counts separate. Check task classifications against a sample of employee-reported uses before using them to guide training.",
+      "url": "https://arxiv.org/abs/2612.15240v1",
+      "published_date": "2026-12-09",
+      "source_type": "Preprint",
+      "doi": null
+    },
+    {
+      "title": "Igniting the light of hope: how disability-inclusive hr practices enhance the job well-being of employees with disabilities",
+      "source": "BMC Psychology",
+      "summary": "Matched surveys of 267 employees with disabilities across two waves linked reported inclusive HR practices to greater thriving at work, especially when employees also reported stronger organizational support. The observational design does not establish that changing either will improve well-being.",
+      "why_it_matters": "When evaluating a disability inclusion rollout, measure employees’ experience of HR practices separately from whether they feel supported at work. That distinction can help identify where to investigate a gap between policy and day-to-day experience.",
+      "url": "https://link.springer.com/article/10.1186/s40359-026-06168-9",
+      "published_date": "2026-12-15",
+      "source_type": "Peer-reviewed research",
+      "doi": "10.1186/s40359-026-06168-9"
+    }
+  ]
+}

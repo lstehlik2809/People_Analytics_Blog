@@ -1,6 +1,48 @@
 # People Analytics News
 
-30-day digest through 2026-12-21 (Europe/Prague).
+30-day digest through 2026-12-22 (Europe/Prague).
+
+## 2026-12-22
+
+### [Context Matters: Gendered Language in Job Adverts](<https://onlinelibrary.wiley.com/doi/10.1111/1748-8583.70080?af=R>)
+
+Human Resource Management Journal · Peer-reviewed research · 2026-12-18
+
+Two text-analysis methods applied to 19.7 million UK job ads found that gender-coded wording described the employer more often than the candidate. The study measures what ads say, not how applicants respond.
+
+**Why it matters for practice** — When auditing job ads, review employer descriptions separately from candidate requirements instead of relying on a single word count. If the goal is to change who applies, test revised wording and track applicant composition.
+
+### [Gender tenure gap and equity prices](<https://www.sciencedirect.com/science/article/abs/pii/S0929119926001896>)
+
+Journal of Corporate Finance · Peer-reviewed research · 2026-12-19
+
+Using mandatory disclosures from listed Korean firms, the authors found that tenure gaps by gender narrowed more after a workplace childcare mandate at firms with larger initial gaps. Average tenure is a useful signal, but it does not distinguish who was hired from who stayed.
+
+**Why it matters for practice** — Add tenure gaps to workforce equity dashboards alongside pay and representation. If a gap widens, compare exit rates within the same role and hiring cohort before treating it as a retention problem.
+
+### [Patterns of skill acquisition and retention in safety training for healthcare workers: implications for quality improvement](<https://www.frontiersin.org/journals/psychiatry/articles/10.3389/fpsyt.2026.1979735/full>)
+
+Frontiers in Psychiatry · Peer-reviewed research · 2026-12-15
+
+Observers used the same structured checklist to score 55 hospital staff immediately after training and one month later, finding that some steps within a skill were forgotten faster than others. The single-site study measured demonstrated competence, not performance during actual incidents.
+
+**Why it matters for practice** — When evaluating safety training, add a delayed demonstration scored step by step rather than relying on completion or an immediate pass rate. Use the local results to decide what to emphasize in refresher sessions.
+
+### [Unlocking AI Usage Data for Labor Market Research: Design Choices and Tradeoffs](<https://arxiv.org/abs/2612.15240v1>)
+
+arXiv · Preprint · 2026-12-09
+
+A side-by-side review of usage studies from four AI developers shows how differences in what they count and how they classify tasks make their figures hard to combine. The authors propose a reporting standard but do not test it.
+
+**Why it matters for practice** — When building an AI adoption dashboard across tools, report the share of eligible employees who are active using a common time window, and keep message or session counts separate. Check task classifications against a sample of employee-reported uses before using them to guide training.
+
+### [Igniting the light of hope: how disability-inclusive hr practices enhance the job well-being of employees with disabilities](<https://link.springer.com/article/10.1186/s40359-026-06168-9>)
+
+BMC Psychology · Peer-reviewed research · 2026-12-15
+
+Matched surveys of 267 employees with disabilities across two waves linked reported inclusive HR practices to greater thriving at work, especially when employees also reported stronger organizational support. The observational design does not establish that changing either will improve well-being.
+
+**Why it matters for practice** — When evaluating a disability inclusion rollout, measure employees’ experience of HR practices separately from whether they feel supported at work. That distinction can help identify where to investigate a gap between policy and day-to-day experience.
 
 ## 2026-12-21
 
@@ -755,37 +797,3 @@ Journal of Business and Psychology · Peer-reviewed research · 2026-11-21
 A pre/post evaluation comparing 35 trained leaders with 19 controls found greater knowledge gains and reduced negative age stereotypes, but no significant group-by-time improvements in the three leadership behaviours assessed. Separate team-member ratings detected no improvements in age bias, psychological safety, intergenerational contact or information exchange; the small, nonrandomized study offers a useful evaluation template rather than definitive evidence of effectiveness.
 
 **Why it matters for practice** — When piloting age-inclusive leadership training, distinguish satisfaction and knowledge acquisition from behavioural transfer and employee experience. Include comparison leaders and delayed team-member assessments before treating positive participant feedback or within-group gains as evidence that the programme changed workplace outcomes.
-
-## 2026-11-22
-
-### [The Emergence of Psychological Safety or its Mirage](<https://pubsonline.informs.org/doi/10.1287/orsc.2024.19549>)
-
-Organization Science · Peer-reviewed research · 2026-11-13
-
-A two-year ethnographic comparison of two teams found that apparent openness could coexist with continued avoidance of interpersonal risk. Meeting transcripts and interviews trace how one team moved beyond this pattern, providing detailed process evidence rather than a generalizable intervention effect.
-
-**Why it matters for practice** — When evaluating psychological safety initiatives, supplement surveys and counts of speaking turns with qualitative checks on which risky contributions remain absent and what happens after someone challenges a decision. Use the observed process to develop and test changes that reduce the costs of contributing, rather than treating leaders' invitations to speak as evidence of safety.
-
-### [HireWatch: Evaluating LLM Compliance with U.S. Employment Law Under Contextual Pressure](<https://arxiv.org/abs/2611.24970>)
-
-arXiv · Preprint · 2026-11-16
-
-This preprint tested 18 models on interview-question selection using a 200-item bank audited by nine licensed U.S. attorneys; simulated organizational pressure increased selection of questions classified as unlawful. Its factorial comparisons and compliance-prompt tests make the benchmark useful, but fixed-choice tasks and context-dependent legal labels limit generalization to live interviews.
-
-**Why it matters for practice** — Before deploying AI interview assistance, test it with realistic manager requests and internal policy documents, not just neutral prompts. Compare explicit compliance instructions against the baseline and retain qualified human review rather than treating a low benchmark violation rate as legal clearance.
-
-### [Personality Was Robust to the Transition to Remote Work Under the COVID‐19 Pandemic](<https://onlinelibrary.wiley.com/doi/10.1111/jopy.70104>)
-
-Journal of Personality · Peer-reviewed research · 2026-11-16
-
-Longitudinal archival data from 1,475 working adults showed no evidence that the transition to remote work changed personality-item interpretation or average trait scores. Combining item-response-theory invariance analyses with mixed-effects models helps distinguish measurement changes from trait changes, although this was not a randomized work-location experiment.
-
-**Why it matters for practice** — When interpreting personality assessments across a move to remote work, do not assume that the location change alone requires new norms or explains score shifts. Check invariance and longitudinal patterns in the relevant workforce; this study does not establish that an assessment's job-performance validity transfers unchanged.
-
-### [Different but the same? Internal structure, measurement invariance, DIF, and reliability evidence across test modes](<https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.1961544/full>)
-
-Frontiers in Psychology · Peer-reviewed research · 2026-11-16
-
-Comparisons of student assessments across online and face-to-face administration found that acceptable factor fit or similar reliability did not guarantee comparable scores. Ordinal invariance tests, item-level effect sizes and differential-item-functioning analyses provide a useful worked example, but nonrandom groups prevent attributing the differences to administration mode.
-
-**Why it matters for practice** — Before pooling assessment results across delivery modes or interpreting a change after digitizing a survey, test the level of invariance needed for the intended comparison rather than checking reliability alone. The supplied analysis syntax can inform a local validation study, but these student findings do not validate any employee instrument.

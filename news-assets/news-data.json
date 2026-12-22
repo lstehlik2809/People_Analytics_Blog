@@ -1,6 +1,61 @@
 {
-  "as_of": "2026-12-21",
+  "as_of": "2026-12-22",
   "days": [
+    {
+      "date": "2026-12-22",
+      "entries": [
+        {
+          "title": "Context Matters: Gendered Language in Job Adverts",
+          "source": "Human Resource Management Journal",
+          "summary": "Two text-analysis methods applied to 19.7 million UK job ads found that gender-coded wording described the employer more often than the candidate. The study measures what ads say, not how applicants respond.",
+          "why_it_matters": "When auditing job ads, review employer descriptions separately from candidate requirements instead of relying on a single word count. If the goal is to change who applies, test revised wording and track applicant composition.",
+          "url": "https://onlinelibrary.wiley.com/doi/10.1111/1748-8583.70080?af=R",
+          "published_date": "2026-12-18",
+          "source_type": "Peer-reviewed research",
+          "doi": "10.1111/1748-8583.70080"
+        },
+        {
+          "title": "Gender tenure gap and equity prices",
+          "source": "Journal of Corporate Finance",
+          "summary": "Using mandatory disclosures from listed Korean firms, the authors found that tenure gaps by gender narrowed more after a workplace childcare mandate at firms with larger initial gaps. Average tenure is a useful signal, but it does not distinguish who was hired from who stayed.",
+          "why_it_matters": "Add tenure gaps to workforce equity dashboards alongside pay and representation. If a gap widens, compare exit rates within the same role and hiring cohort before treating it as a retention problem.",
+          "url": "https://www.sciencedirect.com/science/article/abs/pii/S0929119926001896",
+          "published_date": "2026-12-19",
+          "source_type": "Peer-reviewed research",
+          "doi": "10.1016/j.jcorpfin.2026.103131"
+        },
+        {
+          "title": "Patterns of skill acquisition and retention in safety training for healthcare workers: implications for quality improvement",
+          "source": "Frontiers in Psychiatry",
+          "summary": "Observers used the same structured checklist to score 55 hospital staff immediately after training and one month later, finding that some steps within a skill were forgotten faster than others. The single-site study measured demonstrated competence, not performance during actual incidents.",
+          "why_it_matters": "When evaluating safety training, add a delayed demonstration scored step by step rather than relying on completion or an immediate pass rate. Use the local results to decide what to emphasize in refresher sessions.",
+          "url": "https://www.frontiersin.org/journals/psychiatry/articles/10.3389/fpsyt.2026.1979735/full",
+          "published_date": "2026-12-15",
+          "source_type": "Peer-reviewed research",
+          "doi": "10.3389/fpsyt.2026.1979735"
+        },
+        {
+          "title": "Unlocking AI Usage Data for Labor Market Research: Design Choices and Tradeoffs",
+          "source": "arXiv",
+          "summary": "A side-by-side review of usage studies from four AI developers shows how differences in what they count and how they classify tasks make their figures hard to combine. The authors propose a reporting standard but do not test it.",
+          "why_it_matters": "When building an AI adoption dashboard across tools, report the share of eligible employees who are active using a common time window, and keep message or session counts separate. Check task classifications against a sample of employee-reported uses before using them to guide training.",
+          "url": "https://arxiv.org/abs/2612.15240v1",
+          "published_date": "2026-12-09",
+          "source_type": "Preprint",
+          "doi": null
+        },
+        {
+          "title": "Igniting the light of hope: how disability-inclusive hr practices enhance the job well-being of employees with disabilities",
+          "source": "BMC Psychology",
+          "summary": "Matched surveys of 267 employees with disabilities across two waves linked reported inclusive HR practices to greater thriving at work, especially when employees also reported stronger organizational support. The observational design does not establish that changing either will improve well-being.",
+          "why_it_matters": "When evaluating a disability inclusion rollout, measure employees’ experience of HR practices separately from whether they feel supported at work. That distinction can help identify where to investigate a gap between policy and day-to-day experience.",
+          "url": "https://link.springer.com/article/10.1186/s40359-026-06168-9",
+          "published_date": "2026-12-15",
+          "source_type": "Peer-reviewed research",
+          "doi": "10.1186/s40359-026-06168-9"
+        }
+      ]
+    },
     {
       "date": "2026-12-21",
       "entries": [
@@ -1013,51 +1068,6 @@
           "published_date": "2026-11-21",
           "source_type": "Peer-reviewed research",
           "doi": "10.1007/s10869-026-10166-4"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-22",
-      "entries": [
-        {
-          "title": "The Emergence of Psychological Safety or its Mirage",
-          "source": "Organization Science",
-          "summary": "A two-year ethnographic comparison of two teams found that apparent openness could coexist with continued avoidance of interpersonal risk. Meeting transcripts and interviews trace how one team moved beyond this pattern, providing detailed process evidence rather than a generalizable intervention effect.",
-          "why_it_matters": "When evaluating psychological safety initiatives, supplement surveys and counts of speaking turns with qualitative checks on which risky contributions remain absent and what happens after someone challenges a decision. Use the observed process to develop and test changes that reduce the costs of contributing, rather than treating leaders' invitations to speak as evidence of safety.",
-          "url": "https://pubsonline.informs.org/doi/10.1287/orsc.2024.19549",
-          "published_date": "2026-11-13",
-          "source_type": "Peer-reviewed research",
-          "doi": "10.1287/orsc.2024.19549"
-        },
-        {
-          "title": "HireWatch: Evaluating LLM Compliance with U.S. Employment Law Under Contextual Pressure",
-          "source": "arXiv",
-          "summary": "This preprint tested 18 models on interview-question selection using a 200-item bank audited by nine licensed U.S. attorneys; simulated organizational pressure increased selection of questions classified as unlawful. Its factorial comparisons and compliance-prompt tests make the benchmark useful, but fixed-choice tasks and context-dependent legal labels limit generalization to live interviews.",
-          "why_it_matters": "Before deploying AI interview assistance, test it with realistic manager requests and internal policy documents, not just neutral prompts. Compare explicit compliance instructions against the baseline and retain qualified human review rather than treating a low benchmark violation rate as legal clearance.",
-          "url": "https://arxiv.org/abs/2611.24970",
-          "published_date": "2026-11-16",
-          "source_type": "Preprint",
-          "doi": null
-        },
-        {
-          "title": "Personality Was Robust to the Transition to Remote Work Under the COVID‐19 Pandemic",
-          "source": "Journal of Personality",
-          "summary": "Longitudinal archival data from 1,475 working adults showed no evidence that the transition to remote work changed personality-item interpretation or average trait scores. Combining item-response-theory invariance analyses with mixed-effects models helps distinguish measurement changes from trait changes, although this was not a randomized work-location experiment.",
-          "why_it_matters": "When interpreting personality assessments across a move to remote work, do not assume that the location change alone requires new norms or explains score shifts. Check invariance and longitudinal patterns in the relevant workforce; this study does not establish that an assessment's job-performance validity transfers unchanged.",
-          "url": "https://onlinelibrary.wiley.com/doi/10.1111/jopy.70104",
-          "published_date": "2026-11-16",
-          "source_type": "Peer-reviewed research",
-          "doi": "10.1111/jopy.70104"
-        },
-        {
-          "title": "Different but the same? Internal structure, measurement invariance, DIF, and reliability evidence across test modes",
-          "source": "Frontiers in Psychology",
-          "summary": "Comparisons of student assessments across online and face-to-face administration found that acceptable factor fit or similar reliability did not guarantee comparable scores. Ordinal invariance tests, item-level effect sizes and differential-item-functioning analyses provide a useful worked example, but nonrandom groups prevent attributing the differences to administration mode.",
-          "why_it_matters": "Before pooling assessment results across delivery modes or interpreting a change after digitizing a survey, test the level of invariance needed for the intended comparison rather than checking reliability alone. The supplied analysis syntax can inform a local validation study, but these student findings do not validate any employee instrument.",
-          "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.1961544/full",
-          "published_date": "2026-11-16",
-          "source_type": "Peer-reviewed research",
-          "doi": "10.3389/fpsyg.2026.1961544"
         }
       ]
     }
