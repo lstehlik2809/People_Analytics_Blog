@@ -3183,7 +3183,7 @@
       <title>Overview of predictors of voluntary employee turnover</title>
       <dc:creator>Luděk Stehlík</dc:creator>
       <link>https://blog-about-people-analytics.netlify.app/posts/2021-12-12-overview-of-predictors-of-voluntary-employee-turnover</link>
-      <description>An introduction of a simple R Shiny application to facilitate extraction and digestion of information from meta-analysis of predictors of voluntary employee turnover.</description>
+      <description>An interactive app for comparing 57 predictors of voluntary employee turnover across 316 studies.</description>
       <category>web apps</category>
       <category>employee turnover</category>
       <category>meta-analysis</category>
