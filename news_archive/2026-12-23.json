@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-23",
+  "entries": [
+    {
+      "title": "Revisiting the hiring penalty for former entrepreneurs: failure assumptions, competence- and warmth-based stereotypes, and recruiter similarity",
+      "source": "Small Business Economics",
+      "summary": "Across three experiments with recruiters and hiring managers, applicants with entrepreneurial experience were judged less favorably. Ratings pointed to two distinct concerns: recruiters inferred that the venture had failed and questioned whether the applicant would work well with others. The experiments measured screening judgments, not actual hires.",
+      "why_it_matters": "When auditing résumé screening, compare advancement rates for candidates with founder experience and similarly qualified candidates without it. Require reviewers to substantiate competence and teamwork ratings with job-relevant evidence rather than assumptions about why a venture ended.",
+      "url": "https://link.springer.com/article/10.1007/s11187-026-01303-7",
+      "published_date": "2026-12-15",
+      "source_type": "Peer-reviewed research",
+      "doi": "10.1007/s11187-026-01303-7"
+    },
+    {
+      "title": "Longitudinal evaluation of decision-support systems for end-of-day anesthesiologist relief: quantifying the persistent computational conflict between group productivity and workload equity",
+      "source": "Journal of Clinical Monitoring and Computing",
+      "summary": "Using 1,370 workdays at one teaching hospital, researchers compared actual end-of-day relief assignments with an algorithm that maximized cases per anesthesiologist under clinical and supervisory constraints. The model estimated an 11.9% productivity gain on average at the cost of less equal access to relief; the gain was modeled, not observed after implementation.",
+      "why_it_matters": "Before replacing a late-shift rotation with a scheduling optimizer, replay both policies on your own historical rosters. Report throughput alongside each clinician’s chance of being relieved so the staffing team can see who would absorb more late work.",
+      "url": "https://link.springer.com/article/10.1007/s10877-026-01497-x",
+      "published_date": "2026-12-10",
+      "source_type": "Peer-reviewed research",
+      "doi": "10.1007/s10877-026-01497-x"
+    },
+    {
+      "title": "I did it not my way: controlled motivation and trait acceptance of external influence shape the relationship between proactive work behavior and energy depletion",
+      "source": "Frontiers in Psychology",
+      "summary": "A three-wave study of 196 employees linked proactive behavior to later energy depletion when employees felt pressured to take initiative. A separate 80-person lab experiment found greater short-term depletion under higher pressure, but did not establish whether the effect persists at work.",
+      "why_it_matters": "When piloting a program that asks employees to take more initiative, track perceived pressure and end-of-day energy alongside participation. Compare a voluntary design with one that sets explicit expectations before expanding the program.",
+      "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.1977002/full",
+      "published_date": "2026-12-21",
+      "source_type": "Peer-reviewed research",
+      "doi": "10.3389/fpsyg.2026.1977002"
+    },
+    {
+      "title": "The Algo Taming Effect: Mitigating Negative Reactions to Unfavourable Work Decisions",
+      "source": "The Economic Journal",
+      "summary": "Two incentivized lab experiments compared human and algorithmic decisions in simulated dismissals and team bonus bargaining. Algorithmic decisions reduced the output and earnings losses that followed unfavorable allocations, but the experiments do not show that the decisions were fairer or that the effect would persist in a workplace.",
+      "why_it_matters": "If you pilot a formula for allocating team bonuses, measure perceived fairness and access to appeals alongside subsequent effort. A quieter response to an unfavorable allocation is not evidence that employees consider it fair.",
+      "url": "https://academic.oup.com/ej/advance-article-abstract/doi/10.1093/ej/ueag156/9271418",
+      "published_date": "2026-12-22",
+      "source_type": "Peer-reviewed research",
+      "doi": "10.1093/ej/ueag156"
+    }
+  ]
+}

@@ -1,6 +1,40 @@
 # People Analytics News
 
-30-day digest through 2026-12-22 (Europe/Prague).
+30-day digest through 2026-12-23 (Europe/Prague).
+
+## 2026-12-23
+
+### [Revisiting the hiring penalty for former entrepreneurs: failure assumptions, competence- and warmth-based stereotypes, and recruiter similarity](<https://link.springer.com/article/10.1007/s11187-026-01303-7>)
+
+Small Business Economics · Peer-reviewed research · 2026-12-15
+
+Across three experiments with recruiters and hiring managers, applicants with entrepreneurial experience were judged less favorably. Ratings pointed to two distinct concerns: recruiters inferred that the venture had failed and questioned whether the applicant would work well with others. The experiments measured screening judgments, not actual hires.
+
+**Why it matters for practice** — When auditing résumé screening, compare advancement rates for candidates with founder experience and similarly qualified candidates without it. Require reviewers to substantiate competence and teamwork ratings with job-relevant evidence rather than assumptions about why a venture ended.
+
+### [Longitudinal evaluation of decision-support systems for end-of-day anesthesiologist relief: quantifying the persistent computational conflict between group productivity and workload equity](<https://link.springer.com/article/10.1007/s10877-026-01497-x>)
+
+Journal of Clinical Monitoring and Computing · Peer-reviewed research · 2026-12-10
+
+Using 1,370 workdays at one teaching hospital, researchers compared actual end-of-day relief assignments with an algorithm that maximized cases per anesthesiologist under clinical and supervisory constraints. The model estimated an 11.9% productivity gain on average at the cost of less equal access to relief; the gain was modeled, not observed after implementation.
+
+**Why it matters for practice** — Before replacing a late-shift rotation with a scheduling optimizer, replay both policies on your own historical rosters. Report throughput alongside each clinician’s chance of being relieved so the staffing team can see who would absorb more late work.
+
+### [I did it not my way: controlled motivation and trait acceptance of external influence shape the relationship between proactive work behavior and energy depletion](<https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.1977002/full>)
+
+Frontiers in Psychology · Peer-reviewed research · 2026-12-21
+
+A three-wave study of 196 employees linked proactive behavior to later energy depletion when employees felt pressured to take initiative. A separate 80-person lab experiment found greater short-term depletion under higher pressure, but did not establish whether the effect persists at work.
+
+**Why it matters for practice** — When piloting a program that asks employees to take more initiative, track perceived pressure and end-of-day energy alongside participation. Compare a voluntary design with one that sets explicit expectations before expanding the program.
+
+### [The Algo Taming Effect: Mitigating Negative Reactions to Unfavourable Work Decisions](<https://academic.oup.com/ej/advance-article-abstract/doi/10.1093/ej/ueag156/9271418>)
+
+The Economic Journal · Peer-reviewed research · 2026-12-22
+
+Two incentivized lab experiments compared human and algorithmic decisions in simulated dismissals and team bonus bargaining. Algorithmic decisions reduced the output and earnings losses that followed unfavorable allocations, but the experiments do not show that the decisions were fairer or that the effect would persist in a workplace.
+
+**Why it matters for practice** — If you pilot a formula for allocating team bonuses, measure perceived fairness and access to appeals alongside subsequent effort. A quieter response to an unfavorable allocation is not evidence that employees consider it fair.
 
 ## 2026-12-22
 
@@ -771,29 +805,3 @@ Journal of Business Ethics · Peer-reviewed research · 2026-11-12
 A randomized workplace field experiment with 473 analyzed participants compared mindfulness training with matched breathing exercises and a waitlist, finding a conditional indirect association with self-reported incivility among employees higher in Machiavellianism. Active controls and alternative-mechanism checks strengthen the evidence, but one employer, one program, and self-reported outcomes limit generalization and leave reporting changes possible.
 
 **Why it matters for practice** — When evaluating workplace mindfulness programs, measure interpersonal mistreatment alongside intended benefits and examine variation rather than reporting average improvements alone. Add confidential coworker feedback or behavioral indicators where feasible; these findings warrant monitoring unintended consequences, not personality screening or restricting employee access.
-
-## 2026-11-23
-
-### [A differences-in-differences study of staff experience in the English NHS after investment in digital technologies](<https://www.nature.com/articles/s43856-026-01999-4_reference.pdf>)
-
-Communications Medicine · Peer-reviewed research · 2026-11-21
-
-Comparing 26 funded with 77 unfunded NHS trusts across 2018–2023, researchers found less favourable staff-experience scores associated with real-time location system funding, but no detectable associations for automation and AI funding. Event-study checks and entropy balancing strengthen the comparison, although nonrandom funding allocation, organisation-level data and short follow-up limit causal interpretation.
-
-**Why it matters for practice** — When evaluating workplace technology rollouts, separate technologies rather than pooling them into one digital-investment indicator, and track stressors, engagement and motivation alongside productivity. Establish comparison groups and inspect pre-intervention trends before attributing changes to the rollout.
-
-### [Multiple Sources, Mixed Signals: How Supervisor and Coworker Undermining (In)congruence Affects Employee Deviance](<https://onlinelibrary.wiley.com/doi/10.1002/job.70137?af=R>)
-
-Journal of Organizational Behavior · Peer-reviewed research · 2026-11-20
-
-Two field studies linked discrepancies between supervisor and coworker undermining with lower thriving and counterproductive behaviour: an eight-week US study provided 343 observations from 86 employees, and a preregistered Chinese study covered 403 employees in 122 teams. Replication across within-person and between-person designs supports examining these sources jointly, but self-reported observational data do not establish the proposed causal pathway.
-
-**Why it matters for practice** — In employee-listening analyses, measure supervisor and coworker undermining separately and examine their joint pattern rather than averaging them into an overall mistreatment score. When investigating poor team experiences, do not assume favourable treatment from a manager offsets undermining by peers.
-
-### [Leading an age-diverse workforce: evaluation of a leadership training intervention based on the Include, Individualize, and Integrate framework](<https://link.springer.com/article/10.1007/s10869-026-10166-4>)
-
-Journal of Business and Psychology · Peer-reviewed research · 2026-11-21
-
-A pre/post evaluation comparing 35 trained leaders with 19 controls found greater knowledge gains and reduced negative age stereotypes, but no significant group-by-time improvements in the three leadership behaviours assessed. Separate team-member ratings detected no improvements in age bias, psychological safety, intergenerational contact or information exchange; the small, nonrandomized study offers a useful evaluation template rather than definitive evidence of effectiveness.
-
-**Why it matters for practice** — When piloting age-inclusive leadership training, distinguish satisfaction and knowledge acquisition from behavioural transfer and employee experience. Include comparison leaders and delayed team-member assessments before treating positive participant feedback or within-group gains as evidence that the programme changed workplace outcomes.
