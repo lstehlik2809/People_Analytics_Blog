@@ -1190,6 +1190,7 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
 
       // strip links that point to #
       $('.authors-affiliations').find('a[href="#"]').removeAttr('href');
+    $('.authors-affiliations a[href^="https://"]').attr({target: '_blank', rel: 'noopener'});
 
       // add orcid ids
       $('.authors-affiliations').find('.author').each(function(i, el) {
@@ -1483,7 +1484,7 @@ details.</p></p>
 </div>
 
 <div class="d-byline">
-  Luděk Stehlík <a href="https://www.linkedin.com/in/ludekstehlik/"
+  Luděk Stehlík <a href="https://www.linkedin.com/in/ludekstehlik/" target="_blank" rel="noopener" data-router-ignore="true"
 class="uri">https://www.linkedin.com/in/ludekstehlik/</a> 
   
 <br/>01-08-2023
@@ -1491,11 +1492,11 @@ class="uri">https://www.linkedin.com/in/ludekstehlik/</a>
 
 <div class="d-article">
 <p>In one of my <a
-href="https://blog-about-people-analytics.netlify.app/posts/2022-12-17-evidence-based-hrm-knowledge-test/">previous
+href="https://blog-about-people-analytics.netlify.app/posts/2022-12-17-evidence-based-hrm-knowledge-test/" target="_blank" rel="noopener" data-router-ignore="true">previous
 posts</a>, I shared an <a
 href="https://lstehlik2809.github.io/evidence-based-hrm-test/" target="_blank" rel="noopener" data-router-ignore="true">app</a>
 that tests knowledge of evidence-based HRM practices using items from <a
-href="https://psycnet.apa.org/record/2003-99255-001">Rynes, Colbert, and
+href="https://psycnet.apa.org/record/2003-99255-001" target="_blank" rel="noopener" data-router-ignore="true">Rynes, Colbert, and
 Brown’s 2002 study</a> on HR practitioners’ beliefs about effective HR
 practices. The fact that more than 140 people completed the test allowed
 me to compare our current results with those of the participants in the
