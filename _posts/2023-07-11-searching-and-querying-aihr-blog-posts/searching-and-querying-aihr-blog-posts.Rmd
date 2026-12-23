@@ -31,20 +31,18 @@ Last but not least, a big "thank you" goes to AIHR and all the contributing auth
 
 ---
 
-## Update — December 2026
+## Update (December 2026)
 
-I’ve revisited this little experiment and turned it into <a href="https://people-analytics-explorer.ludek-stehlik.workers.dev/" target="_blank" rel="noopener noreferrer" data-router-ignore="true">People Analytics Explorer</a>. Here’s a seemingly simple question to try. How do you calculate employee turnover?
+A little over three years after writing this post, I got back to playing around with the app.
 
-Well, it depends on which article you read. In <a href="https://www.aihr.com/blog/how-to-calculate-employee-turnover-rate/#How" target="_blank" rel="noopener noreferrer" data-router-ignore="true">one AIHR article</a>, the denominator is the number of employees at the beginning of the period. In <a href="https://www.aihr.com/blog/turnover-vs-attrition/#h-calculating-the-turnover-rate" target="_blank" rel="noopener noreferrer" data-router-ignore="true">another</a>, it’s the average number of employees over that period.
+One of the things I wanted to be able to do was to pick an article or two from the search results, do another search, add an article I came across there and then ask a question about all of them.
 
-Suppose you started the year with 100 employees, averaged 120 over the year and had 12 departures. Is your turnover rate 12% or 10%? I’d want to know which formula you used before comparing your number with mine. 😉
+You can now do this in the updated version of the app, which I’ve called <a href="https://people-analytics-explorer.ludek-stehlik.workers.dev/" target="_blank" rel="noopener noreferrer" data-router-ignore="true">People Analytics Explorer</a>. Click on <strong>Select</strong> next to the articles you’re interested in (up to four) and then on <strong>Ask about selection</strong>. You can also pick articles from the topic map or from the ones you’ve saved for later.
 
-To try it yourself, <a href="https://people-analytics-explorer.ludek-stehlik.workers.dev/#search/How%20do%20I%20calculate%20employee%20turnover%3F" target="_blank" rel="noopener noreferrer" data-router-ignore="true">open this search</a>, select <strong>Compare</strong> on the first two articles, click <strong>Compare articles</strong> and ask “What goes in the denominator in each article?” Click the numbered references to check the answer against the original sources.
+You can ask your own questions or use one of the suggestions to get a summary, compare the articles or see how you might put some of the ideas into practice.
 
-The new collection covers 184 articles from AIHR’s HR Analytics blog. You can also explore them on a topic map or save a few for later. The map includes two extra resources, a webinar and a topic directory.
+Incidentally, if the app can’t answer your question, it doesn’t necessarily mean that the answer isn’t in any of the articles. GPT-6.1 Terra works with brief notes on each of the 184 articles currently in the database, so the bit you’re interested in may simply have been left out. Click on any of the numbered references to see the notes and follow the link to the original article.
 
-For AI answers, GPT-6.1 Terra works with short reading notes on up to four articles. The notes are selective, so if you’re going to use an answer in your work, do check the originals. Please leave any confidential employee data out of your questions.
+If you give it a try, I’d be curious to hear how it works for you.
 
-<a href="https://people-analytics-explorer.ludek-stehlik.workers.dev/" target="_blank" rel="noopener noreferrer" data-router-ignore="true">Explore the collection</a>
-
-<a href="https://people-analytics-explorer.ludek-stehlik.workers.dev/" target="_blank" rel="noopener noreferrer" data-router-ignore="true"><img src="./people-analytics-explorer.png" style="display: block; width: 100%; max-width: 100%; height: auto;" alt="People Analytics Explorer showing the search box, interactive topic map and featured articles on turnover, pay equity and dashboards."></a>
+<a href="https://people-analytics-explorer.ludek-stehlik.workers.dev/" target="_blank" rel="noopener noreferrer" data-router-ignore="true"><img src="./people-analytics-explorer.png" style="display: block; width: 100%; max-width: 100%; height: auto;" alt="Two articles selected in People Analytics Explorer, with a field for your own question."></a>
