@@ -10,9 +10,8 @@ date: 2026-06-21
 categories:
   - web apps
   - cross-cultural differences
-  - organizational culture
-  - work-life balance
-  - generative ai
+  - fun with data
+  - data visualization
 output:
   distill::distill_article:
     self_contained: false

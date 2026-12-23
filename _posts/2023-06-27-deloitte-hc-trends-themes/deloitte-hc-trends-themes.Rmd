@@ -11,6 +11,9 @@ categories:
   - web apps
   - future of work
   - generative ai
+  - embeddings
+  - topic analysis
+  - dashboards
   - r
   - python
 output:

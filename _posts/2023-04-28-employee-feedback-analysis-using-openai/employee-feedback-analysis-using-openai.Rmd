@@ -11,11 +11,11 @@ categories:
   - web apps
   - generative ai
   - embeddings
-  - employee survey
+  - feedback
   - topic analysis
+  - glassdoor
+  - dashboards
   - python
-  - r
-  - shiny app
 output:
   distill::distill_article:
     self_contained: false

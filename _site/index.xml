@@ -692,9 +692,8 @@
       <description>How I sacrificed an hour of Netflix to build a weird travel app.</description>
       <category>web apps</category>
       <category>cross-cultural differences</category>
-      <category>organizational culture</category>
-      <category>work-life balance</category>
-      <category>generative ai</category>
+      <category>fun with data</category>
+      <category>data visualization</category>
       <guid>https://blog-about-people-analytics.netlify.app/posts/2026-06-21-cultural-traveler</guid>
       <pubDate>Sun, 21 Jun 2026 00:00:00 +0000</pubDate>
       <media:content url="https://blog-about-people-analytics.netlify.app/posts/2026-06-21-cultural-traveler/./cultural-traveler-app.png" medium="image" type="image/png" width="1360" height="840"/>
@@ -1228,6 +1227,7 @@
       <category>big five</category>
       <category>machine learning</category>
       <category>psychometrics</category>
+      <category>data visualization</category>
       <guid>https://blog-about-people-analytics.netlify.app/posts/2025-09-09-dimensional-traits-vs-personality-types</guid>
       <pubDate>Wed, 10 Sep 2025 00:00:00 +0000</pubDate>
       <media:content url="https://blog-about-people-analytics.netlify.app/posts/2025-09-09-dimensional-traits-vs-personality-types/./interactive_dataviz.gif" medium="image" type="image/gif"/>
@@ -1395,7 +1395,7 @@
       <category>web apps</category>
       <category>psychometrics</category>
       <category>bayesian statistics</category>
-      <category>python</category>
+      <category>adaptive methods</category>
       <guid>https://blog-about-people-analytics.netlify.app/posts/2025-06-02-cat-and-irt-demo</guid>
       <pubDate>Mon, 02 Jun 2025 00:00:00 +0000</pubDate>
       <media:content url="https://blog-about-people-analytics.netlify.app/posts/2025-06-02-cat-and-irt-demo/./cat_irt_demo_app_screenshot.png" medium="image" type="image/png" width="2300" height="2418"/>
@@ -1866,6 +1866,8 @@
       <category>web apps</category>
       <category>employee turnover</category>
       <category>employee survey</category>
+      <category>survey participation</category>
+      <category>predictive analytics</category>
       <guid>https://blog-about-people-analytics.netlify.app/posts/2024-08-29-survey-participation-and-attrition-prediction</guid>
       <pubDate>Thu, 29 Aug 2024 00:00:00 +0000</pubDate>
       <media:content url="https://blog-about-people-analytics.netlify.app/posts/2024-08-29-survey-participation-and-attrition-prediction/./plot_predictors_screenshot.png" medium="image" type="image/png" width="1577" height="775"/>
@@ -2381,8 +2383,7 @@
       <category>web apps</category>
       <category>career development</category>
       <category>bayesian statistics</category>
-      <category>r</category>
-      <category>shiny app</category>
+      <category>simulation</category>
       <category>decision making</category>
       <category>decision analysis</category>
       <guid>https://blog-about-people-analytics.netlify.app/posts/2023-06-28-job-comparator</guid>
@@ -2397,6 +2398,9 @@
       <category>web apps</category>
       <category>future of work</category>
       <category>generative ai</category>
+      <category>embeddings</category>
+      <category>topic analysis</category>
+      <category>dashboards</category>
       <category>r</category>
       <category>python</category>
       <guid>https://blog-about-people-analytics.netlify.app/posts/2023-06-27-deloitte-hc-trends-themes</guid>
@@ -2528,11 +2532,11 @@
       <category>web apps</category>
       <category>generative ai</category>
       <category>embeddings</category>
-      <category>employee survey</category>
+      <category>feedback</category>
       <category>topic analysis</category>
+      <category>glassdoor</category>
+      <category>dashboards</category>
       <category>python</category>
-      <category>r</category>
-      <category>shiny app</category>
       <guid>https://blog-about-people-analytics.netlify.app/posts/2023-04-28-employee-feedback-analysis-using-openai</guid>
       <pubDate>Fri, 28 Apr 2023 00:00:00 +0000</pubDate>
       <media:content url="https://blog-about-people-analytics.netlify.app/posts/2023-04-28-employee-feedback-analysis-using-openai/./Screenshot.png" medium="image" type="image/png" width="1520" height="895"/>
@@ -3149,7 +3153,8 @@
       <description>Cultural diversity brings both positive effects and some challenges. To deal with the latter, it is useful to have some kind of map to help people better navigate the cultural specificities of people from different societies. Hofstede's theory of cultural dimensions is useful for such a purpose. Let's check how dis/similar countries are on these cultural dimensions with a simple app that could help us better understand, manage and appreciate cultural differences a little better.</description>
       <category>web apps</category>
       <category>cross-cultural differences</category>
-      <category>shiny app</category>
+      <category>teams</category>
+      <category>data visualization</category>
       <guid>https://blog-about-people-analytics.netlify.app/posts/2022-01-03-hofstede-theory-of-cultural-dimensions</guid>
       <pubDate>Mon, 03 Jan 2022 00:00:00 +0000</pubDate>
       <media:content url="https://blog-about-people-analytics.netlify.app/posts/2022-01-03-hofstede-theory-of-cultural-dimensions/./six-dimensions-hofstedes-cultural-dimensions-theory.jpg" medium="image" type="image/jpeg"/>
@@ -3187,7 +3192,7 @@
       <category>web apps</category>
       <category>employee turnover</category>
       <category>meta-analysis</category>
-      <category>shiny app</category>
+      <category>data visualization</category>
       <guid>https://blog-about-people-analytics.netlify.app/posts/2021-12-12-overview-of-predictors-of-voluntary-employee-turnover</guid>
       <pubDate>Sun, 12 Dec 2021 00:00:00 +0000</pubDate>
       <media:content url="https://blog-about-people-analytics.netlify.app/posts/2021-12-12-overview-of-predictors-of-voluntary-employee-turnover/./great_resignation.png" medium="image" type="image/png" width="2700" height="1800"/>

@@ -13,6 +13,7 @@ categories:
   - big five
   - machine learning
   - psychometrics
+  - data visualization
 output:
   distill::distill_article:
     self_contained: false

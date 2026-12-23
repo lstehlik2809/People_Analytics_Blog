@@ -11,7 +11,7 @@ categories:
   - web apps
   - psychometrics
   - bayesian statistics
-  - python
+  - adaptive methods
 output:
   distill::distill_article:
     self_contained: false

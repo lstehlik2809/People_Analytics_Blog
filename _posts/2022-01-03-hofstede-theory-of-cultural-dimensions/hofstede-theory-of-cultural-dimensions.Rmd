@@ -10,7 +10,8 @@ date: 2022-01-03
 categories:
   - web apps
   - cross-cultural differences
-  - shiny app
+  - teams
+  - data visualization
 output:
   distill::distill_article:
     self_contained: false

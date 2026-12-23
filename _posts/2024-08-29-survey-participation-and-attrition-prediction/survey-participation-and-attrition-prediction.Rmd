@@ -11,6 +11,8 @@ categories:
   - web apps
   - employee turnover
   - employee survey
+  - survey participation
+  - predictive analytics
 output:
   distill::distill_article:
     self_contained: false
