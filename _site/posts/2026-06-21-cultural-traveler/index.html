@@ -2198,25 +2198,22 @@ document.addEventListener('DOMContentLoaded', function() {
 <div class="d-article">
 <p>My recent encounter with <a href="https://geerthofstede.com/culture-geert-hofstede-gert-jan-hofstede/6d-model-of-national-culture/" target="_blank">Hofstede’s cultural dimensions model</a> in the context of the <a href="https://blog-about-people-analytics.netlify.app/posts/2026-06-18-hofstede-wfh/" target="_blank">work-from-home topic</a> reminded me of a nerdy and probably not very practical idea I had some time ago.</p>
 <p>I wanted an app that could find cultural doppelgangers of countries I’d like to visit - but closer to home. The idea was to reduce travel distance, potentially save money, and perhaps make the trip a little friendlier to the environment.</p>
-<p>And because these days what separates you from materializing even the craziest app idea you have is just your willingness to sacrifice one hour of Netflix, I built it 🤓 Check out the resulting app <a href="https://cultural-traveler.streamlit.app/" target="_blank">here</a>.</p>
+<p>And because these days what separates you from materializing even the craziest app idea you have is just your willingness to sacrifice one hour of Netflix, I built it 🤓 Check out the resulting app <a href="https://lstehlik2809.github.io/cultural-traveler/" target="_blank" rel="noopener" data-router-ignore="true">here</a>.</p>
 <p>It answers three questions:️</p>
 <ul>
 <li><strong>Cultural twin</strong>: Which countries near my home culturally resemble a more distant country I’d like to visit?️</li>
 <li><strong>Maximum otherness</strong>: Within a chosen radius, which country is culturally least similar to my home?</li>
 <li><strong>Home away from home</strong>: If I want to travel abroad without encountering too many cultural surprises - yes, even such travelers exist 😲 - which nearby countries are the best candidates?</li>
 </ul>
-<div style="text-align:center">
-<p><img src="cultural-traveler-app.gif" style="width:100.0%" /></p>
-</div>
+<p><a href="https://lstehlik2809.github.io/cultural-traveler/" target="_blank" rel="noopener" data-router-ignore="true"><img src="cultural-traveler-app.gif" style="display: block; width: 100%; max-width: 100%; height: auto;" alt="Cultural Traveler compares destinations within 2,000 km of Prague. Hungary, Germany and Italy are the closest cultural matches for Japan when prices are ignored."></a></p>
+<p>So, if I’d like to visit Japan but don’t feel like traveling more than 2,000 km from Prague, where should I go? Hungary, apparently 😁 Germany comes a very close second. Both score 80 out of 100 once you round the numbers.</p>
 <p>The search radius is based on distances between capital cities. You can also decide which cultural dimensions matter more to you. The app optionally considers differences in local price levels using World Bank PPP-based household-consumption data, but this is only a rough affordability indicator: it does not include flights, accommodation choices, seasonality, or your talent for finding suspiciously cheap restaurants 😉</p>
 <p>Ideally, the app would also consider flight prices, but I’m not willing to sacrifice another one or two hours of Netflix watching 😁</p>
 <p>Give it a try and let me know whether it sparks some inspiration for your upcoming summer holiday season.</p>
 <p>P.S. Hofstede’s country scores are broad national averages. They capture only a small part of what shapes a travel experience and say nothing about every individual, city, or neighborhood, so please treat the results just as a playful source of inspiration. I don’t want to receive complaint letters later saying that I ruined someone’s vacation 😁</p>
 <hr />
 <p><strong>Update</strong>: One of the commenters on the LinkedIn version of this post asked an interesting question relevant to the first and third use cases covered by the app: “<em>how often are ‘similar countries’ not neighboring countries?</em>” That question sent me back to the data to check. What were the results? Across all 69 countries, 78% had a closest cultural twin that wasn’t a neighbor, and even among countries with at least one land neighbor, the figure was 73%. However, that doesn’t mean geography and culture are unrelated, just less strongly related than one might expect - the rank correlation was fairly weak (<em>ρ</em> = -0.23), but robustly negative (95% HDI: -0.34 to -0.12), even after accounting for the non-independence of country pairs.</p>
-<div style="text-align:center">
-<p><img src="distance_similarity_all_pairs.png" style="width:100.0%" /></p>
-</div>
+<p><img src="distance_similarity_all_pairs.png" style="display: block; width: 100%; max-width: 100%; height: auto;" alt="Geographic distance and cultural similarity across pairs of countries."></p>
 <div class="sourceCode" id="cb1"><pre class="sourceCode r distill-force-highlighting-css"><code class="sourceCode r"></code></pre></div>
 <!--radix_placeholder_article_footer-->
 <div class="article-footer">
