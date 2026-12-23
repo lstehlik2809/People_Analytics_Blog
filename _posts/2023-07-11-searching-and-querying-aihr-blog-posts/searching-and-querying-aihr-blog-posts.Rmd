@@ -45,4 +45,4 @@ Incidentally, if the app can’t answer your question, it doesn’t necessarily 
 
 If you give it a try, I’d be curious to hear how it works for you.
 
-<a href="https://people-analytics-explorer.ludek-stehlik.workers.dev/" target="_blank" rel="noopener noreferrer" data-router-ignore="true"><img src="./people-analytics-explorer.png" style="display: block; width: 100%; max-width: 100%; height: auto;" alt="Two articles selected in People Analytics Explorer, with a field for your own question."></a>
+<a href="https://people-analytics-explorer.ludek-stehlik.workers.dev/" target="_blank" rel="noopener noreferrer" data-router-ignore="true"><img src="./people-analytics-explorer.png" style="display: block; width: 100%; max-width: 100%; height: auto;" alt="People Analytics Explorer homepage with the search field, Ask AI button and a preview of the topic map."></a>
