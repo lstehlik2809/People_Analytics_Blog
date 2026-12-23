@@ -1515,6 +1515,17 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
   <!--/radix_placeholder_site_in_header-->
 
 
+<script>
+  // Distill generates the author and sharing links after loading the article.
+  function setArticleTargets() {
+    document.querySelectorAll('d-byline a[href^="https:"], d-article a[href^="https:"]').forEach(function (link) {
+      link.target = '_blank';
+      link.relList.add('noopener');
+    });
+  }
+  window.addEventListener('load', setArticleTargets);
+  window.addEventListener('WebComponentsReady', function () { setTimeout(setArticleTargets, 0); });
+</script>
 </head>
 
 <body>
@@ -1545,21 +1556,21 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
 </div>
 
 <div class="d-byline">
-  Luděk Stehlík <a href="https://www.linkedin.com/in/ludekstehlik/" class="uri">https://www.linkedin.com/in/ludekstehlik/</a> 
+  Luděk Stehlík <a href="https://www.linkedin.com/in/ludekstehlik/" class="uri" target="_blank" rel="noopener">https://www.linkedin.com/in/ludekstehlik/</a>
   
 <br/>2022-01-03
 </div>
 
 <div class="d-article">
 <p>One of the advantages of switching to remote working is that companies can expand the pool of talent from which they choose their employees, without being too constrained by country or even continental boundaries. However, the resulting cultural diversity can bring not only positive effects (e.g. a broader set of perspectives, a more diverse skill base, local market knowledge and insight, better creativity and innovation, etc.) but also some challenges (e.g. risk of prejudice or negative cultural stereotypes, misinterpretation of communication, conflicting work styles, different understanding of professional etiquette, etc.).</p>
-<p>Better knowledge and awareness of the cultural specificities of the societies from which people come is one <a href="https://en.wikipedia.org/wiki/Approaches_to_prejudice_reduction">way of dealing with these challenges</a>. In this respect, <strong><a href="https://en.wikipedia.org/wiki/Hofstede%27s_cultural_dimensions_theory">Hofstede’s theory of cultural dimensions</a></strong> may be useful to us. While <a href="https://en.wikipedia.org/wiki/Big_Five_personality_traits">Big-5 theory</a> describes individual differences in personality, Hofstede’s model compares societies across six dimensions.</p>
-<p><a href="https://corporatefinanceinstitute.com/resources/knowledge/other/hofstedes-cultural-dimensions-theory/"><img src="CulturalDimensionsDescription.png" title="Description of cultural dimensions" style="width:100.0%" alt="Description of cultural dimensions" /></a>
-<em>Image source:</em> <a href="https://corporatefinanceinstitute.com/resources/knowledge/other/hofstedes-cultural-dimensions-theory/" class="uri">https://corporatefinanceinstitute.com/resources/knowledge/other/hofstedes-cultural-dimensions-theory/</a></p>
-<p>I built a small app to explore the six scores for 65 countries and regions. I rewrote the original Shiny app to run entirely in your browser. The map uses <a href="https://en.wikipedia.org/wiki/Nonlinear_dimensionality_reduction">UMAP</a> to put similar profiles near each other. Choose a dimension to change the size of the dots. Their positions stay fixed because the map uses all six scores.</p>
+<p>Better knowledge and awareness of the cultural specificities of the societies from which people come is one <a href="https://en.wikipedia.org/wiki/Approaches_to_prejudice_reduction" target="_blank" rel="noopener">way of dealing with these challenges</a>. In this respect, <strong><a href="https://en.wikipedia.org/wiki/Hofstede%27s_cultural_dimensions_theory" target="_blank" rel="noopener">Hofstede’s theory of cultural dimensions</a></strong> may be useful to us. While <a href="https://en.wikipedia.org/wiki/Big_Five_personality_traits" target="_blank" rel="noopener">Big-5 theory</a> describes individual differences in personality, Hofstede’s model compares societies across six dimensions.</p>
+<p><a href="https://corporatefinanceinstitute.com/resources/knowledge/other/hofstedes-cultural-dimensions-theory/" target="_blank" rel="noopener"><img src="CulturalDimensionsDescription.png" title="Description of cultural dimensions" style="width:100.0%" alt="Description of cultural dimensions" /></a>
+<em>Image source:</em> <a href="https://corporatefinanceinstitute.com/resources/knowledge/other/hofstedes-cultural-dimensions-theory/" class="uri" target="_blank" rel="noopener">https://corporatefinanceinstitute.com/resources/knowledge/other/hofstedes-cultural-dimensions-theory/</a></p>
+<p>I built a small app to explore the six scores for 65 countries and regions. I rewrote the original Shiny app to run entirely in your browser. The map uses <a href="https://en.wikipedia.org/wiki/Nonlinear_dimensionality_reduction" target="_blank" rel="noopener">UMAP</a> to put similar profiles near each other. Choose a dimension to change the size of the dots. Their positions stay fixed because the map uses all six scores.</p>
 <p>How much can a single score tell us? In this dataset, the Czech Republic and Slovakia score almost identically on indulgence (29 and 28), yet their power distance scores are 57 and 104. Try comparing up to 14 profiles, or download the scores from the table. These indices can exceed 100. A group score tells us little about any one colleague.</p>
-<p>Check it out here ➡️ <a href="https://lstehlik2809.github.io/hofstede-cultural-dimensions/" class="uri">https://lstehlik2809.github.io/hofstede-cultural-dimensions/</a></p>
-<p><a href="https://lstehlik2809.github.io/hofstede-cultural-dimensions/"><img src="Capture1.png" title="UMAP of 65 profiles with dot size showing power distance and the Czech Republic selected" style="width:100.0%" alt="UMAP of 65 profiles with dot size showing power distance and the Czech Republic selected" /></a></p>
-<p><a href="https://lstehlik2809.github.io/hofstede-cultural-dimensions/"><img src="Capture2.png" title="Six index scores for the United States, the Czech Republic, Sweden and Slovakia" style="width:100.0%" alt="Six index scores for the United States, the Czech Republic, Sweden and Slovakia" /></a></p>
+<p>Check it out here ➡️ <a href="https://lstehlik2809.github.io/hofstede-cultural-dimensions/" class="uri" target="_blank" rel="noopener">https://lstehlik2809.github.io/hofstede-cultural-dimensions/</a></p>
+<p><a href="https://lstehlik2809.github.io/hofstede-cultural-dimensions/" target="_blank" rel="noopener"><img src="Capture1.png" title="UMAP of 65 profiles with dot size showing power distance and the Czech Republic selected" style="width:100.0%" alt="UMAP of 65 profiles with dot size showing power distance and the Czech Republic selected" /></a></p>
+<p><a href="https://lstehlik2809.github.io/hofstede-cultural-dimensions/" target="_blank" rel="noopener"><img src="Capture2.png" title="Six index scores for the United States, the Czech Republic, Sweden and Slovakia" style="width:100.0%" alt="Six index scores for the United States, the Czech Republic, Sweden and Slovakia" /></a></p>
 <div class="sourceCode" id="cb1"><pre class="sourceCode r distill-force-highlighting-css"><code class="sourceCode r"></code></pre></div>
 <!--radix_placeholder_article_footer-->
 <!--/radix_placeholder_article_footer-->
