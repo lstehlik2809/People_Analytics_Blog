@@ -2195,7 +2195,7 @@ document.addEventListener('DOMContentLoaded', function() {
 </div>
 
 <div class="d-article">
-<p>Specifically, I decided to reimplement in <a href="https://streamlit.io/" target="_blank">Streamlit</a> a <a href="https://en.wikipedia.org/wiki/Computerized_adaptive_testing" target="_blank">Computerized Adaptive Testing (CAT)</a> and <a href="https://en.wikipedia.org/wiki/Item_response_theory" target="_blank">Item Response Theory (IRT)</a> demo I originally built years ago in good old Excel.</p>
+<p>Specifically, I decided to reimplement in <a href="https://streamlit.io/" target="_blank">Streamlit</a><sup><a href="#streamlit-note" aria-label="Read the note about the current version" data-router-ignore="true">*</a></sup> a <a href="https://en.wikipedia.org/wiki/Computerized_adaptive_testing" target="_blank">Computerized Adaptive Testing (CAT)</a> and <a href="https://en.wikipedia.org/wiki/Item_response_theory" target="_blank">Item Response Theory (IRT)</a> demo I originally built years ago in good old Excel.</p>
 <p>The app illustrates the estimation of a psychological trait of <a href="https://psycnet.apa.org/buy/2022-19273-004" target="_blank">learning agility</a> and showcases several key ideas behind CAT and IRT-based testing:</p>
 <ul>
 <li><strong>Item-level modeling</strong> – how individuals respond to questions is modeled based on both the characteristics of each item (e.g. difficulty, discrimination) and the test-taker’s underlying trait or ability.</li>
@@ -2207,6 +2207,7 @@ document.addEventListener('DOMContentLoaded', function() {
 <p>Try a little experiment. Choose the flat prior and click “Agree” on the first item (Q21). Which item do you get next? Now reset the test, choose the same prior and click “Disagree” instead. You should get Q15 the first time and Q3 the second. What happens if you switch to the normal prior? 😉</p>
 <p>Here’s the <a href="https://lstehlik2809.github.io/Computerized-Adaptive-Testing-Demo/" target="_blank" rel="noopener" data-router-ignore="true">link to the app</a>. If you’re interested, you can copy the full code from <a href="https://github.com/lstehlik2809/Computerized-Adaptive-Testing-Demo.git" target="_blank">GitHub</a> and customize the app to better suit your needs.</p>
 <p>⚠️ Caveat: The app isn’t intended as a valid and reliable measure of learning agility - it’s purely for illustration purposes!</p>
+<p><small id="streamlit-note" style="scroll-margin-top: 6rem;">* As part of my effort to give the web apps on this blog a more consistent look and feel, I’ve since rewritten this demo in JavaScript. I now host it on GitHub Pages.</small></p>
 <div class="sourceCode" id="cb1"><pre class="sourceCode r distill-force-highlighting-css"><code class="sourceCode r"></code></pre></div>
 <!--radix_placeholder_article_footer-->
 <div class="article-footer">
