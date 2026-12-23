@@ -5612,8 +5612,8 @@
   },
   {
     "path": "posts/2021-12-16-linkedin-connections-analysis/",
-    "title": "R Shiny app for LinkedIn connections analysis",
-    "description": "An introduction of a simple R Shiny application for analysing LinkedIn connections.",
+    "title": "Exploring your LinkedIn connections",
+    "description": "When did you add the most people to your LinkedIn network? Which companies and job titles turn up most often? A little app to help you find out.",
     "author": [
       {
         "name": "Luděk Stehlík",
@@ -5624,16 +5624,15 @@
     "categories": [
       "web apps",
       "linkedin",
-      "collaboration",
       "network analysis",
-      "shiny app"
+      "data visualization"
     ],
-    "contents": "\nIf you like to use the end of the year as an opportunity for deeper self-reflection, you might enjoy this simple app I have put together over the past weekend.\nOnce you upload your LinkedIn connections data to the app (you can easily download the data by following the instructions in the app or in this video), it automatically generates basic descriptive statistics about your LinkedIn connections:\nCumulative number of connections over time\nNumber of established connections by years, months, and days of the week\nTop N companies by the number of established connections\nTop N positions by their frequency among your connections (based on whole position titles, bigrams and single words)\nProportion of connections by their gender (based on your connections’ first name)\n\n\nYour browser does not support the video tag.\n\n\n\nUnfortunately, since there is no information about your connections’ connections in the data, the app cannot perform more advanced SNA-type of analyses on it. Still, I think you may find some of the statistics useful, or at least interesting and entertaining.\nYou can take it as a kind of Christmas gift for my fellow LinkedIn users. Enjoy exploring your connections! And if you’d like to explore and better manage also your company’s internal collaboration networks, then check out what we do at Time is Ltd.\nP.S. The data you upload is not permanently stored anywhere. The app runs on the shinyapps.io server. If you don’t want to upload your own data, but would still like to see what the analysis output looks like, you can download and then upload ready-made sample data from the app.\nP.P.S. Big thanks to Sebastian Vorac for bringing me to this idea and for UX review. Any remaining errors are, of course, mine alone.\n\n\n\n",
-    "preview": "posts/2021-12-16-linkedin-connections-analysis/./linkedinLogo.png",
-    "last_modified": "2026-12-14T10:48:29+00:00",
+    "contents": "\nIf you like to use the end of the year as an opportunity for a bit of self-reflection, you might enjoy this little app I put together one weekend.\nDo you remember which year you made the most new connections on LinkedIn? Try guessing before you look. And if there’s a peak in a particular year, can you recall what you were doing differently back then?\n\nThe app opens with 2,400 fictitious connections, so you can play with it straight away. To try it on your own data, follow the instructions under How to get your data, unzip the archive you get from LinkedIn and open Connections.csv in the app. Your file stays on your device.\nYou can also look at the months and days of the week when you made the most connections and see which companies your contacts work for.\n\nWhat I find particularly interesting is how much the picture changes when you split job titles into pairs of consecutive words. In the sample data, for instance, 242 people have the job title “People Analytics Manager”. But the words “people analytics” appear 510 times. Who are the others? Try typing “people analytics” into the Position filter in the table.\n\nThere’s also a rough estimate of the gender breakdown, both overall and by year. I’d take it with a grain of salt. It’s based on first names and a US and UK reference list. Some names are missing from the list, and even when there’s a match, it can be wrong.\nUnfortunately, the file doesn’t tell you which of your connections are connected to one another. So if you were hoping to do some more advanced social network analysis, you’re out of luck. The file also leaves out people you’re no longer connected to.\nYou can take the app as a little Christmas gift for my fellow LinkedIn users. Enjoy exploring your connections!\nP.S. Big thanks to Sebastian Vorac for giving me the idea and reviewing the user experience. Any remaining errors are, of course, mine alone.\n",
+    "preview": "posts/2021-12-16-linkedin-connections-analysis/./network-growth.png",
+    "last_modified": "2026-12-23T13:30:19+00:00",
     "input_file": {},
-    "preview_width": 3753,
-    "preview_height": 2352
+    "preview_width": 2320,
+    "preview_height": 1676
   },
   {
     "path": "posts/2021-12-12-overview-of-predictors-of-voluntary-employee-turnover/",

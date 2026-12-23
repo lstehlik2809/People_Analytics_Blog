@@ -3171,18 +3171,17 @@
       <media:content url="https://blog-about-people-analytics.netlify.app/posts/2021-12-19-makers-and-managers-schedule/./maker-schedule-vs-manager-schedule.jpg" medium="image" type="image/jpeg"/>
     </item>
     <item>
-      <title>R Shiny app for LinkedIn connections analysis</title>
+      <title>Exploring your LinkedIn connections</title>
       <dc:creator>Luděk Stehlík</dc:creator>
       <link>https://blog-about-people-analytics.netlify.app/posts/2021-12-16-linkedin-connections-analysis</link>
-      <description>An introduction of a simple R Shiny application for analysing LinkedIn connections.</description>
+      <description>When did you add the most people to your LinkedIn network? Which companies and job titles turn up most often? A little app to help you find out.</description>
       <category>web apps</category>
       <category>linkedin</category>
-      <category>collaboration</category>
       <category>network analysis</category>
-      <category>shiny app</category>
+      <category>data visualization</category>
       <guid>https://blog-about-people-analytics.netlify.app/posts/2021-12-16-linkedin-connections-analysis</guid>
       <pubDate>Thu, 16 Dec 2021 00:00:00 +0000</pubDate>
-      <media:content url="https://blog-about-people-analytics.netlify.app/posts/2021-12-16-linkedin-connections-analysis/./linkedinLogo.png" medium="image" type="image/png" width="3753" height="2352"/>
+      <media:content url="https://blog-about-people-analytics.netlify.app/posts/2021-12-16-linkedin-connections-analysis/./network-growth.png" medium="image" type="image/png" width="2320" height="1676"/>
     </item>
     <item>
       <title>Overview of predictors of voluntary employee turnover</title>
