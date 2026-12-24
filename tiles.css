@@ -281,3 +281,29 @@ body.layout-listing {
 @media (max-width: 359px) {
   .layout-listing .distill-site-header .title { font-size: 15px; }
 }
+
+/* Category filter on the listing page */
+.layout-listing .posts-list-caption:has(.clear-category) {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+.layout-listing .posts-list-caption:focus { outline: none; }
+.layout-listing .clear-category {
+  display: inline-grid;
+  place-items: center;
+  flex: 0 0 44px;
+  height: 44px;
+  padding: 0;
+  background: #e2f0eb;
+  border: 1px solid #afcfc4;
+  border-radius: 50%;
+  color: var(--green);
+  font: 28px/1 "Segoe UI", sans-serif;
+  cursor: pointer;
+}
+.layout-listing .clear-category:is(:hover, :focus-visible) {
+  color: white;
+  background: var(--green);
+  border-color: var(--green);
+}

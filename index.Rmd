@@ -6,3 +6,39 @@ output:
   distill::distill_article:
     css: tiles.css
 ---
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  const title = document.querySelector(".posts-list-caption");
+  if (!title) return;
+
+  const clear = document.createElement("button");
+  clear.type = "button";
+  clear.className = "clear-category";
+  clear.title = "Clear category filter and show all articles";
+  clear.setAttribute("aria-label", clear.title);
+  clear.textContent = "\u00d7";
+  clear.addEventListener("click", function () {
+    location.hash = "";
+    history.replaceState(history.state, "", location.pathname + location.search);
+  });
+
+  // Distill rewrites the caption on filter changes and on "More articles".
+  function syncClearButton() {
+    if (!title.contains(clear) && title.textContent !== title.dataset.caption) {
+      title.append(clear);
+    }
+  }
+  new MutationObserver(syncClearButton).observe(title, { childList: true });
+  syncClearButton();
+
+  // Bring the results into view even when a tag was clicked far down the page.
+  title.tabIndex = -1;
+  window.addEventListener("hashchange", function (event) {
+    if (!location.hash.startsWith("#category:") &&
+        !(location.hash === "" && new URL(event.oldURL).hash.startsWith("#category:"))) return;
+    title.focus({ preventScroll: true });
+    window.scrollTo(0, 0);
+  });
+});
+</script>
