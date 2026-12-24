@@ -576,7 +576,7 @@ ggplot(replikace, aes(mzda)) +
        caption = "Každý simulovaný vzorek má stejně jako původní data 1 000 pozorování.") +
   style + theme(panel.grid.major.y = element_blank(), axis.text.y = element_blank())
 
-```  
+```
 
 
 ```{r gender-summary, include=FALSE}
@@ -756,7 +756,7 @@ prace / kategorie / podle_veku +
     theme = style
   )
 
-```  
+```
   
 ## Možné další kroky
 
