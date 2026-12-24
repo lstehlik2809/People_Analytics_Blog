@@ -1577,36 +1577,35 @@ Show code
 <span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> pandas <span class="im">as</span> pd</span>
 <span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> sklearn.linear_model <span class="im">import</span> LogisticRegression</span>
 <span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> matplotlib.pyplot <span class="im">as</span> plt</span>
-<span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> seaborn <span class="im">as</span> sns</span>
-<span id="cb1-8"><a href="#cb1-8" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-9"><a href="#cb1-9" aria-hidden="true" tabindex="-1"></a><span class="co"># setting random seed for reproducibility</span></span>
-<span id="cb1-10"><a href="#cb1-10" aria-hidden="true" tabindex="-1"></a>np.random.seed(<span class="dv">2025</span>)</span>
-<span id="cb1-11"><a href="#cb1-11" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-12"><a href="#cb1-12" aria-hidden="true" tabindex="-1"></a><span class="co"># simulating employee data</span></span>
-<span id="cb1-13"><a href="#cb1-13" aria-hidden="true" tabindex="-1"></a>n_employees <span class="op">=</span> <span class="dv">10000</span></span>
-<span id="cb1-14"><a href="#cb1-14" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-15"><a href="#cb1-15" aria-hidden="true" tabindex="-1"></a>data <span class="op">=</span> pd.DataFrame({</span>
-<span id="cb1-16"><a href="#cb1-16" aria-hidden="true" tabindex="-1"></a>    <span class="st">&quot;employee_id&quot;</span>: np.arange(n_employees),</span>
-<span id="cb1-17"><a href="#cb1-17" aria-hidden="true" tabindex="-1"></a>    <span class="st">&quot;gender&quot;</span>: np.random.choice([<span class="st">&quot;Male&quot;</span>, <span class="st">&quot;Female&quot;</span>], size<span class="op">=</span>n_employees, p<span class="op">=</span>[<span class="fl">0.5</span>, <span class="fl">0.5</span>]),</span>
-<span id="cb1-18"><a href="#cb1-18" aria-hidden="true" tabindex="-1"></a>    <span class="st">&quot;age&quot;</span>: np.random.randint(<span class="dv">20</span>, <span class="dv">65</span>, size<span class="op">=</span>n_employees),</span>
-<span id="cb1-19"><a href="#cb1-19" aria-hidden="true" tabindex="-1"></a>    <span class="st">&quot;department&quot;</span>: np.random.choice([<span class="st">&quot;Manufacturing&quot;</span>, <span class="st">&quot;Sales&quot;</span>, <span class="st">&quot;IT&quot;</span>, <span class="st">&quot;HR&quot;</span>], size<span class="op">=</span>n_employees, p<span class="op">=</span>[<span class="fl">0.4</span>, <span class="fl">0.3</span>, <span class="fl">0.2</span>, <span class="fl">0.1</span>]),</span>
-<span id="cb1-20"><a href="#cb1-20" aria-hidden="true" tabindex="-1"></a>})</span>
-<span id="cb1-21"><a href="#cb1-21" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-22"><a href="#cb1-22" aria-hidden="true" tabindex="-1"></a><span class="co"># defining base participation probability (100%)</span></span>
-<span id="cb1-23"><a href="#cb1-23" aria-hidden="true" tabindex="-1"></a>data[<span class="st">&quot;base_prob&quot;</span>] <span class="op">=</span> <span class="dv">1</span></span>
-<span id="cb1-24"><a href="#cb1-24" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-25"><a href="#cb1-25" aria-hidden="true" tabindex="-1"></a><span class="co"># adjusting participation probability based on bias factors</span></span>
-<span id="cb1-26"><a href="#cb1-26" aria-hidden="true" tabindex="-1"></a>data.loc[data[<span class="st">&quot;gender&quot;</span>] <span class="op">==</span> <span class="st">&quot;Female&quot;</span>, <span class="st">&quot;base_prob&quot;</span>] <span class="op">-=</span> <span class="fl">0.2</span>  <span class="co"># lower participation for females</span></span>
-<span id="cb1-27"><a href="#cb1-27" aria-hidden="true" tabindex="-1"></a>data.loc[data[<span class="st">&quot;age&quot;</span>] <span class="op">&lt;</span> <span class="dv">30</span>, <span class="st">&quot;base_prob&quot;</span>] <span class="op">-=</span> <span class="fl">0.35</span>  <span class="co"># lower participation for younger employees</span></span>
-<span id="cb1-28"><a href="#cb1-28" aria-hidden="true" tabindex="-1"></a>data.loc[data[<span class="st">&quot;department&quot;</span>] <span class="op">==</span> <span class="st">&quot;Manufacturing&quot;</span>, <span class="st">&quot;base_prob&quot;</span>] <span class="op">-=</span> <span class="fl">0.4</span>  <span class="co"># lower participation in Manufacturing</span></span>
-<span id="cb1-29"><a href="#cb1-29" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-30"><a href="#cb1-30" aria-hidden="true" tabindex="-1"></a>data[<span class="st">&quot;base_prob&quot;</span>] <span class="op">=</span> np.clip(data[<span class="st">&quot;base_prob&quot;</span>], <span class="fl">0.1</span>, <span class="fl">0.99</span>)  <span class="co"># ensuring probabilities stay in a reasonable range</span></span>
-<span id="cb1-31"><a href="#cb1-31" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-32"><a href="#cb1-32" aria-hidden="true" tabindex="-1"></a><span class="co"># simulating left-skewed engagement scores with beta distribution</span></span>
-<span id="cb1-33"><a href="#cb1-33" aria-hidden="true" tabindex="-1"></a>raw_engagement <span class="op">=</span> np.random.beta(a<span class="op">=</span><span class="dv">2</span>, b<span class="op">=</span><span class="dv">10</span>, size<span class="op">=</span>n_employees) <span class="op">*</span> <span class="dv">10</span>  </span>
-<span id="cb1-34"><a href="#cb1-34" aria-hidden="true" tabindex="-1"></a>raw_engagement <span class="op">=</span> np.<span class="bu">max</span>(raw_engagement) <span class="op">-</span> raw_engagement</span>
-<span id="cb1-35"><a href="#cb1-35" aria-hidden="true" tabindex="-1"></a><span class="co"># standardizing raw engagement scores to be between 0 and 10</span></span>
-<span id="cb1-36"><a href="#cb1-36" aria-hidden="true" tabindex="-1"></a>raw_engagement <span class="op">=</span> <span class="dv">10</span> <span class="op">*</span> (raw_engagement <span class="op">-</span> np.<span class="bu">min</span>(raw_engagement)) <span class="op">/</span> (np.<span class="bu">max</span>(raw_engagement) <span class="op">-</span> np.<span class="bu">min</span>(raw_engagement))</span></code></pre></div>
+<span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-8"><a href="#cb1-8" aria-hidden="true" tabindex="-1"></a><span class="co"># setting random seed for reproducibility</span></span>
+<span id="cb1-9"><a href="#cb1-9" aria-hidden="true" tabindex="-1"></a>np.random.seed(<span class="dv">2025</span>)</span>
+<span id="cb1-10"><a href="#cb1-10" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-11"><a href="#cb1-11" aria-hidden="true" tabindex="-1"></a><span class="co"># simulating employee data</span></span>
+<span id="cb1-12"><a href="#cb1-12" aria-hidden="true" tabindex="-1"></a>n_employees <span class="op">=</span> <span class="dv">10000</span></span>
+<span id="cb1-13"><a href="#cb1-13" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-14"><a href="#cb1-14" aria-hidden="true" tabindex="-1"></a>data <span class="op">=</span> pd.DataFrame({</span>
+<span id="cb1-15"><a href="#cb1-15" aria-hidden="true" tabindex="-1"></a>    <span class="st">&quot;employee_id&quot;</span>: np.arange(n_employees),</span>
+<span id="cb1-16"><a href="#cb1-16" aria-hidden="true" tabindex="-1"></a>    <span class="st">&quot;gender&quot;</span>: np.random.choice([<span class="st">&quot;Male&quot;</span>, <span class="st">&quot;Female&quot;</span>], size<span class="op">=</span>n_employees, p<span class="op">=</span>[<span class="fl">0.5</span>, <span class="fl">0.5</span>]),</span>
+<span id="cb1-17"><a href="#cb1-17" aria-hidden="true" tabindex="-1"></a>    <span class="st">&quot;age&quot;</span>: np.random.randint(<span class="dv">20</span>, <span class="dv">65</span>, size<span class="op">=</span>n_employees),</span>
+<span id="cb1-18"><a href="#cb1-18" aria-hidden="true" tabindex="-1"></a>    <span class="st">&quot;department&quot;</span>: np.random.choice([<span class="st">&quot;Manufacturing&quot;</span>, <span class="st">&quot;Sales&quot;</span>, <span class="st">&quot;IT&quot;</span>, <span class="st">&quot;HR&quot;</span>], size<span class="op">=</span>n_employees, p<span class="op">=</span>[<span class="fl">0.4</span>, <span class="fl">0.3</span>, <span class="fl">0.2</span>, <span class="fl">0.1</span>]),</span>
+<span id="cb1-19"><a href="#cb1-19" aria-hidden="true" tabindex="-1"></a>})</span>
+<span id="cb1-20"><a href="#cb1-20" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-21"><a href="#cb1-21" aria-hidden="true" tabindex="-1"></a><span class="co"># defining base participation probability (100%)</span></span>
+<span id="cb1-22"><a href="#cb1-22" aria-hidden="true" tabindex="-1"></a>data[<span class="st">&quot;base_prob&quot;</span>] <span class="op">=</span> <span class="fl">1.0</span></span>
+<span id="cb1-23"><a href="#cb1-23" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-24"><a href="#cb1-24" aria-hidden="true" tabindex="-1"></a><span class="co"># adjusting participation probability based on bias factors</span></span>
+<span id="cb1-25"><a href="#cb1-25" aria-hidden="true" tabindex="-1"></a>data.loc[data[<span class="st">&quot;gender&quot;</span>] <span class="op">==</span> <span class="st">&quot;Female&quot;</span>, <span class="st">&quot;base_prob&quot;</span>] <span class="op">-=</span> <span class="fl">0.2</span>  <span class="co"># lower participation for females</span></span>
+<span id="cb1-26"><a href="#cb1-26" aria-hidden="true" tabindex="-1"></a>data.loc[data[<span class="st">&quot;age&quot;</span>] <span class="op">&lt;</span> <span class="dv">30</span>, <span class="st">&quot;base_prob&quot;</span>] <span class="op">-=</span> <span class="fl">0.35</span>  <span class="co"># lower participation for younger employees</span></span>
+<span id="cb1-27"><a href="#cb1-27" aria-hidden="true" tabindex="-1"></a>data.loc[data[<span class="st">&quot;department&quot;</span>] <span class="op">==</span> <span class="st">&quot;Manufacturing&quot;</span>, <span class="st">&quot;base_prob&quot;</span>] <span class="op">-=</span> <span class="fl">0.4</span>  <span class="co"># lower participation in Manufacturing</span></span>
+<span id="cb1-28"><a href="#cb1-28" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-29"><a href="#cb1-29" aria-hidden="true" tabindex="-1"></a>data[<span class="st">&quot;base_prob&quot;</span>] <span class="op">=</span> np.clip(data[<span class="st">&quot;base_prob&quot;</span>], <span class="fl">0.1</span>, <span class="fl">0.99</span>)  <span class="co"># ensuring probabilities stay in a reasonable range</span></span>
+<span id="cb1-30"><a href="#cb1-30" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-31"><a href="#cb1-31" aria-hidden="true" tabindex="-1"></a><span class="co"># simulating left-skewed engagement scores with beta distribution</span></span>
+<span id="cb1-32"><a href="#cb1-32" aria-hidden="true" tabindex="-1"></a>raw_engagement <span class="op">=</span> np.random.beta(a<span class="op">=</span><span class="dv">2</span>, b<span class="op">=</span><span class="dv">10</span>, size<span class="op">=</span>n_employees) <span class="op">*</span> <span class="dv">10</span>  </span>
+<span id="cb1-33"><a href="#cb1-33" aria-hidden="true" tabindex="-1"></a>raw_engagement <span class="op">=</span> np.<span class="bu">max</span>(raw_engagement) <span class="op">-</span> raw_engagement</span>
+<span id="cb1-34"><a href="#cb1-34" aria-hidden="true" tabindex="-1"></a><span class="co"># standardizing raw engagement scores to be between 0 and 10</span></span>
+<span id="cb1-35"><a href="#cb1-35" aria-hidden="true" tabindex="-1"></a>raw_engagement <span class="op">=</span> <span class="dv">10</span> <span class="op">*</span> (raw_engagement <span class="op">-</span> np.<span class="bu">min</span>(raw_engagement)) <span class="op">/</span> (np.<span class="bu">max</span>(raw_engagement) <span class="op">-</span> np.<span class="bu">min</span>(raw_engagement))</span></code></pre></div>
 </details>
 </div>
 <div class="layout-chunk" data-layout="l-body">
@@ -1614,14 +1613,39 @@ Show code
 <summary>
 Show code
 </summary>
-<div class="sourceCode" id="cb2"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="co"># plotting distribution of engagement scores</span></span>
-<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a>sns.kdeplot(raw_engagement, label<span class="op">=</span><span class="st">&quot;Raw Engagement&quot;</span>, fill<span class="op">=</span><span class="va">True</span>, color<span class="op">=</span><span class="st">&#39;#a0cbe8&#39;</span>, alpha<span class="op">=</span><span class="dv">1</span>)</span>
-<span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a>plt.xlabel(<span class="st">&quot;Engagement Score&quot;</span>)</span>
-<span id="cb2-4"><a href="#cb2-4" aria-hidden="true" tabindex="-1"></a>plt.ylabel(<span class="st">&quot;Density&quot;</span>)</span>
-<span id="cb2-5"><a href="#cb2-5" aria-hidden="true" tabindex="-1"></a>plt.title(<span class="st">&quot;Engagement Score Distribution&quot;</span>)</span>
-<span id="cb2-6"><a href="#cb2-6" aria-hidden="true" tabindex="-1"></a>plt.show()</span></code></pre></div>
+<div class="sourceCode" id="cb2"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Common formatting for the four figures</span></span>
+<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> matplotlib.ticker <span class="im">import</span> PercentFormatter</span>
+<span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-4"><a href="#cb2-4" aria-hidden="true" tabindex="-1"></a>ink, slate, teal <span class="op">=</span> <span class="st">&quot;#182F3B&quot;</span>, <span class="st">&quot;#587187&quot;</span>, <span class="st">&quot;#006D59&quot;</span></span>
+<span id="cb2-5"><a href="#cb2-5" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-6"><a href="#cb2-6" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> survey_axes(title, subtitle, height, left<span class="op">=</span><span class="fl">0.11</span>):</span>
+<span id="cb2-7"><a href="#cb2-7" aria-hidden="true" tabindex="-1"></a>    fig, ax <span class="op">=</span> plt.subplots(figsize<span class="op">=</span>(<span class="fl">6.9</span>, height), dpi<span class="op">=</span><span class="dv">160</span>)</span>
+<span id="cb2-8"><a href="#cb2-8" aria-hidden="true" tabindex="-1"></a>    fig.subplots_adjust(left<span class="op">=</span>left, right<span class="op">=</span><span class="fl">.95</span>, top<span class="op">=</span><span class="dv">1</span><span class="op">-</span><span class="fl">.86</span><span class="op">/</span>height,</span>
+<span id="cb2-9"><a href="#cb2-9" aria-hidden="true" tabindex="-1"></a>                        bottom<span class="op">=</span><span class="fl">.64</span><span class="op">/</span>height)</span>
+<span id="cb2-10"><a href="#cb2-10" aria-hidden="true" tabindex="-1"></a>    fig.text(<span class="fl">.02</span>, <span class="dv">1</span><span class="op">-</span><span class="fl">.08</span><span class="op">/</span>height, title, size<span class="op">=</span><span class="dv">15</span>, color<span class="op">=</span>ink,</span>
+<span id="cb2-11"><a href="#cb2-11" aria-hidden="true" tabindex="-1"></a>             weight<span class="op">=</span><span class="st">&quot;bold&quot;</span>, va<span class="op">=</span><span class="st">&quot;top&quot;</span>)</span>
+<span id="cb2-12"><a href="#cb2-12" aria-hidden="true" tabindex="-1"></a>    fig.text(<span class="fl">.02</span>, <span class="dv">1</span><span class="op">-</span><span class="fl">.44</span><span class="op">/</span>height, subtitle, size<span class="op">=</span><span class="dv">11</span>, color<span class="op">=</span><span class="st">&quot;#395160&quot;</span>,</span>
+<span id="cb2-13"><a href="#cb2-13" aria-hidden="true" tabindex="-1"></a>             va<span class="op">=</span><span class="st">&quot;top&quot;</span>)</span>
+<span id="cb2-14"><a href="#cb2-14" aria-hidden="true" tabindex="-1"></a>    ax.spines[:].set_visible(<span class="va">False</span>)</span>
+<span id="cb2-15"><a href="#cb2-15" aria-hidden="true" tabindex="-1"></a>    ax.tick_params(length<span class="op">=</span><span class="dv">0</span>, colors<span class="op">=</span>ink, labelsize<span class="op">=</span><span class="dv">11</span>, pad<span class="op">=</span><span class="dv">6</span>)</span>
+<span id="cb2-16"><a href="#cb2-16" aria-hidden="true" tabindex="-1"></a>    ax.set_axisbelow(<span class="va">True</span>)</span>
+<span id="cb2-17"><a href="#cb2-17" aria-hidden="true" tabindex="-1"></a>    ax.set_xlabel(<span class="st">&quot;Engagement score (0–10)&quot;</span>, color<span class="op">=</span>ink, fontsize<span class="op">=</span><span class="dv">12</span>, labelpad<span class="op">=</span><span class="dv">8</span>)</span>
+<span id="cb2-18"><a href="#cb2-18" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> fig, ax</span>
+<span id="cb2-19"><a href="#cb2-19" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-20"><a href="#cb2-20" aria-hidden="true" tabindex="-1"></a><span class="co"># Show shares in half-point bins. Keep the full bounded scale.</span></span>
+<span id="cb2-21"><a href="#cb2-21" aria-hidden="true" tabindex="-1"></a>fig, ax <span class="op">=</span> survey_axes(<span class="st">&quot;Most initial scores are near the top of the scale&quot;</span>,</span>
+<span id="cb2-22"><a href="#cb2-22" aria-hidden="true" tabindex="-1"></a>                      <span class="st">&quot;10,000 simulated employees  ·  Share in each half-point bin&quot;</span>, <span class="fl">3.7</span>)</span>
+<span id="cb2-23"><a href="#cb2-23" aria-hidden="true" tabindex="-1"></a>ax.hist(raw_engagement, bins<span class="op">=</span>np.arange(<span class="dv">0</span>, <span class="fl">10.5</span>, <span class="fl">.5</span>),</span>
+<span id="cb2-24"><a href="#cb2-24" aria-hidden="true" tabindex="-1"></a>        weights<span class="op">=</span>np.ones(<span class="bu">len</span>(raw_engagement)) <span class="op">/</span> <span class="bu">len</span>(raw_engagement),</span>
+<span id="cb2-25"><a href="#cb2-25" aria-hidden="true" tabindex="-1"></a>        color<span class="op">=</span>teal, edgecolor<span class="op">=</span><span class="st">&quot;white&quot;</span>, linewidth<span class="op">=</span><span class="dv">1</span>)</span>
+<span id="cb2-26"><a href="#cb2-26" aria-hidden="true" tabindex="-1"></a>_ <span class="op">=</span> ax.set_xlim(<span class="dv">0</span>, <span class="dv">10</span>)</span>
+<span id="cb2-27"><a href="#cb2-27" aria-hidden="true" tabindex="-1"></a>_ <span class="op">=</span> ax.set_xticks(<span class="bu">range</span>(<span class="dv">11</span>))</span>
+<span id="cb2-28"><a href="#cb2-28" aria-hidden="true" tabindex="-1"></a>_ <span class="op">=</span> ax.set_yticks([<span class="dv">0</span>, <span class="fl">.05</span>, <span class="fl">.10</span>, <span class="fl">.15</span>])</span>
+<span id="cb2-29"><a href="#cb2-29" aria-hidden="true" tabindex="-1"></a>ax.yaxis.set_major_formatter(PercentFormatter(<span class="dv">1</span>, decimals<span class="op">=</span><span class="dv">0</span>))</span>
+<span id="cb2-30"><a href="#cb2-30" aria-hidden="true" tabindex="-1"></a>ax.grid(axis<span class="op">=</span><span class="st">&quot;y&quot;</span>, color<span class="op">=</span><span class="st">&quot;#DFE6EA&quot;</span>)</span>
+<span id="cb2-31"><a href="#cb2-31" aria-hidden="true" tabindex="-1"></a>plt.show()</span></code></pre></div>
 </details>
-<p><img src="psw-and-selection-bias-in-employee-surveys_files/figure-html5/unnamed-chunk-3-1.png" width="624" /></p>
+<p><img src="psw-and-selection-bias-in-employee-surveys_files/figure-html5/unnamed-chunk-3-1.png" alt="Simulated initial engagement scores for 10,000 employees on a zero to ten scale. Most scores are towards the high end." width="662" /></p>
 </div>
 <p>Now, let’s introduce a negative correlation between the engagement score and participation probability and verify that employees who didn’t participate indeed have lower engagement scores on average.</p>
 <div class="layout-chunk" data-layout="l-body">
@@ -1637,47 +1661,38 @@ Show code
 <span id="cb3-6"><a href="#cb3-6" aria-hidden="true" tabindex="-1"></a>data[<span class="st">&quot;participated&quot;</span>] <span class="op">=</span> np.random.rand(n_employees) <span class="op">&lt;</span> data[<span class="st">&quot;base_prob&quot;</span>]</span>
 <span id="cb3-7"><a href="#cb3-7" aria-hidden="true" tabindex="-1"></a>data[<span class="st">&#39;participated_num&#39;</span>] <span class="op">=</span> data[<span class="st">&#39;participated&#39;</span>].astype(<span class="bu">int</span>)</span>
 <span id="cb3-8"><a href="#cb3-8" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb3-9"><a href="#cb3-9" aria-hidden="true" tabindex="-1"></a><span class="co"># comparing engagement by participation</span></span>
-<span id="cb3-10"><a href="#cb3-10" aria-hidden="true" tabindex="-1"></a><span class="co"># preparing data for plotting</span></span>
-<span id="cb3-11"><a href="#cb3-11" aria-hidden="true" tabindex="-1"></a>data_x <span class="op">=</span> [data[data[<span class="st">&#39;participated_num&#39;</span>] <span class="op">==</span> <span class="dv">0</span>][<span class="st">&#39;engagement&#39;</span>],</span>
-<span id="cb3-12"><a href="#cb3-12" aria-hidden="true" tabindex="-1"></a>          data[data[<span class="st">&#39;participated_num&#39;</span>] <span class="op">==</span> <span class="dv">1</span>][<span class="st">&#39;engagement&#39;</span>]]</span>
-<span id="cb3-13"><a href="#cb3-13" aria-hidden="true" tabindex="-1"></a><span class="co"># creating the raincloud plot</span></span>
-<span id="cb3-14"><a href="#cb3-14" aria-hidden="true" tabindex="-1"></a>fig, ax <span class="op">=</span> plt.subplots(figsize<span class="op">=</span>(<span class="dv">10</span>, <span class="dv">6</span>))</span>
-<span id="cb3-15"><a href="#cb3-15" aria-hidden="true" tabindex="-1"></a><span class="co"># defining colors</span></span>
-<span id="cb3-16"><a href="#cb3-16" aria-hidden="true" tabindex="-1"></a>boxplots_colors <span class="op">=</span> [<span class="st">&#39;#f28e2b&#39;</span>, <span class="st">&#39;#4e79a7&#39;</span>]</span>
-<span id="cb3-17"><a href="#cb3-17" aria-hidden="true" tabindex="-1"></a>violin_colors <span class="op">=</span> [<span class="st">&#39;#f28e2b&#39;</span>, <span class="st">&#39;#4e79a7&#39;</span>]</span>
-<span id="cb3-18"><a href="#cb3-18" aria-hidden="true" tabindex="-1"></a>scatter_colors <span class="op">=</span> [<span class="st">&#39;#f28e2b&#39;</span>, <span class="st">&#39;#4e79a7&#39;</span>]</span>
-<span id="cb3-19"><a href="#cb3-19" aria-hidden="true" tabindex="-1"></a><span class="co"># adding boxplot</span></span>
-<span id="cb3-20"><a href="#cb3-20" aria-hidden="true" tabindex="-1"></a>bp <span class="op">=</span> ax.boxplot(data_x, patch_artist<span class="op">=</span><span class="va">True</span>, vert<span class="op">=</span><span class="va">False</span>, showfliers<span class="op">=</span><span class="va">False</span>, </span>
-<span id="cb3-21"><a href="#cb3-21" aria-hidden="true" tabindex="-1"></a>                medianprops<span class="op">=</span>{<span class="st">&#39;color&#39;</span>: <span class="st">&#39;black&#39;</span>, <span class="st">&#39;linewidth&#39;</span>: <span class="fl">1.5</span>})</span>
-<span id="cb3-22"><a href="#cb3-22" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> patch, color <span class="kw">in</span> <span class="bu">zip</span>(bp[<span class="st">&#39;boxes&#39;</span>], boxplots_colors):</span>
-<span id="cb3-23"><a href="#cb3-23" aria-hidden="true" tabindex="-1"></a>    patch.set_facecolor(color)</span>
-<span id="cb3-24"><a href="#cb3-24" aria-hidden="true" tabindex="-1"></a>    patch.set_alpha(<span class="fl">0.4</span>)</span>
-<span id="cb3-25"><a href="#cb3-25" aria-hidden="true" tabindex="-1"></a><span class="co"># adding half of the violin plot</span></span>
-<span id="cb3-26"><a href="#cb3-26" aria-hidden="true" tabindex="-1"></a>vp <span class="op">=</span> ax.violinplot(data_x, points<span class="op">=</span><span class="dv">500</span>, showmeans<span class="op">=</span><span class="va">False</span>, showextrema<span class="op">=</span><span class="va">False</span>, showmedians<span class="op">=</span><span class="va">False</span>, vert<span class="op">=</span><span class="va">False</span>)</span>
-<span id="cb3-27"><a href="#cb3-27" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> idx, b <span class="kw">in</span> <span class="bu">enumerate</span>(vp[<span class="st">&#39;bodies&#39;</span>]):</span>
-<span id="cb3-28"><a href="#cb3-28" aria-hidden="true" tabindex="-1"></a>    m <span class="op">=</span> np.mean(b.get_paths()[<span class="dv">0</span>].vertices[:, <span class="dv">0</span>])</span>
-<span id="cb3-29"><a href="#cb3-29" aria-hidden="true" tabindex="-1"></a>    b.get_paths()[<span class="dv">0</span>].vertices[:, <span class="dv">1</span>] <span class="op">=</span> np.clip(b.get_paths()[<span class="dv">0</span>].vertices[:, <span class="dv">1</span>], idx <span class="op">+</span> <span class="dv">1</span>, idx <span class="op">+</span> <span class="dv">2</span>)</span>
-<span id="cb3-30"><a href="#cb3-30" aria-hidden="true" tabindex="-1"></a>    b.set_color(violin_colors[idx])</span>
-<span id="cb3-31"><a href="#cb3-31" aria-hidden="true" tabindex="-1"></a><span class="co"># adding scatter plot</span></span>
-<span id="cb3-32"><a href="#cb3-32" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> idx, features <span class="kw">in</span> <span class="bu">enumerate</span>(data_x):</span>
-<span id="cb3-33"><a href="#cb3-33" aria-hidden="true" tabindex="-1"></a>    y <span class="op">=</span> np.full(<span class="bu">len</span>(features), idx <span class="op">+</span> <span class="fl">.8</span>)</span>
-<span id="cb3-34"><a href="#cb3-34" aria-hidden="true" tabindex="-1"></a>    idxs <span class="op">=</span> np.arange(<span class="bu">len</span>(y))</span>
-<span id="cb3-35"><a href="#cb3-35" aria-hidden="true" tabindex="-1"></a>    out <span class="op">=</span> y.astype(<span class="bu">float</span>)</span>
-<span id="cb3-36"><a href="#cb3-36" aria-hidden="true" tabindex="-1"></a>    out.flat[idxs] <span class="op">+=</span> np.random.uniform(low<span class="op">=-</span><span class="fl">.05</span>, high<span class="op">=</span><span class="fl">.05</span>, size<span class="op">=</span><span class="bu">len</span>(idxs))</span>
-<span id="cb3-37"><a href="#cb3-37" aria-hidden="true" tabindex="-1"></a>    y <span class="op">=</span> out</span>
-<span id="cb3-38"><a href="#cb3-38" aria-hidden="true" tabindex="-1"></a>    plt.scatter(features, y, s<span class="op">=</span><span class="fl">.3</span>, c<span class="op">=</span>scatter_colors[idx])</span>
-<span id="cb3-39"><a href="#cb3-39" aria-hidden="true" tabindex="-1"></a><span class="co"># adding mean values inside the boxplots</span></span>
-<span id="cb3-40"><a href="#cb3-40" aria-hidden="true" tabindex="-1"></a>means <span class="op">=</span> [np.mean(features) <span class="cf">for</span> features <span class="kw">in</span> data_x]</span>
-<span id="cb3-41"><a href="#cb3-41" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> idx, mean <span class="kw">in</span> <span class="bu">enumerate</span>(means):</span>
-<span id="cb3-42"><a href="#cb3-42" aria-hidden="true" tabindex="-1"></a>    ax.scatter(mean, idx <span class="op">+</span> <span class="dv">1</span>, color<span class="op">=</span><span class="st">&#39;red&#39;</span>, s<span class="op">=</span><span class="dv">50</span>, zorder<span class="op">=</span><span class="dv">3</span>)</span>
-<span id="cb3-43"><a href="#cb3-43" aria-hidden="true" tabindex="-1"></a><span class="co"># adding labels and title</span></span>
-<span id="cb3-44"><a href="#cb3-44" aria-hidden="true" tabindex="-1"></a>plt.yticks(np.arange(<span class="dv">1</span>, <span class="dv">3</span>, <span class="dv">1</span>), [<span class="st">&#39;Not Participated&#39;</span>, <span class="st">&#39;Participated&#39;</span>])<span class="op">;</span></span>
-<span id="cb3-45"><a href="#cb3-45" aria-hidden="true" tabindex="-1"></a>plt.xlabel(<span class="st">&#39;Engagement Score&#39;</span>)</span>
-<span id="cb3-46"><a href="#cb3-46" aria-hidden="true" tabindex="-1"></a>plt.title(<span class="st">&quot;Engagement by Participation&quot;</span>)</span>
-<span id="cb3-47"><a href="#cb3-47" aria-hidden="true" tabindex="-1"></a>plt.show()</span></code></pre></div>
+<span id="cb3-9"><a href="#cb3-9" aria-hidden="true" tabindex="-1"></a><span class="co"># Keep individual scores, quartiles and distributions visible.</span></span>
+<span id="cb3-10"><a href="#cb3-10" aria-hidden="true" tabindex="-1"></a>fig, ax <span class="op">=</span> survey_axes(<span class="st">&quot;Respondents scored higher on average&quot;</span>,</span>
+<span id="cb3-11"><a href="#cb3-11" aria-hidden="true" tabindex="-1"></a>                      <span class="st">&quot;Simulated scores  ·  Diamond = mean, box = middle 50%&quot;</span>, <span class="fl">4.2</span>, left<span class="op">=</span><span class="fl">.25</span>)</span>
+<span id="cb3-12"><a href="#cb3-12" aria-hidden="true" tabindex="-1"></a>rng <span class="op">=</span> np.random.default_rng(<span class="dv">2025</span>)</span>
+<span id="cb3-13"><a href="#cb3-13" aria-hidden="true" tabindex="-1"></a>labels <span class="op">=</span> []</span>
+<span id="cb3-14"><a href="#cb3-14" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> y, flag, name, color <span class="kw">in</span> [(<span class="dv">1</span>, <span class="va">True</span>, <span class="st">&quot;Respondents&quot;</span>, teal),</span>
+<span id="cb3-15"><a href="#cb3-15" aria-hidden="true" tabindex="-1"></a>                             (<span class="dv">0</span>, <span class="va">False</span>, <span class="st">&quot;Nonrespondents&quot;</span>, slate)]:</span>
+<span id="cb3-16"><a href="#cb3-16" aria-hidden="true" tabindex="-1"></a>    scores <span class="op">=</span> data.loc[data[<span class="st">&quot;participated&quot;</span>] <span class="op">==</span> flag, <span class="st">&quot;engagement&quot;</span>].to_numpy()</span>
+<span id="cb3-17"><a href="#cb3-17" aria-hidden="true" tabindex="-1"></a>    labels.append(<span class="ss">f&quot;</span><span class="sc">{</span>name<span class="sc">}</span><span class="ch">\n</span><span class="ss">n = </span><span class="sc">{</span><span class="bu">len</span>(scores)<span class="sc">:,}</span><span class="ss">&quot;</span>)</span>
+<span id="cb3-18"><a href="#cb3-18" aria-hidden="true" tabindex="-1"></a>    cloud <span class="op">=</span> ax.violinplot(scores, positions<span class="op">=</span>[y<span class="op">+</span><span class="fl">.12</span>], vert<span class="op">=</span><span class="va">False</span>,</span>
+<span id="cb3-19"><a href="#cb3-19" aria-hidden="true" tabindex="-1"></a>                          widths<span class="op">=</span><span class="fl">.74</span>, showextrema<span class="op">=</span><span class="va">False</span>)[<span class="st">&quot;bodies&quot;</span>][<span class="dv">0</span>]</span>
+<span id="cb3-20"><a href="#cb3-20" aria-hidden="true" tabindex="-1"></a>    vertices <span class="op">=</span> cloud.get_paths()[<span class="dv">0</span>].vertices</span>
+<span id="cb3-21"><a href="#cb3-21" aria-hidden="true" tabindex="-1"></a>    vertices[:, <span class="dv">1</span>] <span class="op">=</span> np.maximum(vertices[:, <span class="dv">1</span>], y<span class="op">+</span><span class="fl">.12</span>)</span>
+<span id="cb3-22"><a href="#cb3-22" aria-hidden="true" tabindex="-1"></a>    cloud.set_facecolor(color)</span>
+<span id="cb3-23"><a href="#cb3-23" aria-hidden="true" tabindex="-1"></a>    cloud.set_alpha(<span class="fl">.48</span>)</span>
+<span id="cb3-24"><a href="#cb3-24" aria-hidden="true" tabindex="-1"></a>    ax.scatter(scores, y <span class="op">+</span> rng.uniform(<span class="op">-</span><span class="fl">.27</span>, <span class="op">-</span><span class="fl">.14</span>, <span class="bu">len</span>(scores)),</span>
+<span id="cb3-25"><a href="#cb3-25" aria-hidden="true" tabindex="-1"></a>               color<span class="op">=</span>color, s<span class="op">=</span><span class="dv">1</span>, alpha<span class="op">=</span><span class="fl">.25</span>, edgecolors<span class="op">=</span><span class="st">&quot;none&quot;</span>)</span>
+<span id="cb3-26"><a href="#cb3-26" aria-hidden="true" tabindex="-1"></a>    ax.boxplot(scores, positions<span class="op">=</span>[y], vert<span class="op">=</span><span class="va">False</span>, widths<span class="op">=</span><span class="fl">.16</span>,</span>
+<span id="cb3-27"><a href="#cb3-27" aria-hidden="true" tabindex="-1"></a>               showfliers<span class="op">=</span><span class="va">False</span>, patch_artist<span class="op">=</span><span class="va">True</span>,</span>
+<span id="cb3-28"><a href="#cb3-28" aria-hidden="true" tabindex="-1"></a>               boxprops<span class="op">=</span><span class="bu">dict</span>(facecolor<span class="op">=</span><span class="st">&quot;white&quot;</span>, edgecolor<span class="op">=</span>color),</span>
+<span id="cb3-29"><a href="#cb3-29" aria-hidden="true" tabindex="-1"></a>               medianprops<span class="op">=</span><span class="bu">dict</span>(color<span class="op">=</span>color), whiskerprops<span class="op">=</span><span class="bu">dict</span>(color<span class="op">=</span>color),</span>
+<span id="cb3-30"><a href="#cb3-30" aria-hidden="true" tabindex="-1"></a>               capprops<span class="op">=</span><span class="bu">dict</span>(color<span class="op">=</span>color))</span>
+<span id="cb3-31"><a href="#cb3-31" aria-hidden="true" tabindex="-1"></a>    ax.scatter(scores.mean(), y, marker<span class="op">=</span><span class="st">&quot;D&quot;</span>, s<span class="op">=</span><span class="dv">42</span>, color<span class="op">=</span>color, zorder<span class="op">=</span><span class="dv">4</span>)</span>
+<span id="cb3-32"><a href="#cb3-32" aria-hidden="true" tabindex="-1"></a>    ax.text(scores.mean(), y<span class="op">+</span><span class="fl">.55</span>, <span class="ss">f&quot;</span><span class="sc">{</span>scores<span class="sc">.</span>mean()<span class="sc">:.2f}</span><span class="ss">&quot;</span>, ha<span class="op">=</span><span class="st">&quot;center&quot;</span>,</span>
+<span id="cb3-33"><a href="#cb3-33" aria-hidden="true" tabindex="-1"></a>            color<span class="op">=</span>color, weight<span class="op">=</span><span class="st">&quot;bold&quot;</span>, fontsize<span class="op">=</span><span class="dv">12</span>)</span>
+<span id="cb3-34"><a href="#cb3-34" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb3-35"><a href="#cb3-35" aria-hidden="true" tabindex="-1"></a>_ <span class="op">=</span> ax.set_yticks([<span class="dv">1</span>, <span class="dv">0</span>], labels)</span>
+<span id="cb3-36"><a href="#cb3-36" aria-hidden="true" tabindex="-1"></a>_ <span class="op">=</span> ax.<span class="bu">set</span>(ylim<span class="op">=</span>(<span class="op">-</span><span class="fl">.4</span>, <span class="fl">1.77</span>), xlim<span class="op">=</span>(<span class="op">-</span><span class="fl">.05</span>, <span class="fl">10.05</span>), xticks<span class="op">=</span><span class="bu">range</span>(<span class="dv">11</span>))</span>
+<span id="cb3-37"><a href="#cb3-37" aria-hidden="true" tabindex="-1"></a>ax.grid(axis<span class="op">=</span><span class="st">&quot;x&quot;</span>, color<span class="op">=</span><span class="st">&quot;#DFE6EA&quot;</span>)</span>
+<span id="cb3-38"><a href="#cb3-38" aria-hidden="true" tabindex="-1"></a>plt.show()</span></code></pre></div>
 </details>
-<p><img src="psw-and-selection-bias-in-employee-surveys_files/figure-html5/unnamed-chunk-4-3.png" width="960" /></p>
+<p><img src="psw-and-selection-bias-in-employee-surveys_files/figure-html5/unnamed-chunk-4-3.png" alt="In this simulation, respondents had higher average engagement than nonrespondents. Each cloud shows the group distribution, box and individual scores." width="662" /></p>
 </div>
 <p>We can clearly see in the raincloud plots above that non-participants indeed have significantly lower engagement scores than participants. This discrepancy naturally results in a difference between the average engagement score of the full population and that of our observed, biased sample, as illustrated in the chart below.</p>
 <div class="layout-chunk" data-layout="l-body">
@@ -1689,19 +1704,34 @@ Show code
 <span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a>observed_mean <span class="op">=</span> data.loc[data[<span class="st">&quot;participated&quot;</span>], <span class="st">&quot;engagement&quot;</span>].mean()</span>
 <span id="cb4-3"><a href="#cb4-3" aria-hidden="true" tabindex="-1"></a>true_mean <span class="op">=</span> data[<span class="st">&quot;engagement&quot;</span>].mean()</span>
 <span id="cb4-4"><a href="#cb4-4" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb4-5"><a href="#cb4-5" aria-hidden="true" tabindex="-1"></a><span class="co"># plotting engagement scores before weighting</span></span>
-<span id="cb4-6"><a href="#cb4-6" aria-hidden="true" tabindex="-1"></a>sns.kdeplot(data.loc[data[<span class="st">&quot;participated&quot;</span>], <span class="st">&quot;engagement&quot;</span>], label<span class="op">=</span><span class="st">&quot;Biased Sample&quot;</span>, fill<span class="op">=</span><span class="va">False</span>)</span>
-<span id="cb4-7"><a href="#cb4-7" aria-hidden="true" tabindex="-1"></a>sns.kdeplot(data[<span class="st">&quot;engagement&quot;</span>], label<span class="op">=</span><span class="st">&quot;Full Population&quot;</span>, fill<span class="op">=</span><span class="va">False</span>)</span>
-<span id="cb4-8"><a href="#cb4-8" aria-hidden="true" tabindex="-1"></a><span class="co"># adding vertical lines for mean values</span></span>
-<span id="cb4-9"><a href="#cb4-9" aria-hidden="true" tabindex="-1"></a>plt.axvline(observed_mean, color<span class="op">=</span><span class="st">&#39;#4e79a7&#39;</span>, linestyle<span class="op">=</span><span class="st">&#39;dotted&#39;</span>, label<span class="op">=</span><span class="st">&#39;Observed Mean&#39;</span>)</span>
-<span id="cb4-10"><a href="#cb4-10" aria-hidden="true" tabindex="-1"></a>plt.axvline(true_mean, color<span class="op">=</span><span class="st">&#39;#f28e2b&#39;</span>, linestyle<span class="op">=</span><span class="st">&#39;dotted&#39;</span>, label<span class="op">=</span><span class="st">&#39;True Mean&#39;</span>)</span>
-<span id="cb4-11"><a href="#cb4-11" aria-hidden="true" tabindex="-1"></a>plt.legend()</span>
-<span id="cb4-12"><a href="#cb4-12" aria-hidden="true" tabindex="-1"></a>plt.xlabel(<span class="st">&quot;Engagement Score&quot;</span>)</span>
-<span id="cb4-13"><a href="#cb4-13" aria-hidden="true" tabindex="-1"></a>plt.ylabel(<span class="st">&quot;Density&quot;</span>)</span>
-<span id="cb4-14"><a href="#cb4-14" aria-hidden="true" tabindex="-1"></a>plt.title(<span class="st">&quot;Engagement Score Distribution Before Weighting&quot;</span>)</span>
-<span id="cb4-15"><a href="#cb4-15" aria-hidden="true" tabindex="-1"></a>plt.show()</span></code></pre></div>
+<span id="cb4-5"><a href="#cb4-5" aria-hidden="true" tabindex="-1"></a><span class="co"># Use the same zoomed scale before and after weighting.</span></span>
+<span id="cb4-6"><a href="#cb4-6" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> compare_means(weighted<span class="op">=</span><span class="va">None</span>):</span>
+<span id="cb4-7"><a href="#cb4-7" aria-hidden="true" tabindex="-1"></a>    rows <span class="op">=</span> [(<span class="st">&quot;All employees&quot;</span>, true_mean, ink, <span class="st">&quot;s&quot;</span>),</span>
+<span id="cb4-8"><a href="#cb4-8" aria-hidden="true" tabindex="-1"></a>            (<span class="st">&quot;Respondents&quot;</span>, observed_mean, slate, <span class="st">&quot;o&quot;</span>)]</span>
+<span id="cb4-9"><a href="#cb4-9" aria-hidden="true" tabindex="-1"></a>    title <span class="op">=</span> <span class="st">&quot;The survey overstates average engagement&quot;</span></span>
+<span id="cb4-10"><a href="#cb4-10" aria-hidden="true" tabindex="-1"></a>    <span class="cf">if</span> weighted <span class="kw">is</span> <span class="kw">not</span> <span class="va">None</span>:</span>
+<span id="cb4-11"><a href="#cb4-11" aria-hidden="true" tabindex="-1"></a>        rows.append((<span class="st">&quot;Weighted survey&quot;</span>, weighted, teal, <span class="st">&quot;D&quot;</span>))</span>
+<span id="cb4-12"><a href="#cb4-12" aria-hidden="true" tabindex="-1"></a>        title <span class="op">=</span> <span class="st">&quot;Weighting brings the estimate closer&quot;</span></span>
+<span id="cb4-13"><a href="#cb4-13" aria-hidden="true" tabindex="-1"></a>    fig, ax <span class="op">=</span> survey_axes(title,</span>
+<span id="cb4-14"><a href="#cb4-14" aria-hidden="true" tabindex="-1"></a>        <span class="st">&quot;Simulated means  ·  Dashed line marks the full population mean&quot;</span>,</span>
+<span id="cb4-15"><a href="#cb4-15" aria-hidden="true" tabindex="-1"></a>        <span class="fl">3.25</span> <span class="cf">if</span> weighted <span class="kw">is</span> <span class="va">None</span> <span class="cf">else</span> <span class="fl">3.95</span>, left<span class="op">=</span><span class="fl">.27</span>)</span>
+<span id="cb4-16"><a href="#cb4-16" aria-hidden="true" tabindex="-1"></a>    ax.axvline(true_mean, color<span class="op">=</span>ink, ls<span class="op">=</span><span class="st">&quot;--&quot;</span>, lw<span class="op">=</span><span class="fl">1.1</span>)</span>
+<span id="cb4-17"><a href="#cb4-17" aria-hidden="true" tabindex="-1"></a>    <span class="cf">for</span> y, (name, value, color, shape) <span class="kw">in</span> <span class="bu">enumerate</span>(rows):</span>
+<span id="cb4-18"><a href="#cb4-18" aria-hidden="true" tabindex="-1"></a>        ax.plot([true_mean, value], [y, y], color<span class="op">=</span>color, lw<span class="op">=</span><span class="dv">2</span>)</span>
+<span id="cb4-19"><a href="#cb4-19" aria-hidden="true" tabindex="-1"></a>        ax.scatter(value, y, marker<span class="op">=</span>shape, color<span class="op">=</span>color, s<span class="op">=</span><span class="dv">74</span>, zorder<span class="op">=</span><span class="dv">3</span>)</span>
+<span id="cb4-20"><a href="#cb4-20" aria-hidden="true" tabindex="-1"></a>        ax.annotate(<span class="ss">f&quot;</span><span class="sc">{</span>value<span class="sc">:.2f}</span><span class="ss">&quot;</span>, (value, y), xytext<span class="op">=</span>(<span class="dv">11</span>, <span class="dv">0</span>),</span>
+<span id="cb4-21"><a href="#cb4-21" aria-hidden="true" tabindex="-1"></a>                    textcoords<span class="op">=</span><span class="st">&quot;offset points&quot;</span>, va<span class="op">=</span><span class="st">&quot;center&quot;</span>, color<span class="op">=</span>color,</span>
+<span id="cb4-22"><a href="#cb4-22" aria-hidden="true" tabindex="-1"></a>                    size<span class="op">=</span><span class="dv">12</span>, weight<span class="op">=</span><span class="st">&quot;bold&quot;</span>)</span>
+<span id="cb4-23"><a href="#cb4-23" aria-hidden="true" tabindex="-1"></a>    ax.set_yticks(<span class="bu">range</span>(<span class="bu">len</span>(rows)), [r[<span class="dv">0</span>] <span class="cf">for</span> r <span class="kw">in</span> rows])</span>
+<span id="cb4-24"><a href="#cb4-24" aria-hidden="true" tabindex="-1"></a>    ax.set_ylim(<span class="bu">len</span>(rows)<span class="op">-</span><span class="fl">.5</span>, <span class="op">-</span><span class="fl">.5</span>)</span>
+<span id="cb4-25"><a href="#cb4-25" aria-hidden="true" tabindex="-1"></a>    ax.set_xlim(<span class="fl">7.5</span>, <span class="fl">8.5</span>)</span>
+<span id="cb4-26"><a href="#cb4-26" aria-hidden="true" tabindex="-1"></a>    ax.set_xticks(np.arange(<span class="fl">7.5</span>, <span class="fl">8.51</span>, <span class="fl">.2</span>))</span>
+<span id="cb4-27"><a href="#cb4-27" aria-hidden="true" tabindex="-1"></a>    ax.grid(axis<span class="op">=</span><span class="st">&quot;x&quot;</span>, color<span class="op">=</span><span class="st">&quot;#DFE6EA&quot;</span>)</span>
+<span id="cb4-28"><a href="#cb4-28" aria-hidden="true" tabindex="-1"></a>    plt.show()</span>
+<span id="cb4-29"><a href="#cb4-29" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb4-30"><a href="#cb4-30" aria-hidden="true" tabindex="-1"></a>compare_means()</span></code></pre></div>
 </details>
-<p><img src="psw-and-selection-bias-in-employee-surveys_files/figure-html5/unnamed-chunk-5-5.png" width="624" /></p>
+<p><img src="psw-and-selection-bias-in-employee-surveys_files/figure-html5/unnamed-chunk-5-5.png" alt="Respondents averaged 8.23 out of ten, compared with 7.78 for the full simulated population." width="662" /></p>
 </div>
 <p>To improve our estimation, let’s use PSW, which will enable us to approximate a scenario in which all employees participate, while relying solely on data from participating employees.</p>
 <div class="layout-chunk" data-layout="l-body">
@@ -2165,20 +2195,10 @@ Show code
 <summary>
 Show code
 </summary>
-<div class="sourceCode" id="cb12"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb12-1"><a href="#cb12-1" aria-hidden="true" tabindex="-1"></a><span class="co"># plotting engagement scores before/after weighting</span></span>
-<span id="cb12-2"><a href="#cb12-2" aria-hidden="true" tabindex="-1"></a>sns.kdeplot(data.loc[data[<span class="st">&quot;participated&quot;</span>], <span class="st">&quot;engagement&quot;</span>], label<span class="op">=</span><span class="st">&quot;Biased Sample&quot;</span>, fill<span class="op">=</span><span class="va">False</span>)</span>
-<span id="cb12-3"><a href="#cb12-3" aria-hidden="true" tabindex="-1"></a>sns.kdeplot(data[<span class="st">&quot;engagement&quot;</span>], label<span class="op">=</span><span class="st">&quot;Full Population&quot;</span>, fill<span class="op">=</span><span class="va">False</span>)</span>
-<span id="cb12-4"><a href="#cb12-4" aria-hidden="true" tabindex="-1"></a><span class="co"># adding vertical lines for mean values</span></span>
-<span id="cb12-5"><a href="#cb12-5" aria-hidden="true" tabindex="-1"></a>plt.axvline(observed_mean, color<span class="op">=</span><span class="st">&#39;#4e79a7&#39;</span>, linestyle<span class="op">=</span><span class="st">&#39;dotted&#39;</span>, label<span class="op">=</span><span class="st">&#39;Observed Mean&#39;</span>)</span>
-<span id="cb12-6"><a href="#cb12-6" aria-hidden="true" tabindex="-1"></a>plt.axvline(true_mean, color<span class="op">=</span><span class="st">&#39;#f28e2b&#39;</span>, linestyle<span class="op">=</span><span class="st">&#39;dotted&#39;</span>, label<span class="op">=</span><span class="st">&#39;True Mean&#39;</span>)</span>
-<span id="cb12-7"><a href="#cb12-7" aria-hidden="true" tabindex="-1"></a>plt.axvline(weighted_mean, color<span class="op">=</span><span class="st">&#39;black&#39;</span>, linestyle<span class="op">=</span><span class="st">&#39;dotted&#39;</span>, label<span class="op">=</span><span class="st">&#39;Adjusted Observed Mean&#39;</span>)</span>
-<span id="cb12-8"><a href="#cb12-8" aria-hidden="true" tabindex="-1"></a>plt.legend()</span>
-<span id="cb12-9"><a href="#cb12-9" aria-hidden="true" tabindex="-1"></a>plt.xlabel(<span class="st">&quot;Engagement Score&quot;</span>)</span>
-<span id="cb12-10"><a href="#cb12-10" aria-hidden="true" tabindex="-1"></a>plt.ylabel(<span class="st">&quot;Density&quot;</span>)</span>
-<span id="cb12-11"><a href="#cb12-11" aria-hidden="true" tabindex="-1"></a>plt.title(<span class="st">&quot;Engagement Score Distribution Before/After Weighting&quot;</span>)</span>
-<span id="cb12-12"><a href="#cb12-12" aria-hidden="true" tabindex="-1"></a>plt.show()</span></code></pre></div>
+<div class="sourceCode" id="cb12"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb12-1"><a href="#cb12-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Add the adjusted estimate to the previous comparison.</span></span>
+<span id="cb12-2"><a href="#cb12-2" aria-hidden="true" tabindex="-1"></a>compare_means(weighted_mean)</span></code></pre></div>
 </details>
-<p><img src="psw-and-selection-bias-in-employee-surveys_files/figure-html5/unnamed-chunk-6-7.png" width="624" /></p>
+<p><img src="psw-and-selection-bias-in-employee-surveys_files/figure-html5/unnamed-chunk-6-7.png" alt="Weighting responses reduced the estimated mean from 8.23 to 7.84, closer to the known population mean of 7.78 in this simulation." width="662" /></p>
 </div>
 <p>As the numbers and chart above clearly show, using PSW has brought our estimation much closer to the average engagement of the full population, as if all employees had participated in the survey. However, the accuracy of this adjustment depends on how well we can model the probability of participation using available variables and the extent to which participation probability is systematically related to engagement scores in ways that our model can adjust for. In a real-world scenario, the results may not be as precise as in this simulation, where we have full control over the conditions. Nonetheless, PSW typically reduces bias, bringing estimates closer to the true engagement level, provided key assumptions hold.</p>
 <p>Have you tried similar methods in your employee survey analyses? What’s your experience been like? Any caveats, lessons learned, or warnings you’d share?</p>
