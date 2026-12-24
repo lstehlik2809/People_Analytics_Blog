@@ -3557,9 +3557,11 @@
       "meta-analysis"
     ],
     "contents": "\nFrom personal experience, I’ve “always” known that feedback can have both positive and negative effects on my performance, depending on various factors (e.g. clarity, tone, timing, etc.). However, I wasn’t aware of the data supporting this dual nature of feedback until I stumbled upon a meta-analysis by Kluger & DeNisi (1996).\nTheir study analyzed 607 effect sizes from 23,663 observations and found that while feedback interventions (FIs) generally improved performance (d=0.41), over one-third of the FIs actually decreased performance.\n\n\n\nTo explain this pattern, the authors proposed and tested, using moderator analysis, a theory suggesting that FIs shift the focus among three hierarchically organized levels of control, influencing how individuals process and react to feedback:\nMeta-tasks (including self-related processes): Feedback at this level often focuses on the individual’s feelings and identity rather than the task itself. It can be counterproductive by diverting attention away from the task and toward the self, potentially leading to defensive responses or disengagement.\nTask motivation processes: This level aims to affect the motivational factors that drive an individual to undertake and persist with a task. Effective feedback here can enhance motivation by setting goals, encouraging persistence, or highlighting the task’s importance, thereby boosting willingness to invest effort.\nTask learning processes: Feedback at this level provides specific guidance on improving task performance, including details on errors, corrective actions, or skill enhancement techniques.\nThe results showed that the effectiveness of FI indeed tends to decrease as the focus shifts upward in the hierarchy, moving closer to self-related aspects and away from the task at hand. So the next time you ask for feedback, you should now know better what to wish for 😉\n\n\n\n",
-    "preview": {},
+    "preview": "posts/2024-04-21-feedback-effect-on-performance/effects_distribution.PNG",
     "last_modified": "2026-12-14T10:48:30+00:00",
-    "input_file": {}
+    "input_file": {},
+    "preview_width": 839,
+    "preview_height": 689
   },
   {
     "path": "posts/2024-03-21-nice-leaders/",

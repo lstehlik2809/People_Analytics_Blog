@@ -2,7 +2,7 @@
 title: "Feedback can be a gift or a curse..."
 description: |
   ...depending on where it directs your locus of attention.
-preview: ./effects_distribution.png   
+preview: effects_distribution.PNG
 author:
   - name: Luděk Stehlík
     url: https://www.linkedin.com/in/ludekstehlik/
@@ -25,7 +25,7 @@ From personal experience, I've “always” known that feedback can have both po
 Their study analyzed 607 effect sizes from 23,663 observations and found that while feedback interventions (FIs) generally improved performance (*d*=0.41), over one-third of the FIs actually decreased performance.
 
 <div style="text-align:center">
-![](./effects_distribution.png){width=100%}
+![Distribution of 607 feedback effects on performance, measured with Cohen’s d.](effects_distribution.PNG){width=100%}
 </div>
 
 To explain this pattern, the authors proposed and tested, using moderator analysis, a theory suggesting that **FIs shift the focus among three hierarchically organized levels of control, influencing how individuals process and react to feedback:**  
