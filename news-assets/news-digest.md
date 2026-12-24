@@ -1,6 +1,40 @@
 # People Analytics News
 
-30-day digest through 2026-12-23 (Europe/Prague).
+30-day digest through 2026-12-24 (Europe/Prague).
+
+## 2026-12-24
+
+### [Feeling the friction: developing and validating text classifiers for sludge in consumer complaints](<https://www.cambridge.org/core/journals/behavioural-public-policy/article/feeling-the-friction-developing-and-validating-text-classifiers-for-sludge-in-consumer-complaints/ADEA248B0A986A58BC46E6A00CDE5B13>)
+
+Behavioural Public Policy · Peer-reviewed research · 2026-12-11
+
+Using 971 consumer complaints, the researchers tested text classifiers that distinguish difficulty finding information from difficulty completing a process. The classifier performed better on process barriers than on information barriers, and neither was validated on employee text.
+
+**Why it matters for practice** — When auditing benefits enrollment or HR self-service, label support tickets separately for unclear instructions and steps people cannot complete. Validate both categories against a human-coded sample of your own tickets before using automated counts to prioritize fixes.
+
+### [Carbon pricing and part-time hiring: evidence from British Columbia’s carbon tax](<https://academic.oup.com/oep/advance-article/doi/10.1093/oep/gpag047/9260986>)
+
+Oxford Economic Papers · Peer-reviewed research · 2026-12-18
+
+A difference-in-differences analysis of monthly Canadian labor force data estimated that part-time employment rose by 1.6 percentage points among new hires after British Columbia introduced its carbon tax, with little evidence of a change among incumbents. The new-hire pattern survived checks for provincial economic conditions and industry-specific recession effects.
+
+**Why it matters for practice** — When reviewing staffing after a cost shock, track hours and part-time status separately for new hires and incumbents, and ask part-time workers whether they want more hours. This can reveal underemployment that a headcount dashboard would miss.
+
+### [The total teacher health project: a stepped-wedge cluster randomized trial protocol for a mixed methods evaluation of the educator well-being program](<https://link.springer.com/article/10.1186/s12889-026-31032-1>)
+
+BMC Public Health · Peer-reviewed research · 2026-12-21
+
+This peer-reviewed protocol describes how six elementary schools were randomized to different start times and how the team will track staff outcomes alongside program delivery and participation. It offers a concrete evaluation design, not evidence that the program works.
+
+**Why it matters for practice** — If all sites will eventually receive a well-being program, randomize their start dates and collect the same outcomes before and after each site starts. Track what each site actually delivers so you can distinguish a weak rollout from a program that was delivered as planned but did not help.
+
+### [Local effects of continuous instruments without positivity](<https://academic.oup.com/jrsssb/advance-article/doi/10.1093/jrsssb/qkag156/9273837?searchresult=1>)
+
+Journal of the Royal Statistical Society Series B: Statistical Methodology · Peer-reviewed research · 2026-12-22
+
+The paper develops an instrumental-variable method for estimating effects among people whose participation changes under feasible shifts in a continuous instrument. It tests the estimator in simulations and demonstrates it with hospital data; the method still requires a valid instrument.
+
+**Why it matters for practice** — If travel distance is a credible instrument for attending an in-person training program, estimate effects for employees whose attendance would change under a feasible shift in distance. Report that local effect rather than presenting it as the expected impact for the whole workforce.
 
 ## 2026-12-23
 
@@ -787,21 +821,3 @@ Political Analysis · Peer-reviewed research · 2026-11-24
 The authors derive a split-indicator correction for regression models using estimated latent traits, comparing it with conventional regression and alternative corrections through simulations and empirical applications. It reduced bias under the studied assumptions, although confidence intervals could undercover with few indicators and the method requires suitable independent measurement errors across indicator splits.
 
 **Why it matters for practice** — When using multi-item engagement or psychological-safety scores as predictors in a linear model, compare conventional estimates with a measurement-error-corrected sensitivity analysis before ranking their associations with outcomes. Check whether the items support comparable indicator splits; do not automatically apply the correction to multidimensional scales or interpret corrected associations as causal effects.
-
-## 2026-11-24
-
-### [Can AI Judge You? An Empirical Audit of Deployment Readiness in LLM-assisted Hiring Systems](<https://arxiv.org/abs/2611.20140>)
-
-arXiv · Preprint · 2026-11-15
-
-This preprint tested four LLMs using 210 constructed resumes across 14 job roles and six decision interfaces, alongside tests of unauthorized instructions. Scalar scores generally detected qualification changes better than pass/fail judgments, while comparative judgments were order-sensitive; the controlled audit supports configuration testing, not conclusions about actual hiring validity.
-
-**Why it matters for practice** — Before deploying an LLM resume screener, test whether controlled additions or removals of job-relevant qualifications change its assessments appropriately, and repeat comparisons with candidate order reversed. Separately test whether resume-embedded instructions or unauthorized requests can change screening rules, rather than treating demographic parity or plausible explanations as sufficient evidence of readiness.
-
-### [The Dark Side of Mindfulness at Work: How Mindfulness Training Enlivens Machiavellian Incivility](<https://link.springer.com/article/10.1007/s10551-026-06513-3>)
-
-Journal of Business Ethics · Peer-reviewed research · 2026-11-12
-
-A randomized workplace field experiment with 473 analyzed participants compared mindfulness training with matched breathing exercises and a waitlist, finding a conditional indirect association with self-reported incivility among employees higher in Machiavellianism. Active controls and alternative-mechanism checks strengthen the evidence, but one employer, one program, and self-reported outcomes limit generalization and leave reporting changes possible.
-
-**Why it matters for practice** — When evaluating workplace mindfulness programs, measure interpersonal mistreatment alongside intended benefits and examine variation rather than reporting average improvements alone. Add confidential coworker feedback or behavioral indicators where feasible; these findings warrant monitoring unintended consequences, not personality screening or restricting employee access.

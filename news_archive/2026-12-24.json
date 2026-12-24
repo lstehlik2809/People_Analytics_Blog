@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-24",
+  "entries": [
+    {
+      "title": "Feeling the friction: developing and validating text classifiers for sludge in consumer complaints",
+      "source": "Behavioural Public Policy",
+      "summary": "Using 971 consumer complaints, the researchers tested text classifiers that distinguish difficulty finding information from difficulty completing a process. The classifier performed better on process barriers than on information barriers, and neither was validated on employee text.",
+      "why_it_matters": "When auditing benefits enrollment or HR self-service, label support tickets separately for unclear instructions and steps people cannot complete. Validate both categories against a human-coded sample of your own tickets before using automated counts to prioritize fixes.",
+      "url": "https://www.cambridge.org/core/journals/behavioural-public-policy/article/feeling-the-friction-developing-and-validating-text-classifiers-for-sludge-in-consumer-complaints/ADEA248B0A986A58BC46E6A00CDE5B13",
+      "published_date": "2026-12-11",
+      "source_type": "Peer-reviewed research",
+      "doi": "10.1017/bpp.2026.10053"
+    },
+    {
+      "title": "Carbon pricing and part-time hiring: evidence from British Columbia’s carbon tax",
+      "source": "Oxford Economic Papers",
+      "summary": "A difference-in-differences analysis of monthly Canadian labor force data estimated that part-time employment rose by 1.6 percentage points among new hires after British Columbia introduced its carbon tax, with little evidence of a change among incumbents. The new-hire pattern survived checks for provincial economic conditions and industry-specific recession effects.",
+      "why_it_matters": "When reviewing staffing after a cost shock, track hours and part-time status separately for new hires and incumbents, and ask part-time workers whether they want more hours. This can reveal underemployment that a headcount dashboard would miss.",
+      "url": "https://academic.oup.com/oep/advance-article/doi/10.1093/oep/gpag047/9260986",
+      "published_date": "2026-12-18",
+      "source_type": "Peer-reviewed research",
+      "doi": "10.1093/oep/gpag047"
+    },
+    {
+      "title": "The total teacher health project: a stepped-wedge cluster randomized trial protocol for a mixed methods evaluation of the educator well-being program",
+      "source": "BMC Public Health",
+      "summary": "This peer-reviewed protocol describes how six elementary schools were randomized to different start times and how the team will track staff outcomes alongside program delivery and participation. It offers a concrete evaluation design, not evidence that the program works.",
+      "why_it_matters": "If all sites will eventually receive a well-being program, randomize their start dates and collect the same outcomes before and after each site starts. Track what each site actually delivers so you can distinguish a weak rollout from a program that was delivered as planned but did not help.",
+      "url": "https://link.springer.com/article/10.1186/s12889-026-31032-1",
+      "published_date": "2026-12-21",
+      "source_type": "Peer-reviewed research",
+      "doi": "10.1186/s12889-026-31032-1"
+    },
+    {
+      "title": "Local effects of continuous instruments without positivity",
+      "source": "Journal of the Royal Statistical Society Series B: Statistical Methodology",
+      "summary": "The paper develops an instrumental-variable method for estimating effects among people whose participation changes under feasible shifts in a continuous instrument. It tests the estimator in simulations and demonstrates it with hospital data; the method still requires a valid instrument.",
+      "why_it_matters": "If travel distance is a credible instrument for attending an in-person training program, estimate effects for employees whose attendance would change under a feasible shift in distance. Report that local effect rather than presenting it as the expected impact for the whole workforce.",
+      "url": "https://academic.oup.com/jrsssb/advance-article/doi/10.1093/jrsssb/qkag156/9273837?searchresult=1",
+      "published_date": "2026-12-22",
+      "source_type": "Peer-reviewed research",
+      "doi": "10.1093/jrsssb/qkag156"
+    }
+  ]
+}
