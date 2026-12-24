@@ -2,4 +2,7 @@
 title: "Ludek's Blog About People Analytics"
 site: distill::distill_website
 listing: posts
+output:
+  distill::distill_article:
+    css: tiles.css
 ---
