@@ -2,7 +2,7 @@
 title: "Biases introduced by video backgrounds during video interviews"
 description: |
   Every tool used for employee selection introduces its own potential biases into the process. This holds true also for video interviews, which have become increasingly popular among recruiters in recent years.  
-preview: ./video_backgrounds.png   
+preview: ./video_backgrounds.png
 author:
   - name: Luděk Stehlík
     url: https://www.linkedin.com/in/ludekstehlik/
