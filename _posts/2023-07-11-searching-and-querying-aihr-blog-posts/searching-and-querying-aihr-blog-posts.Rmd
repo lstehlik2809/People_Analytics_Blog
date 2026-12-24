@@ -33,22 +33,10 @@ Last but not least, a big "thank you" goes to AIHR and all the contributing auth
 
 ## Update (December 2026)
 
-A little over three years after writing this post, I got back to playing around with the app.
+I’ve updated the app and called it <a href="https://people-analytics-explorer.ludek-stehlik.workers.dev/" target="_blank" rel="noopener noreferrer" data-router-ignore="true">People Analytics Explorer</a>. Type in a question and click on <strong>Ask AI</strong> to search for relevant passages across the collection.
 
-One of the things I wanted to be able to do was to pick an article or two from the search results, do another search, add an article I came across there and then ask a question about all of them.
+If you’d rather pick the articles yourself, click on <strong>Select</strong> next to the ones you’re interested in (up to four) and then on <strong>Ask about selection</strong>. You can, for instance, ask how the authors went about solving a particular problem or compare their approaches.
 
-You can now do this in the updated version of the app, which I’ve called <a href="https://people-analytics-explorer.ludek-stehlik.workers.dev/" target="_blank" rel="noopener noreferrer" data-router-ignore="true">People Analytics Explorer</a>. Click on <strong>Select</strong> next to the articles you’re interested in (up to four) and then on <strong>Ask about selection</strong>. You can also pick articles from the topic map or from the ones you’ve saved for later.
-
-You can ask your own questions or use one of the suggestions to get a summary, compare the articles or see how you might put some of the ideas into practice.
-
-One thing I wasn’t particularly happy with was how superficial some of the answers were. I picked <a href="https://www.aihr.com/blog/case-study-strategic-workforce-planning/" target="_blank" rel="noopener noreferrer" data-router-ignore="true">this article by Rob van Dijk</a> and asked the app how the HR folks at ProRail had worked out how many train traffic operators they’d need as more of the work was automated. The app told me it didn’t have the details. Well, no wonder. I’d given the LLM exactly one sentence to work with 😊
-
-So I went back to the full texts and put together more detailed notes on individual sections. When you click on <strong>Ask AI</strong>, the app searches individual passages in 178 articles and the text on six video pages and passes the relevant notes on to GPT-6.1 Terra. If you pick the articles yourself, it gets all the notes I have on those articles. The full texts aren’t sent to OpenAI.
-
-When I asked the same question again, I learned that HR had first projected how many operators they’d have if they carried on as usual. They then worked with managers and technical experts to estimate how each planned change would affect the operators’ workload. As it turned out, the drop in the number of operators they’d need was smaller than the number they expected to lose through natural turnover.
-
-Incidentally, if you click on a numbered reference, you’ll see the notes the model used for that particular paragraph. In most cases, you can go straight to the relevant section of the original article. And if the app can’t answer your question, it’s still worth having a look at the article. I may well have left out the very bit you’re interested in.
-
-If you give it a try, I’d be curious to hear how it works for you.
+GPT-6.1 Terra answers your question using my notes on individual sections of the articles. Click on a numbered reference to see the notes behind that part of the answer and, in most cases, go straight to the relevant section of the original article.
 
 <a href="https://people-analytics-explorer.ludek-stehlik.workers.dev/" target="_blank" rel="noopener noreferrer" data-router-ignore="true"><img src="./people-analytics-explorer.png" style="display: block; width: 100%; max-width: 100%; height: auto;" alt="People Analytics Explorer homepage with the search field, Ask AI button and a preview of the topic map."></a>
