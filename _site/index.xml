@@ -2496,10 +2496,10 @@
       <media:content url="https://blog-about-people-analytics.netlify.app/posts/2023-05-10-regression-to-the-mean/./rtm.gif" medium="image" type="image/gif"/>
     </item>
     <item>
-      <title>Improving a company career site with tools from OpenAI</title>
+      <title>Improving a company career site with AI</title>
       <dc:creator>Luděk Stehlík</dc:creator>
       <link>https://blog-about-people-analytics.netlify.app/posts/2023-05-04-cv-job-match-career-site</link>
-      <description>How my own experience of exploring new job opportunities gave me the idea of how the company's career site could be easily improved using OpenAI's tools.</description>
+      <description>How my own job search gave me an idea for improving a company's career site with AI.</description>
       <category>web apps</category>
       <category>recruitment</category>
       <category>generative ai</category>

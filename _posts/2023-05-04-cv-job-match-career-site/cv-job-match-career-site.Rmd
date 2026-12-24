@@ -1,7 +1,7 @@
 ---
-title: "Improving a company career site with tools from OpenAI"
+title: "Improving a company career site with AI"
 description: |
-  How my own experience of exploring new job opportunities gave me the idea of how the company's career site could be easily improved using OpenAI's tools.
+  How my own job search gave me an idea for improving a company's career site with AI.
 preview: ./search.jpg
 author:
   - name: Luděk Stehlík
