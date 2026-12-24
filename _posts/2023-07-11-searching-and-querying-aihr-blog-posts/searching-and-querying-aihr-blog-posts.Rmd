@@ -41,7 +41,13 @@ You can now do this in the updated version of the app, which I’ve called <a hr
 
 You can ask your own questions or use one of the suggestions to get a summary, compare the articles or see how you might put some of the ideas into practice.
 
-Incidentally, if the app can’t answer your question, it doesn’t necessarily mean that the answer isn’t in any of the articles. GPT-6.1 Terra works with brief notes on each of the 184 articles currently in the database, so the bit you’re interested in may simply have been left out. Click on any of the numbered references to see the notes and follow the link to the original article.
+One thing I wasn’t particularly happy with was how superficial some of the answers were. I picked <a href="https://www.aihr.com/blog/case-study-strategic-workforce-planning/" target="_blank" rel="noopener noreferrer" data-router-ignore="true">this article by Rob van Dijk</a> and asked the app how the HR folks at ProRail had worked out how many train traffic operators they’d need as more of the work was automated. The app told me it didn’t have the details. Well, no wonder. I’d given the LLM exactly one sentence to work with 😊
+
+So I went back to the full texts and put together more detailed notes on individual sections. When you click on <strong>Ask AI</strong>, the app searches individual passages in 178 articles and the text on six video pages and passes the relevant notes on to GPT-6.1 Terra. If you pick the articles yourself, it gets all the notes I have on those articles. The full texts aren’t sent to OpenAI.
+
+When I asked the same question again, I learned that HR had first projected how many operators they’d have if they carried on as usual. They then worked with managers and technical experts to estimate how each planned change would affect the operators’ workload. As it turned out, the drop in the number of operators they’d need was smaller than the number they expected to lose through natural turnover.
+
+Incidentally, if you click on a numbered reference, you’ll see the notes the model used for that particular paragraph. In most cases, you can go straight to the relevant section of the original article. And if the app can’t answer your question, it’s still worth having a look at the article. I may well have left out the very bit you’re interested in.
 
 If you give it a try, I’d be curious to hear how it works for you.
 
