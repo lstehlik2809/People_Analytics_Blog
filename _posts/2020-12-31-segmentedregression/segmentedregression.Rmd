@@ -285,7 +285,7 @@ trace_plot <- function(fit, topic) {
 }
 
 trace_plot(modelWorkLifeBalance, "work-life balance")
-```  
+```
 *Graph 1: Trace plots of Markov chains for individual parameters of the modelWorkLifeBalance.*  
 
 <br>
@@ -329,7 +329,7 @@ check_fit <- function(fit, topic) {
 }
 
 check_fit(modelWorkLifeBalance, "work-life balance")
-```  
+```
 *Graph 3: Posterior predictive checks comparing simulated/replicated data under the fitted modelWorkLifeBalance with the observed data.*
 
 <br>
@@ -337,7 +337,7 @@ check_fit(modelWorkLifeBalance, "work-life balance")
 
 ```{r fig.width=6.9, fig.height=4.4, fig.alt="Distribution of observed well-being search interest compared with 1,000 simulated series and their pointwise 90% ranges.", warning=FALSE, message=FALSE, dev="ragg_png"}
 check_fit(modelWellBeing, "well-being")
-```  
+```
 *Graph 4: Posterior predictive checks comparing simulated/replicated data under the fitted modelWellBeing with the observed data.*
 
 <br>
@@ -384,7 +384,7 @@ posterior_plot <- function(fit, topic, slope = FALSE) {
 }
 
 posterior_plot(modelWorkLifeBalance, "work-life balance")
-```  
+```
 *Graph 5: Visualization of the posterior distribution of the `pandemicBeforethepandemicoutbreak` parameter in the modelWorkLifeBalance.*  
 
 
@@ -392,7 +392,7 @@ posterior_plot(modelWorkLifeBalance, "work-life balance")
 
 ```{r fig.width=6.9, fig.height=3.8, fig.alt="The well-being level contrast is about minus 21 points. Its 95% credible interval lies entirely below zero.", warning=FALSE, message=FALSE, dev="ragg_png"}
 posterior_plot(modelWellBeing, "well-being")
-```  
+```
 *Graph 6: Visualization of the posterior distribution of the `pandemicBeforethepandemicoutbreak` parameter in the modelWellBeing.*  
 
 
@@ -435,14 +435,14 @@ Now let's check the parameter `elapsedTimeAfterPandemic`. Its posterior distribu
 
 ```{r fig.width=6.9, fig.height=3.8, fig.alt="The 95% credible interval for the monthly change in the work-life balance trend includes zero.", warning=FALSE, message=FALSE, dev="ragg_png"}
 posterior_plot(modelWorkLifeBalance, "work-life balance", slope = TRUE)
-```  
+```
 *Graph 7: Visualization of the posterior distribution of the `elapsedTimeAfterPandemic` parameter in the modelWorkLifeBalance.* 
 
 <br>  
 
 ```{r fig.width=6.9, fig.height=3.8, fig.alt="The 95% credible interval for the monthly change in the well-being trend includes zero.", warning=FALSE, message=FALSE, dev="ragg_png"}
 posterior_plot(modelWellBeing, "well-being", slope = TRUE)
-```  
+```
 *Graph 8: Visualization of the posterior distribution of the `elapsedTimeAfterPandemic` parameter in the modelWellBeing.*
 
 <br> 
