@@ -1634,10 +1634,10 @@ Show code
 <span>    <span class='op'>)</span> <span class='op'><a href='https://magrittr.tidyverse.org/reference/pipe.html'>%&gt;%</a></span></span>
 <span>  <span class='co'># creating new variable month</span></span>
 <span>  <span class='fu'>dplyr</span><span class='fu'>::</span><span class='fu'><a href='https://dplyr.tidyverse.org/reference/mutate.html'>mutate</a></span><span class='op'>(</span></span>
-<span>    month <span class='op'>=</span> <span class='fu'>lubridate</span><span class='fu'>::</span><span class='fu'><a href='https://lubridate.tidyverse.org/reference/month.html'>month</a></span><span class='op'>(</span><span class='va'>date</span>,label <span class='op'>=</span> <span class='cn'>TRUE</span>, abbr <span class='op'>=</span> <span class='cn'>TRUE</span><span class='op'>)</span>,</span>
-<span>    month <span class='op'>=</span> <span class='fu'><a href='https://rdrr.io/r/base/factor.html'>factor</a></span><span class='op'>(</span><span class='va'>month</span>, </span>
-<span>                   levels <span class='op'>=</span> <span class='fu'><a href='https://rdrr.io/r/base/c.html'>c</a></span><span class='op'>(</span><span class='st'>"Jan"</span>,<span class='st'>"Feb"</span>,<span class='st'>"Mar"</span>,<span class='st'>"Apr"</span>,<span class='st'>"May"</span>,<span class='st'>"Jun"</span>,<span class='st'>"Jul"</span>,<span class='st'>"Aug"</span>,<span class='st'>"Sep"</span>,<span class='st'>"Oct"</span>,<span class='st'>"Nov"</span>,<span class='st'>"Dec"</span><span class='op'>)</span>, </span>
-<span>                   labels <span class='op'>=</span> <span class='fu'><a href='https://rdrr.io/r/base/c.html'>c</a></span><span class='op'>(</span><span class='st'>"Jan"</span>,<span class='st'>"Feb"</span>,<span class='st'>"Mar"</span>,<span class='st'>"Apr"</span>,<span class='st'>"May"</span>, <span class='st'>"Jun"</span>,<span class='st'>"Jul"</span>,<span class='st'>"Aug"</span>,<span class='st'>"Sep"</span>,<span class='st'>"Oct"</span>,<span class='st'>"Nov"</span>,<span class='st'>"Dec"</span><span class='op'>)</span>, </span>
+<span>    month <span class='op'>=</span> <span class='fu'>lubridate</span><span class='fu'>::</span><span class='fu'><a href='https://lubridate.tidyverse.org/reference/month.html'>month</a></span><span class='op'>(</span><span class='va'>date</span>, locale <span class='op'>=</span> <span class='st'>"C"</span>, label <span class='op'>=</span> <span class='cn'>TRUE</span>, abbr <span class='op'>=</span> <span class='cn'>TRUE</span><span class='op'>)</span>,</span>
+<span>    month <span class='op'>=</span> <span class='fu'><a href='https://rdrr.io/r/base/factor.html'>factor</a></span><span class='op'>(</span><span class='va'>month</span>,</span>
+<span>                   levels <span class='op'>=</span> <span class='fu'><a href='https://rdrr.io/r/base/c.html'>c</a></span><span class='op'>(</span><span class='st'>"Jan"</span>,<span class='st'>"Feb"</span>,<span class='st'>"Mar"</span>,<span class='st'>"Apr"</span>,<span class='st'>"May"</span>,<span class='st'>"Jun"</span>,<span class='st'>"Jul"</span>,<span class='st'>"Aug"</span>,<span class='st'>"Sep"</span>,<span class='st'>"Oct"</span>,<span class='st'>"Nov"</span>,<span class='st'>"Dec"</span><span class='op'>)</span>,</span>
+<span>                   labels <span class='op'>=</span> <span class='fu'><a href='https://rdrr.io/r/base/c.html'>c</a></span><span class='op'>(</span><span class='st'>"Jan"</span>,<span class='st'>"Feb"</span>,<span class='st'>"Mar"</span>,<span class='st'>"Apr"</span>,<span class='st'>"May"</span>, <span class='st'>"Jun"</span>,<span class='st'>"Jul"</span>,<span class='st'>"Aug"</span>,<span class='st'>"Sep"</span>,<span class='st'>"Oct"</span>,<span class='st'>"Nov"</span>,<span class='st'>"Dec"</span><span class='op'>)</span>,</span>
 <span>                   ordered <span class='op'>=</span> <span class='cn'>FALSE</span><span class='op'>)</span></span>
 <span>    <span class='op'>)</span> <span class='op'><a href='https://magrittr.tidyverse.org/reference/pipe.html'>%&gt;%</a></span></span>
 <span>  <span class='co'># arranging data in ascending order by date</span></span>
@@ -1647,14 +1647,14 @@ Show code
 <span>  <span class='co'># creating new variables</span></span>
 <span>  <span class='fu'>dplyr</span><span class='fu'>::</span><span class='fu'><a href='https://dplyr.tidyverse.org/reference/mutate.html'>mutate</a></span><span class='op'>(</span></span>
 <span>    elapsedTime <span class='op'>=</span> <span class='fu'><a href='https://dplyr.tidyverse.org/reference/row_number.html'>row_number</a></span><span class='op'>(</span><span class='op'>)</span>,</span>
-<span>    pandemic <span class='op'>=</span> <span class='fu'><a href='https://dplyr.tidyverse.org/reference/case_when.html'>case_when</a></span><span class='op'>(</span></span>
+<span>    pandemic <span class='op'>=</span> <span class='fu'><a href='https://dplyr.tidyverse.org/reference/case-and-replace-when.html'>case_when</a></span><span class='op'>(</span></span>
 <span>      <span class='va'>date</span> <span class='op'>&gt;=</span> <span class='st'>"2020-03-01"</span> <span class='op'>~</span> <span class='fl'>1</span>,</span>
 <span>      <span class='cn'>TRUE</span> <span class='op'>~</span> <span class='fl'>0</span></span>
 <span>      <span class='op'>)</span>,</span>
 <span>    elapsedTimeAfterPandemic <span class='op'>=</span> <span class='fu'><a href='https://rdrr.io/r/base/cumsum.html'>cumsum</a></span><span class='op'>(</span><span class='va'>pandemic</span><span class='op'>)</span></span>
 <span>  <span class='op'>)</span> <span class='op'><a href='https://magrittr.tidyverse.org/reference/pipe.html'>%&gt;%</a></span></span>
 <span>  <span class='fu'>dplyr</span><span class='fu'>::</span><span class='fu'><a href='https://dplyr.tidyverse.org/reference/mutate.html'>mutate</a></span><span class='op'>(</span></span>
-<span>    pandemic <span class='op'>=</span> <span class='fu'><a href='https://rdrr.io/r/base/factor.html'>as.factor</a></span><span class='op'>(</span><span class='fu'><a href='https://dplyr.tidyverse.org/reference/case_when.html'>case_when</a></span><span class='op'>(</span></span>
+<span>    pandemic <span class='op'>=</span> <span class='fu'><a href='https://rdrr.io/r/base/factor.html'>as.factor</a></span><span class='op'>(</span><span class='fu'><a href='https://dplyr.tidyverse.org/reference/case-and-replace-when.html'>case_when</a></span><span class='op'>(</span></span>
 <span>        <span class='va'>pandemic</span> <span class='op'>==</span> <span class='fl'>1</span> <span class='op'>~</span> <span class='st'>"After the pandemic outbreak"</span>,</span>
 <span>        <span class='cn'>TRUE</span> <span class='op'>~</span> <span class='st'>"Before the pandemic outbreak"</span></span>
 <span>        <span class='op'>)</span><span class='op'>)</span></span>
@@ -1736,27 +1736,29 @@ Show code
 Show code
 </summary>
 <div class="sourceCode">
-<pre class="sourceCode r"><code class="sourceCode r"><span><span class='co'># uploading library for Bayesian statistical inference</span></span>
+<pre class="sourceCode r"><code class="sourceCode r"><span><span class='co'># Fitted with brms 2.23.0 and the cmdstanr backend (CmdStan 2.39.0).</span></span>
+<span><span class='co'># To reproduce that setup, run options(brms.backend = "cmdstanr") first.</span></span>
+<span><span class='co'># uploading library for Bayesian statistical inference</span></span>
 <span><span class='kw'><a href='https://rdrr.io/r/base/library.html'>library</a></span><span class='op'>(</span><span class='va'><a href='https://github.com/paul-buerkner/brms'>brms</a></span><span class='op'>)</span></span>
 <span></span>
-<span><span class='co'># specifying wide, uninformative, and only mildly regularizing priors for predictors in both models </span></span>
-<span><span class='va'>priors</span> <span class='op'>&lt;-</span> <span class='fu'><a href='https://rdrr.io/r/base/c.html'>c</a></span><span class='op'>(</span><span class='fu'><a href='https://paul-buerkner.github.io/brms/reference/set_prior.html'>set_prior</a></span><span class='op'>(</span><span class='st'>"normal(0,50)"</span>, class <span class='op'>=</span> <span class='st'>"b"</span>, coef <span class='op'>=</span> <span class='st'>"elapsedTime"</span><span class='op'>)</span>,</span>
-<span>            <span class='fu'><a href='https://paul-buerkner.github.io/brms/reference/set_prior.html'>set_prior</a></span><span class='op'>(</span><span class='st'>"normal(0,50)"</span>, class <span class='op'>=</span> <span class='st'>"b"</span>, coef <span class='op'>=</span> <span class='st'>"elapsedTimeAfterPandemic"</span><span class='op'>)</span>,</span>
-<span>            <span class='fu'><a href='https://paul-buerkner.github.io/brms/reference/set_prior.html'>set_prior</a></span><span class='op'>(</span><span class='st'>"normal(0,50)"</span>, class <span class='op'>=</span> <span class='st'>"b"</span>, coef <span class='op'>=</span> <span class='st'>"pandemicBeforethepandemicoutbreak"</span><span class='op'>)</span>,</span>
-<span>            <span class='fu'><a href='https://paul-buerkner.github.io/brms/reference/set_prior.html'>set_prior</a></span><span class='op'>(</span><span class='st'>"normal(0,50)"</span>, class <span class='op'>=</span> <span class='st'>"b"</span>, coef <span class='op'>=</span> <span class='st'>"monthApr"</span><span class='op'>)</span>,</span>
-<span>            <span class='fu'><a href='https://paul-buerkner.github.io/brms/reference/set_prior.html'>set_prior</a></span><span class='op'>(</span><span class='st'>"normal(0,50)"</span>, class <span class='op'>=</span> <span class='st'>"b"</span>, coef <span class='op'>=</span> <span class='st'>"monthAug"</span><span class='op'>)</span>,</span>
-<span>            <span class='fu'><a href='https://paul-buerkner.github.io/brms/reference/set_prior.html'>set_prior</a></span><span class='op'>(</span><span class='st'>"normal(0,50)"</span>, class <span class='op'>=</span> <span class='st'>"b"</span>, coef <span class='op'>=</span> <span class='st'>"monthDec"</span><span class='op'>)</span>,</span>
-<span>            <span class='fu'><a href='https://paul-buerkner.github.io/brms/reference/set_prior.html'>set_prior</a></span><span class='op'>(</span><span class='st'>"normal(0,50)"</span>, class <span class='op'>=</span> <span class='st'>"b"</span>, coef <span class='op'>=</span> <span class='st'>"monthFeb"</span><span class='op'>)</span>,</span>
-<span>            <span class='fu'><a href='https://paul-buerkner.github.io/brms/reference/set_prior.html'>set_prior</a></span><span class='op'>(</span><span class='st'>"normal(0,50)"</span>, class <span class='op'>=</span> <span class='st'>"b"</span>, coef <span class='op'>=</span> <span class='st'>"monthJul"</span><span class='op'>)</span>,</span>
-<span>            <span class='fu'><a href='https://paul-buerkner.github.io/brms/reference/set_prior.html'>set_prior</a></span><span class='op'>(</span><span class='st'>"normal(0,50)"</span>, class <span class='op'>=</span> <span class='st'>"b"</span>, coef <span class='op'>=</span> <span class='st'>"monthJun"</span><span class='op'>)</span>,</span>
-<span>            <span class='fu'><a href='https://paul-buerkner.github.io/brms/reference/set_prior.html'>set_prior</a></span><span class='op'>(</span><span class='st'>"normal(0,50)"</span>, class <span class='op'>=</span> <span class='st'>"b"</span>, coef <span class='op'>=</span> <span class='st'>"monthMar"</span><span class='op'>)</span>,</span>
-<span>            <span class='fu'><a href='https://paul-buerkner.github.io/brms/reference/set_prior.html'>set_prior</a></span><span class='op'>(</span><span class='st'>"normal(0,50)"</span>, class <span class='op'>=</span> <span class='st'>"b"</span>, coef <span class='op'>=</span> <span class='st'>"monthMay"</span><span class='op'>)</span>,</span>
-<span>            <span class='fu'><a href='https://paul-buerkner.github.io/brms/reference/set_prior.html'>set_prior</a></span><span class='op'>(</span><span class='st'>"normal(0,50)"</span>, class <span class='op'>=</span> <span class='st'>"b"</span>, coef <span class='op'>=</span> <span class='st'>"monthNov"</span><span class='op'>)</span>,</span>
-<span>            <span class='fu'><a href='https://paul-buerkner.github.io/brms/reference/set_prior.html'>set_prior</a></span><span class='op'>(</span><span class='st'>"normal(0,50)"</span>, class <span class='op'>=</span> <span class='st'>"b"</span>, coef <span class='op'>=</span> <span class='st'>"monthOct"</span><span class='op'>)</span>,</span>
-<span>            <span class='fu'><a href='https://paul-buerkner.github.io/brms/reference/set_prior.html'>set_prior</a></span><span class='op'>(</span><span class='st'>"normal(0,50)"</span>, class <span class='op'>=</span> <span class='st'>"b"</span>, coef <span class='op'>=</span> <span class='st'>"monthSep"</span><span class='op'>)</span><span class='op'>)</span></span>
+<span><span class='co'># specifying wide, uninformative, and only mildly regularizing priors for predictors in both models</span></span>
+<span><span class='va'>priors</span> <span class='op'>&lt;-</span> <span class='fu'><a href='https://rdrr.io/r/base/c.html'>c</a></span><span class='op'>(</span><span class='fu'><a href='https://paulbuerkner.com/brms/reference/set_prior.html'>set_prior</a></span><span class='op'>(</span><span class='st'>"normal(0,50)"</span>, class <span class='op'>=</span> <span class='st'>"b"</span>, coef <span class='op'>=</span> <span class='st'>"elapsedTime"</span><span class='op'>)</span>,</span>
+<span>            <span class='fu'><a href='https://paulbuerkner.com/brms/reference/set_prior.html'>set_prior</a></span><span class='op'>(</span><span class='st'>"normal(0,50)"</span>, class <span class='op'>=</span> <span class='st'>"b"</span>, coef <span class='op'>=</span> <span class='st'>"elapsedTimeAfterPandemic"</span><span class='op'>)</span>,</span>
+<span>            <span class='fu'><a href='https://paulbuerkner.com/brms/reference/set_prior.html'>set_prior</a></span><span class='op'>(</span><span class='st'>"normal(0,50)"</span>, class <span class='op'>=</span> <span class='st'>"b"</span>, coef <span class='op'>=</span> <span class='st'>"pandemicBeforethepandemicoutbreak"</span><span class='op'>)</span>,</span>
+<span>            <span class='fu'><a href='https://paulbuerkner.com/brms/reference/set_prior.html'>set_prior</a></span><span class='op'>(</span><span class='st'>"normal(0,50)"</span>, class <span class='op'>=</span> <span class='st'>"b"</span>, coef <span class='op'>=</span> <span class='st'>"monthApr"</span><span class='op'>)</span>,</span>
+<span>            <span class='fu'><a href='https://paulbuerkner.com/brms/reference/set_prior.html'>set_prior</a></span><span class='op'>(</span><span class='st'>"normal(0,50)"</span>, class <span class='op'>=</span> <span class='st'>"b"</span>, coef <span class='op'>=</span> <span class='st'>"monthAug"</span><span class='op'>)</span>,</span>
+<span>            <span class='fu'><a href='https://paulbuerkner.com/brms/reference/set_prior.html'>set_prior</a></span><span class='op'>(</span><span class='st'>"normal(0,50)"</span>, class <span class='op'>=</span> <span class='st'>"b"</span>, coef <span class='op'>=</span> <span class='st'>"monthDec"</span><span class='op'>)</span>,</span>
+<span>            <span class='fu'><a href='https://paulbuerkner.com/brms/reference/set_prior.html'>set_prior</a></span><span class='op'>(</span><span class='st'>"normal(0,50)"</span>, class <span class='op'>=</span> <span class='st'>"b"</span>, coef <span class='op'>=</span> <span class='st'>"monthFeb"</span><span class='op'>)</span>,</span>
+<span>            <span class='fu'><a href='https://paulbuerkner.com/brms/reference/set_prior.html'>set_prior</a></span><span class='op'>(</span><span class='st'>"normal(0,50)"</span>, class <span class='op'>=</span> <span class='st'>"b"</span>, coef <span class='op'>=</span> <span class='st'>"monthJul"</span><span class='op'>)</span>,</span>
+<span>            <span class='fu'><a href='https://paulbuerkner.com/brms/reference/set_prior.html'>set_prior</a></span><span class='op'>(</span><span class='st'>"normal(0,50)"</span>, class <span class='op'>=</span> <span class='st'>"b"</span>, coef <span class='op'>=</span> <span class='st'>"monthJun"</span><span class='op'>)</span>,</span>
+<span>            <span class='fu'><a href='https://paulbuerkner.com/brms/reference/set_prior.html'>set_prior</a></span><span class='op'>(</span><span class='st'>"normal(0,50)"</span>, class <span class='op'>=</span> <span class='st'>"b"</span>, coef <span class='op'>=</span> <span class='st'>"monthMar"</span><span class='op'>)</span>,</span>
+<span>            <span class='fu'><a href='https://paulbuerkner.com/brms/reference/set_prior.html'>set_prior</a></span><span class='op'>(</span><span class='st'>"normal(0,50)"</span>, class <span class='op'>=</span> <span class='st'>"b"</span>, coef <span class='op'>=</span> <span class='st'>"monthMay"</span><span class='op'>)</span>,</span>
+<span>            <span class='fu'><a href='https://paulbuerkner.com/brms/reference/set_prior.html'>set_prior</a></span><span class='op'>(</span><span class='st'>"normal(0,50)"</span>, class <span class='op'>=</span> <span class='st'>"b"</span>, coef <span class='op'>=</span> <span class='st'>"monthNov"</span><span class='op'>)</span>,</span>
+<span>            <span class='fu'><a href='https://paulbuerkner.com/brms/reference/set_prior.html'>set_prior</a></span><span class='op'>(</span><span class='st'>"normal(0,50)"</span>, class <span class='op'>=</span> <span class='st'>"b"</span>, coef <span class='op'>=</span> <span class='st'>"monthOct"</span><span class='op'>)</span>,</span>
+<span>            <span class='fu'><a href='https://paulbuerkner.com/brms/reference/set_prior.html'>set_prior</a></span><span class='op'>(</span><span class='st'>"normal(0,50)"</span>, class <span class='op'>=</span> <span class='st'>"b"</span>, coef <span class='op'>=</span> <span class='st'>"monthSep"</span><span class='op'>)</span><span class='op'>)</span></span>
 <span></span>
 <span><span class='co'># defining the statistical model for work-life balance</span></span>
-<span><span class='va'>modelWorkLifeBalance</span> <span class='op'>&lt;-</span> <span class='fu'>brms</span><span class='fu'>::</span><span class='fu'><a href='https://paul-buerkner.github.io/brms/reference/brm.html'>brm</a></span><span class='op'>(</span></span>
+<span><span class='va'>modelWorkLifeBalance</span> <span class='op'>&lt;-</span> <span class='fu'>brms</span><span class='fu'>::</span><span class='fu'><a href='https://paulbuerkner.com/brms/reference/brm.html'>brm</a></span><span class='op'>(</span></span>
 <span>  <span class='va'>workLifeBalance</span> <span class='op'>|</span> <span class='fu'><a href='https://rdrr.io/r/base/Round.html'>trunc</a></span><span class='op'>(</span>lb <span class='op'>=</span> <span class='fl'>0</span>, ub <span class='op'>=</span> <span class='fl'>100</span><span class='op'>)</span> <span class='op'>~</span> <span class='va'>elapsedTime</span> <span class='op'>+</span> <span class='va'>pandemic</span> <span class='op'>+</span> <span class='va'>elapsedTimeAfterPandemic</span> <span class='op'>+</span> <span class='va'>month</span> <span class='op'>+</span> <span class='fu'>ar</span><span class='op'>(</span>p <span class='op'>=</span> <span class='fl'>1</span><span class='op'>)</span>,</span>
 <span>  data <span class='op'>=</span> <span class='va'>dfAll</span>,</span>
 <span>  family <span class='op'>=</span> <span class='fu'><a href='https://rdrr.io/r/stats/family.html'>gaussian</a></span><span class='op'>(</span><span class='op'>)</span>,</span>
@@ -1769,7 +1771,7 @@ Show code
 <span>  <span class='op'>)</span></span>
 <span></span>
 <span><span class='co'># defining the statistical model for well-being</span></span>
-<span><span class='va'>modelWellBeing</span> <span class='op'>&lt;-</span> <span class='fu'>brms</span><span class='fu'>::</span><span class='fu'><a href='https://paul-buerkner.github.io/brms/reference/brm.html'>brm</a></span><span class='op'>(</span></span>
+<span><span class='va'>modelWellBeing</span> <span class='op'>&lt;-</span> <span class='fu'>brms</span><span class='fu'>::</span><span class='fu'><a href='https://paulbuerkner.com/brms/reference/brm.html'>brm</a></span><span class='op'>(</span></span>
 <span>  <span class='va'>wellBeing</span> <span class='op'>|</span> <span class='fu'><a href='https://rdrr.io/r/base/Round.html'>trunc</a></span><span class='op'>(</span>lb <span class='op'>=</span> <span class='fl'>0</span>, ub <span class='op'>=</span> <span class='fl'>100</span><span class='op'>)</span> <span class='op'>~</span> <span class='va'>elapsedTime</span> <span class='op'>+</span> <span class='va'>pandemic</span> <span class='op'>+</span> <span class='va'>elapsedTimeAfterPandemic</span> <span class='op'>+</span> <span class='va'>month</span> <span class='op'>+</span> <span class='fu'>ar</span><span class='op'>(</span>p <span class='op'>=</span> <span class='fl'>1</span><span class='op'>)</span>,</span>
 <span>  data <span class='op'>=</span> <span class='va'>dfAll</span>,</span>
 <span>  family <span class='op'>=</span> <span class='fu'><a href='https://rdrr.io/r/stats/family.html'>gaussian</a></span><span class='op'>(</span><span class='op'>)</span>,</span>
@@ -1792,20 +1794,56 @@ Show code
 Show code
 </summary>
 <div class="sourceCode">
-<pre class="sourceCode r"><code class="sourceCode r"><span><span class='co'># uploading library for plotting Bayesian models</span></span>
-<span><span class='kw'><a href='https://rdrr.io/r/base/library.html'>library</a></span><span class='op'>(</span><span class='va'><a href='https://mc-stan.org/bayesplot/'>bayesplot</a></span><span class='op'>)</span></span>
+<pre class="sourceCode r"><code class="sourceCode r"><span><span class='va'>ink</span> <span class='op'>&lt;-</span> <span class='st'>"#182F3B"</span></span>
+<span><span class='va'>teal</span> <span class='op'>&lt;-</span> <span class='st'>"#006D59"</span></span>
+<span><span class='va'>slate</span> <span class='op'>&lt;-</span> <span class='st'>"#587187"</span></span>
+<span><span class='va'>style</span> <span class='op'>&lt;-</span> <span class='fu'><a href='https://ggplot2.tidyverse.org/reference/ggtheme.html'>theme_minimal</a></span><span class='op'>(</span>base_size <span class='op'>=</span> <span class='fl'>13</span><span class='op'>)</span> <span class='op'>+</span></span>
+<span>  <span class='fu'><a href='https://ggplot2.tidyverse.org/reference/theme.html'>theme</a></span><span class='op'>(</span></span>
+<span>    plot.title.position <span class='op'>=</span> <span class='st'>"plot"</span>,</span>
+<span>    plot.title <span class='op'>=</span> <span class='fu'><a href='https://ggplot2.tidyverse.org/reference/element.html'>element_text</a></span><span class='op'>(</span>size <span class='op'>=</span> <span class='fl'>17</span>, face <span class='op'>=</span> <span class='st'>"bold"</span>, colour <span class='op'>=</span> <span class='va'>ink</span><span class='op'>)</span>,</span>
+<span>    plot.subtitle <span class='op'>=</span> <span class='fu'><a href='https://ggplot2.tidyverse.org/reference/element.html'>element_text</a></span><span class='op'>(</span>colour <span class='op'>=</span> <span class='st'>"#395160"</span>, margin <span class='op'>=</span> <span class='fu'><a href='https://ggplot2.tidyverse.org/reference/element.html'>margin</a></span><span class='op'>(</span>b <span class='op'>=</span> <span class='fl'>12</span><span class='op'>)</span><span class='op'>)</span>,</span>
+<span>    plot.caption.position <span class='op'>=</span> <span class='st'>"plot"</span>,</span>
+<span>    plot.caption <span class='op'>=</span> <span class='fu'><a href='https://ggplot2.tidyverse.org/reference/element.html'>element_text</a></span><span class='op'>(</span>size <span class='op'>=</span> <span class='fl'>11</span>, colour <span class='op'>=</span> <span class='st'>"#435969"</span>,</span>
+<span>                                hjust <span class='op'>=</span> <span class='fl'>0</span>, margin <span class='op'>=</span> <span class='fu'><a href='https://ggplot2.tidyverse.org/reference/element.html'>margin</a></span><span class='op'>(</span>t <span class='op'>=</span> <span class='fl'>10</span><span class='op'>)</span><span class='op'>)</span>,</span>
+<span>    axis.text <span class='op'>=</span> <span class='fu'><a href='https://ggplot2.tidyverse.org/reference/element.html'>element_text</a></span><span class='op'>(</span>size <span class='op'>=</span> <span class='fl'>12</span>, colour <span class='op'>=</span> <span class='st'>"#354C5B"</span><span class='op'>)</span>,</span>
+<span>    axis.title <span class='op'>=</span> <span class='fu'><a href='https://ggplot2.tidyverse.org/reference/element.html'>element_text</a></span><span class='op'>(</span>colour <span class='op'>=</span> <span class='va'>ink</span><span class='op'>)</span>,</span>
+<span>    axis.title.x <span class='op'>=</span> <span class='fu'><a href='https://ggplot2.tidyverse.org/reference/element.html'>element_text</a></span><span class='op'>(</span>margin <span class='op'>=</span> <span class='fu'><a href='https://ggplot2.tidyverse.org/reference/element.html'>margin</a></span><span class='op'>(</span>t <span class='op'>=</span> <span class='fl'>7</span><span class='op'>)</span><span class='op'>)</span>,</span>
+<span>    panel.grid.minor <span class='op'>=</span> <span class='fu'><a href='https://ggplot2.tidyverse.org/reference/element.html'>element_blank</a></span><span class='op'>(</span><span class='op'>)</span>,</span>
+<span>    panel.grid.major <span class='op'>=</span> <span class='fu'><a href='https://ggplot2.tidyverse.org/reference/element.html'>element_line</a></span><span class='op'>(</span>colour <span class='op'>=</span> <span class='st'>"#DFE6EA"</span><span class='op'>)</span>,</span>
+<span>    strip.text <span class='op'>=</span> <span class='fu'><a href='https://ggplot2.tidyverse.org/reference/element.html'>element_text</a></span><span class='op'>(</span>size <span class='op'>=</span> <span class='fl'>13</span>, face <span class='op'>=</span> <span class='st'>"bold"</span>, colour <span class='op'>=</span> <span class='va'>ink</span>, hjust <span class='op'>=</span> <span class='fl'>0</span><span class='op'>)</span>,</span>
+<span>    plot.margin <span class='op'>=</span> <span class='fu'><a href='https://ggplot2.tidyverse.org/reference/element.html'>margin</a></span><span class='op'>(</span><span class='fl'>8</span>, <span class='fl'>12</span>, <span class='fl'>8</span>, <span class='fl'>8</span><span class='op'>)</span></span>
+<span>  <span class='op'>)</span></span>
 <span></span>
-<span><span class='co'># plotting the MCMC chains for the modelWorkLifeBalance </span></span>
-<span><span class='fu'>bayesplot</span><span class='fu'>::</span><span class='fu'><a href='https://mc-stan.org/bayesplot/reference/MCMC-traces.html'>mcmc_trace</a></span><span class='op'>(</span></span>
-<span>  <span class='va'>modelWorkLifeBalance</span>,</span>
-<span>  facet_args <span class='op'>=</span> <span class='fu'><a href='https://rdrr.io/r/base/list.html'>list</a></span><span class='op'>(</span>nrow <span class='op'>=</span> <span class='fl'>6</span><span class='op'>)</span></span>
-<span>  <span class='op'>)</span> <span class='op'>+</span></span>
-<span>  <span class='fu'>ggplot2</span><span class='fu'>::</span><span class='fu'><a href='https://ggplot2.tidyverse.org/reference/labs.html'>labs</a></span><span class='op'>(</span></span>
-<span>    title <span class='op'>=</span> <span class='st'>"Plots of the MCMC chains used for estimation of the modelWorkLifeBalance's parameters"</span></span>
-<span>    <span class='op'>)</span></span></code></pre>
+<span><span class='co'># Inspect the four post-warmup chains for each fitted parameter.</span></span>
+<span><span class='va'>trace_plot</span> <span class='op'>&lt;-</span> <span class='kw'>function</span><span class='op'>(</span><span class='va'>fit</span>, <span class='va'>topic</span><span class='op'>)</span> <span class='op'>{</span></span>
+<span>  <span class='va'>pars</span> <span class='op'>&lt;-</span> <span class='fu'><a href='https://rdrr.io/r/base/c.html'>c</a></span><span class='op'>(</span><span class='st'>"b_Intercept"</span>, <span class='st'>"b_elapsedTime"</span>, <span class='st'>"b_pandemicBeforethepandemicoutbreak"</span>,</span>
+<span>            <span class='st'>"b_elapsedTimeAfterPandemic"</span>, <span class='st'>"ar[1]"</span>, <span class='st'>"sigma"</span>, <span class='fu'><a href='https://rdrr.io/r/base/paste.html'>paste0</a></span><span class='op'>(</span><span class='st'>"b_month"</span>, <span class='va'>month.abb</span><span class='op'>[</span><span class='op'>-</span><span class='fl'>1</span><span class='op'>]</span><span class='op'>)</span><span class='op'>)</span></span>
+<span>  <span class='va'>labels</span> <span class='op'>&lt;-</span> <span class='fu'><a href='https://rdrr.io/r/base/c.html'>c</a></span><span class='op'>(</span><span class='st'>"Intercept"</span>, <span class='st'>"Time"</span>, <span class='st'>"Level contrast"</span>, <span class='st'>"Slope change"</span>,</span>
+<span>              <span class='st'>"AR(1)"</span>, <span class='st'>"Residual SD"</span>, <span class='va'>month.abb</span><span class='op'>[</span><span class='op'>-</span><span class='fl'>1</span><span class='op'>]</span><span class='op'>)</span></span>
+<span>  <span class='va'>chains</span> <span class='op'>&lt;-</span> <span class='fu'>posterior</span><span class='fu'>::</span><span class='fu'><a href='https://mc-stan.org/posterior/reference/draws_df.html'>as_draws_df</a></span><span class='op'>(</span><span class='va'>fit</span><span class='op'>)</span> <span class='op'><a href='https://magrittr.tidyverse.org/reference/pipe.html'>%&gt;%</a></span></span>
+<span>    <span class='fu'><a href='https://tibble.tidyverse.org/reference/as_tibble.html'>as_tibble</a></span><span class='op'>(</span><span class='op'>)</span> <span class='op'><a href='https://magrittr.tidyverse.org/reference/pipe.html'>%&gt;%</a></span></span>
+<span>    <span class='fu'><a href='https://dplyr.tidyverse.org/reference/select.html'>select</a></span><span class='op'>(</span><span class='va'>.chain</span>, <span class='va'>.iteration</span>, <span class='fu'><a href='https://tidyselect.r-lib.org/reference/all_of.html'>all_of</a></span><span class='op'>(</span><span class='va'>pars</span><span class='op'>)</span><span class='op'>)</span> <span class='op'><a href='https://magrittr.tidyverse.org/reference/pipe.html'>%&gt;%</a></span></span>
+<span>    <span class='fu'><a href='https://tidyr.tidyverse.org/reference/pivot_longer.html'>pivot_longer</a></span><span class='op'>(</span><span class='fu'><a href='https://tidyselect.r-lib.org/reference/all_of.html'>all_of</a></span><span class='op'>(</span><span class='va'>pars</span><span class='op'>)</span>, names_to <span class='op'>=</span> <span class='st'>"term"</span><span class='op'>)</span> <span class='op'><a href='https://magrittr.tidyverse.org/reference/pipe.html'>%&gt;%</a></span></span>
+<span>    <span class='fu'><a href='https://dplyr.tidyverse.org/reference/mutate.html'>mutate</a></span><span class='op'>(</span>term <span class='op'>=</span> <span class='fu'><a href='https://rdrr.io/r/base/factor.html'>factor</a></span><span class='op'>(</span><span class='va'>term</span>, levels <span class='op'>=</span> <span class='va'>pars</span>, labels <span class='op'>=</span> <span class='va'>labels</span><span class='op'>)</span><span class='op'>)</span></span>
+<span></span>
+<span>  <span class='fu'><a href='https://ggplot2.tidyverse.org/reference/ggplot.html'>ggplot</a></span><span class='op'>(</span><span class='va'>chains</span>, <span class='fu'><a href='https://ggplot2.tidyverse.org/reference/aes.html'>aes</a></span><span class='op'>(</span><span class='va'>.iteration</span>, <span class='va'>value</span>, colour <span class='op'>=</span> <span class='fu'><a href='https://rdrr.io/r/base/factor.html'>factor</a></span><span class='op'>(</span><span class='va'>.chain</span><span class='op'>)</span><span class='op'>)</span><span class='op'>)</span> <span class='op'>+</span></span>
+<span>    <span class='fu'><a href='https://ggplot2.tidyverse.org/reference/geom_path.html'>geom_line</a></span><span class='op'>(</span>linewidth <span class='op'>=</span> <span class='fl'>0.18</span>, alpha <span class='op'>=</span> <span class='fl'>0.45</span><span class='op'>)</span> <span class='op'>+</span></span>
+<span>    <span class='fu'><a href='https://ggplot2.tidyverse.org/reference/facet_wrap.html'>facet_wrap</a></span><span class='op'>(</span><span class='op'>~</span> <span class='va'>term</span>, ncol <span class='op'>=</span> <span class='fl'>3</span>, scales <span class='op'>=</span> <span class='st'>"free_y"</span><span class='op'>)</span> <span class='op'>+</span></span>
+<span>    <span class='fu'><a href='https://ggplot2.tidyverse.org/reference/scale_manual.html'>scale_colour_manual</a></span><span class='op'>(</span>values <span class='op'>=</span> <span class='fu'><a href='https://rdrr.io/r/base/c.html'>c</a></span><span class='op'>(</span><span class='va'>teal</span>, <span class='st'>"#AD481C"</span>, <span class='st'>"#65468D"</span>, <span class='st'>"#3676AE"</span><span class='op'>)</span><span class='op'>)</span> <span class='op'>+</span></span>
+<span>    <span class='fu'><a href='https://ggplot2.tidyverse.org/reference/scale_continuous.html'>scale_x_continuous</a></span><span class='op'>(</span>breaks <span class='op'>=</span> <span class='fu'><a href='https://rdrr.io/r/base/c.html'>c</a></span><span class='op'>(</span><span class='fl'>1</span>, <span class='fl'>1000</span>, <span class='fl'>2000</span><span class='op'>)</span><span class='op'>)</span> <span class='op'>+</span></span>
+<span>    <span class='fu'><a href='https://ggplot2.tidyverse.org/reference/scale_continuous.html'>scale_y_continuous</a></span><span class='op'>(</span>breaks <span class='op'>=</span> <span class='fu'>scales</span><span class='fu'>::</span><span class='fu'><a href='https://scales.r-lib.org/reference/breaks_pretty.html'>breaks_pretty</a></span><span class='op'>(</span>n <span class='op'>=</span> <span class='fl'>3</span><span class='op'>)</span><span class='op'>)</span> <span class='op'>+</span></span>
+<span>    <span class='fu'><a href='https://ggplot2.tidyverse.org/reference/guides.html'>guides</a></span><span class='op'>(</span>colour <span class='op'>=</span> <span class='fu'><a href='https://ggplot2.tidyverse.org/reference/guide_legend.html'>guide_legend</a></span><span class='op'>(</span>override.aes <span class='op'>=</span> <span class='fu'><a href='https://rdrr.io/r/base/list.html'>list</a></span><span class='op'>(</span>linewidth <span class='op'>=</span> <span class='fl'>1.4</span>, alpha <span class='op'>=</span> <span class='fl'>1</span><span class='op'>)</span><span class='op'>)</span><span class='op'>)</span> <span class='op'>+</span></span>
+<span>    <span class='fu'><a href='https://ggplot2.tidyverse.org/reference/labs.html'>labs</a></span><span class='op'>(</span>title <span class='op'>=</span> <span class='fu'><a href='https://rdrr.io/r/base/paste.html'>paste</a></span><span class='op'>(</span><span class='st'>"MCMC chains for"</span>, <span class='va'>topic</span><span class='op'>)</span>, colour <span class='op'>=</span> <span class='st'>"Chain"</span>,</span>
+<span>         x <span class='op'>=</span> <span class='st'>"Iteration after warmup"</span>, y <span class='op'>=</span> <span class='cn'>NULL</span><span class='op'>)</span> <span class='op'>+</span></span>
+<span>    <span class='va'>style</span> <span class='op'>+</span></span>
+<span>    <span class='fu'><a href='https://ggplot2.tidyverse.org/reference/theme.html'>theme</a></span><span class='op'>(</span>legend.position <span class='op'>=</span> <span class='st'>"top"</span>, legend.justification <span class='op'>=</span> <span class='st'>"left"</span>,</span>
+<span>          axis.text <span class='op'>=</span> <span class='fu'><a href='https://ggplot2.tidyverse.org/reference/element.html'>element_text</a></span><span class='op'>(</span>size <span class='op'>=</span> <span class='fl'>10</span><span class='op'>)</span>, panel.grid.major.x <span class='op'>=</span> <span class='fu'><a href='https://ggplot2.tidyverse.org/reference/element.html'>element_blank</a></span><span class='op'>(</span><span class='op'>)</span><span class='op'>)</span></span>
+<span><span class='op'>}</span></span>
+<span></span>
+<span><span class='fu'>trace_plot</span><span class='op'>(</span><span class='va'>modelWorkLifeBalance</span>, <span class='st'>"work-life balance"</span><span class='op'>)</span></span></code></pre>
 </div>
 </details>
-<p><img src="segmentedregression_files/figure-html5/unnamed-chunk-5-1.png" width="1536" /></p>
+<p><img src="segmentedregression_files/figure-html5/unnamed-chunk-5-1.png" alt="Traces for all four chains of the work-life balance model overlap across 2,000 post-warmup iterations." width="662.4" /></p>
 </div>
 <p><em>Graph 1: Trace plots of Markov chains for individual parameters of the modelWorkLifeBalance.</em></p>
 <p><br></p>
@@ -1815,17 +1853,10 @@ Show code
 Show code
 </summary>
 <div class="sourceCode">
-<pre class="sourceCode r"><code class="sourceCode r"><span><span class='co'># plotting the MCMC chains for the modelWellBeing </span></span>
-<span><span class='fu'>bayesplot</span><span class='fu'>::</span><span class='fu'><a href='https://mc-stan.org/bayesplot/reference/MCMC-traces.html'>mcmc_trace</a></span><span class='op'>(</span></span>
-<span>  <span class='va'>modelWellBeing</span>,</span>
-<span>  facet_args <span class='op'>=</span> <span class='fu'><a href='https://rdrr.io/r/base/list.html'>list</a></span><span class='op'>(</span>nrow <span class='op'>=</span> <span class='fl'>6</span><span class='op'>)</span></span>
-<span>  <span class='op'>)</span> <span class='op'>+</span></span>
-<span>  <span class='fu'>ggplot2</span><span class='fu'>::</span><span class='fu'><a href='https://ggplot2.tidyverse.org/reference/labs.html'>labs</a></span><span class='op'>(</span></span>
-<span>    title <span class='op'>=</span> <span class='st'>"Plots of the MCMC chains used for estimation of the modelWellBeing's parameters"</span></span>
-<span>    <span class='op'>)</span></span></code></pre>
+<pre class="sourceCode r"><code class="sourceCode r"><span><span class='fu'>trace_plot</span><span class='op'>(</span><span class='va'>modelWellBeing</span>, <span class='st'>"well-being"</span><span class='op'>)</span></span></code></pre>
 </div>
 </details>
-<p><img src="segmentedregression_files/figure-html5/unnamed-chunk-6-1.png" width="1536" /></p>
+<p><img src="segmentedregression_files/figure-html5/unnamed-chunk-6-1.png" alt="Four overlapping chains for the well-being model show no sustained separation over 2,000 post-warmup iterations." width="662.4" /></p>
 </div>
 <p><em>Graph 2: Trace plots of Markov chains for individual parameters of the modelWellBeing.</em></p>
 <p><br></p>
@@ -1836,21 +1867,38 @@ Show code
 Show code
 </summary>
 <div class="sourceCode">
-<pre class="sourceCode r"><code class="sourceCode r"><span><span class='co'># investigating modelWorkLifeBalance fit</span></span>
+<pre class="sourceCode r"><code class="sourceCode r"><span><span class='co'># Compare the observed search data with 1,000 replicated series.</span></span>
+<span><span class='va'>check_fit</span> <span class='op'>&lt;-</span> <span class='kw'>function</span><span class='op'>(</span><span class='va'>fit</span>, <span class='va'>topic</span><span class='op'>)</span> <span class='op'>{</span></span>
+<span>  <span class='fu'><a href='https://rdrr.io/r/base/Random.html'>set.seed</a></span><span class='op'>(</span><span class='fl'>12345</span><span class='op'>)</span></span>
+<span>  <span class='va'>sims</span> <span class='op'>&lt;-</span> <span class='fu'><a href='https://mc-stan.org/rstantools/reference/posterior_predict.html'>posterior_predict</a></span><span class='op'>(</span><span class='va'>fit</span>, ndraws <span class='op'>=</span> <span class='fl'>1000</span><span class='op'>)</span></span>
+<span>  <span class='va'>observed</span> <span class='op'>&lt;-</span> <span class='va'>fit</span><span class='op'>$</span><span class='va'>data</span><span class='op'>[[</span><span class='fu'><a href='https://rdrr.io/r/base/allnames.html'>all.vars</a></span><span class='op'>(</span><span class='fu'><a href='https://rdrr.io/r/stats/formula.html'>formula</a></span><span class='op'>(</span><span class='va'>fit</span><span class='op'>)</span><span class='op'>$</span><span class='va'>formula</span><span class='op'>)</span><span class='op'>[</span><span class='fl'>1</span><span class='op'>]</span><span class='op'>]</span><span class='op'>]</span></span>
+<span>  <span class='va'>bw</span> <span class='op'>&lt;-</span> <span class='fu'><a href='https://rdrr.io/r/stats/bandwidth.html'>bw.nrd0</a></span><span class='op'>(</span><span class='va'>observed</span><span class='op'>)</span></span>
+<span>  <span class='va'>curve_at</span> <span class='op'>&lt;-</span> <span class='kw'>function</span><span class='op'>(</span><span class='va'>x</span><span class='op'>)</span> <span class='fu'><a href='https://rdrr.io/r/stats/density.html'>density</a></span><span class='op'>(</span><span class='va'>x</span>, bw <span class='op'>=</span> <span class='va'>bw</span>, from <span class='op'>=</span> <span class='fl'>0</span>, to <span class='op'>=</span> <span class='fl'>100</span>, n <span class='op'>=</span> <span class='fl'>512</span><span class='op'>)</span><span class='op'>$</span><span class='va'>y</span></span>
+<span>  <span class='va'>curves</span> <span class='op'>&lt;-</span> <span class='fu'><a href='https://rdrr.io/r/base/apply.html'>apply</a></span><span class='op'>(</span><span class='va'>sims</span>, <span class='fl'>1</span>, <span class='va'>curve_at</span><span class='op'>)</span></span>
+<span>  <span class='va'>limits</span> <span class='op'>&lt;-</span> <span class='fu'><a href='https://rdrr.io/r/base/apply.html'>apply</a></span><span class='op'>(</span><span class='va'>curves</span>, <span class='fl'>1</span>, <span class='va'>quantile</span>, probs <span class='op'>=</span> <span class='fu'><a href='https://rdrr.io/r/base/c.html'>c</a></span><span class='op'>(</span><span class='fl'>0.05</span>, <span class='fl'>0.5</span>, <span class='fl'>0.95</span><span class='op'>)</span><span class='op'>)</span></span>
+<span>  <span class='va'>data</span> <span class='op'>&lt;-</span> <span class='fu'><a href='https://tibble.tidyverse.org/reference/tibble.html'>tibble</a></span><span class='op'>(</span>index <span class='op'>=</span> <span class='fu'><a href='https://rdrr.io/r/base/seq.html'>seq</a></span><span class='op'>(</span><span class='fl'>0</span>, <span class='fl'>100</span>, length.out <span class='op'>=</span> <span class='fl'>512</span><span class='op'>)</span>,</span>
+<span>                 observed <span class='op'>=</span> <span class='fu'>curve_at</span><span class='op'>(</span><span class='va'>observed</span><span class='op'>)</span>, low <span class='op'>=</span> <span class='va'>limits</span><span class='op'>[</span><span class='fl'>1</span>, <span class='op'>]</span>,</span>
+<span>                 middle <span class='op'>=</span> <span class='va'>limits</span><span class='op'>[</span><span class='fl'>2</span>, <span class='op'>]</span>, high <span class='op'>=</span> <span class='va'>limits</span><span class='op'>[</span><span class='fl'>3</span>, <span class='op'>]</span><span class='op'>)</span></span>
 <span></span>
-<span><span class='co'># specifying the number of samples</span></span>
-<span><span class='va'>nsamples</span> <span class='op'>=</span> <span class='fl'>1000</span></span>
+<span>  <span class='fu'><a href='https://ggplot2.tidyverse.org/reference/ggplot.html'>ggplot</a></span><span class='op'>(</span><span class='va'>data</span>, <span class='fu'><a href='https://ggplot2.tidyverse.org/reference/aes.html'>aes</a></span><span class='op'>(</span><span class='va'>index</span><span class='op'>)</span><span class='op'>)</span> <span class='op'>+</span></span>
+<span>    <span class='fu'><a href='https://ggplot2.tidyverse.org/reference/geom_ribbon.html'>geom_ribbon</a></span><span class='op'>(</span><span class='fu'><a href='https://ggplot2.tidyverse.org/reference/aes.html'>aes</a></span><span class='op'>(</span>ymin <span class='op'>=</span> <span class='va'>low</span>, ymax <span class='op'>=</span> <span class='va'>high</span><span class='op'>)</span>, fill <span class='op'>=</span> <span class='st'>"#C7DFEA"</span><span class='op'>)</span> <span class='op'>+</span></span>
+<span>    <span class='fu'><a href='https://ggplot2.tidyverse.org/reference/geom_path.html'>geom_line</a></span><span class='op'>(</span><span class='fu'><a href='https://ggplot2.tidyverse.org/reference/aes.html'>aes</a></span><span class='op'>(</span>y <span class='op'>=</span> <span class='va'>middle</span>, colour <span class='op'>=</span> <span class='st'>"Simulated median"</span><span class='op'>)</span>, linewidth <span class='op'>=</span> <span class='fl'>0.9</span>,</span>
+<span>              linetype <span class='op'>=</span> <span class='st'>"dashed"</span><span class='op'>)</span> <span class='op'>+</span></span>
+<span>    <span class='fu'><a href='https://ggplot2.tidyverse.org/reference/geom_path.html'>geom_line</a></span><span class='op'>(</span><span class='fu'><a href='https://ggplot2.tidyverse.org/reference/aes.html'>aes</a></span><span class='op'>(</span>y <span class='op'>=</span> <span class='va'>observed</span>, colour <span class='op'>=</span> <span class='st'>"Observed"</span><span class='op'>)</span>, linewidth <span class='op'>=</span> <span class='fl'>1.2</span><span class='op'>)</span> <span class='op'>+</span></span>
+<span>    <span class='fu'><a href='https://ggplot2.tidyverse.org/reference/scale_manual.html'>scale_colour_manual</a></span><span class='op'>(</span>values <span class='op'>=</span> <span class='fu'><a href='https://rdrr.io/r/base/c.html'>c</a></span><span class='op'>(</span><span class='st'>"Observed"</span> <span class='op'>=</span> <span class='va'>teal</span>, <span class='st'>"Simulated median"</span> <span class='op'>=</span> <span class='st'>"#3D5672"</span><span class='op'>)</span><span class='op'>)</span> <span class='op'>+</span></span>
+<span>    <span class='fu'><a href='https://ggplot2.tidyverse.org/reference/scale_continuous.html'>scale_x_continuous</a></span><span class='op'>(</span>breaks <span class='op'>=</span> <span class='fu'><a href='https://rdrr.io/r/base/seq.html'>seq</a></span><span class='op'>(</span><span class='fl'>0</span>, <span class='fl'>100</span>, <span class='fl'>20</span><span class='op'>)</span><span class='op'>)</span> <span class='op'>+</span></span>
+<span>    <span class='fu'><a href='https://ggplot2.tidyverse.org/reference/labs.html'>labs</a></span><span class='op'>(</span>title <span class='op'>=</span> <span class='fu'><a href='https://rdrr.io/r/base/paste.html'>paste</a></span><span class='op'>(</span><span class='st'>"Model check for"</span>, <span class='va'>topic</span><span class='op'>)</span>,</span>
+<span>         subtitle <span class='op'>=</span> <span class='st'>"Shading covers the middle 90% of 1,000 simulated densities at each point."</span>,</span>
+<span>         colour <span class='op'>=</span> <span class='cn'>NULL</span>, x <span class='op'>=</span> <span class='st'>"Google Trends index"</span>, y <span class='op'>=</span> <span class='st'>"Density"</span><span class='op'>)</span> <span class='op'>+</span></span>
+<span>    <span class='va'>style</span> <span class='op'>+</span></span>
+<span>    <span class='fu'><a href='https://ggplot2.tidyverse.org/reference/theme.html'>theme</a></span><span class='op'>(</span>legend.position <span class='op'>=</span> <span class='st'>"top"</span>, legend.justification <span class='op'>=</span> <span class='st'>"left"</span>,</span>
+<span>          legend.margin <span class='op'>=</span> <span class='fu'><a href='https://ggplot2.tidyverse.org/reference/element.html'>margin</a></span><span class='op'>(</span><span class='fl'>0</span>, <span class='fl'>0</span>, <span class='fl'>6</span>, <span class='fl'>0</span><span class='op'>)</span>, panel.grid.major.x <span class='op'>=</span> <span class='fu'><a href='https://ggplot2.tidyverse.org/reference/element.html'>element_blank</a></span><span class='op'>(</span><span class='op'>)</span><span class='op'>)</span></span>
+<span><span class='op'>}</span></span>
 <span></span>
-<span><span class='fu'>brms</span><span class='fu'>::</span><span class='fu'><a href='https://mc-stan.org/bayesplot/reference/pp_check.html'>pp_check</a></span><span class='op'>(</span></span>
-<span>  <span class='va'>modelWorkLifeBalance</span>, </span>
-<span>  nsamples <span class='op'>=</span> <span class='va'>nsamples</span></span>
-<span>  <span class='op'>)</span> <span class='op'>+</span> </span>
-<span>  <span class='fu'>ggplot2</span><span class='fu'>::</span><span class='fu'><a href='https://ggplot2.tidyverse.org/reference/labs.html'>labs</a></span><span class='op'>(</span></span>
-<span>    title <span class='op'>=</span> <span class='fu'>stringr</span><span class='fu'>::</span><span class='fu'><a href='https://stringr.tidyverse.org/reference/str_glue.html'>str_glue</a></span><span class='op'>(</span><span class='st'>"Posterior predictive checks for modelWorkLifeBalance (using {nsamples} samples)"</span><span class='op'>)</span></span>
-<span>    <span class='op'>)</span></span></code></pre>
+<span><span class='fu'>check_fit</span><span class='op'>(</span><span class='va'>modelWorkLifeBalance</span>, <span class='st'>"work-life balance"</span><span class='op'>)</span></span></code></pre>
 </div>
 </details>
-<p><img src="segmentedregression_files/figure-html5/unnamed-chunk-7-1.png" width="768" /></p>
+<p><img src="segmentedregression_files/figure-html5/unnamed-chunk-7-1.png" alt="Distribution of observed work-life balance search interest compared with 1,000 simulated series and their pointwise 90% ranges." width="662.4" /></p>
 </div>
 <p><em>Graph 3: Posterior predictive checks comparing simulated/replicated data under the fitted modelWorkLifeBalance with the observed data.</em></p>
 <p><br></p>
@@ -1860,21 +1908,10 @@ Show code
 Show code
 </summary>
 <div class="sourceCode">
-<pre class="sourceCode r"><code class="sourceCode r"><span><span class='co'># investigating modelWellBeing fit</span></span>
-<span></span>
-<span><span class='co'># specifying the number of samples</span></span>
-<span><span class='va'>nsamples</span> <span class='op'>=</span> <span class='fl'>1000</span></span>
-<span></span>
-<span><span class='fu'>brms</span><span class='fu'>::</span><span class='fu'><a href='https://mc-stan.org/bayesplot/reference/pp_check.html'>pp_check</a></span><span class='op'>(</span></span>
-<span>  <span class='va'>modelWellBeing</span>, </span>
-<span>  nsamples <span class='op'>=</span> <span class='va'>nsamples</span></span>
-<span>  <span class='op'>)</span> <span class='op'>+</span> </span>
-<span>  <span class='fu'>ggplot2</span><span class='fu'>::</span><span class='fu'><a href='https://ggplot2.tidyverse.org/reference/labs.html'>labs</a></span><span class='op'>(</span></span>
-<span>    title <span class='op'>=</span> <span class='fu'>stringr</span><span class='fu'>::</span><span class='fu'><a href='https://stringr.tidyverse.org/reference/str_glue.html'>str_glue</a></span><span class='op'>(</span><span class='st'>"Posterior predictive checks for modelWellBeing (using {nsamples} samples)"</span><span class='op'>)</span></span>
-<span>    <span class='op'>)</span></span></code></pre>
+<pre class="sourceCode r"><code class="sourceCode r"><span><span class='fu'>check_fit</span><span class='op'>(</span><span class='va'>modelWellBeing</span>, <span class='st'>"well-being"</span><span class='op'>)</span></span></code></pre>
 </div>
 </details>
-<p><img src="segmentedregression_files/figure-html5/unnamed-chunk-8-1.png" width="768" /></p>
+<p><img src="segmentedregression_files/figure-html5/unnamed-chunk-8-1.png" alt="Distribution of observed well-being search interest compared with 1,000 simulated series and their pointwise 90% ranges." width="662.4" /></p>
 </div>
 <p><em>Graph 4: Posterior predictive checks comparing simulated/replicated data under the fitted modelWellBeing with the observed data.</em></p>
 <p><br></p>
@@ -1887,34 +1924,44 @@ Show code
 Show code
 </summary>
 <div class="sourceCode">
-<pre class="sourceCode r"><code class="sourceCode r"><span><span class='co'># uploading library for </span></span>
-<span><span class='kw'><a href='https://rdrr.io/r/base/library.html'>library</a></span><span class='op'>(</span><span class='va'><a href='https://mjskay.github.io/tidybayes/'>tidybayes</a></span><span class='op'>)</span></span>
+<pre class="sourceCode r"><code class="sourceCode r"><span><span class='co'># The level coefficient is coded as before minus after.</span></span>
+<span><span class='co'># The slope coefficient is the change in trend after the outbreak.</span></span>
+<span><span class='va'>posterior_plot</span> <span class='op'>&lt;-</span> <span class='kw'>function</span><span class='op'>(</span><span class='va'>fit</span>, <span class='va'>topic</span>, <span class='va'>slope</span> <span class='op'>=</span> <span class='cn'>FALSE</span><span class='op'>)</span> <span class='op'>{</span></span>
+<span>  <span class='va'>term</span> <span class='op'>&lt;-</span> <span class='kw'>if</span> <span class='op'>(</span><span class='va'>slope</span><span class='op'>)</span> <span class='st'>"b_elapsedTimeAfterPandemic"</span> <span class='kw'>else</span> <span class='st'>"b_pandemicBeforethepandemicoutbreak"</span></span>
+<span>  <span class='va'>draws</span> <span class='op'>&lt;-</span> <span class='fu'><a href='https://rdrr.io/r/base/as.data.frame.html'>as.data.frame</a></span><span class='op'>(</span><span class='va'>fit</span><span class='op'>)</span><span class='op'>[[</span><span class='va'>term</span><span class='op'>]</span><span class='op'>]</span></span>
+<span>  <span class='va'>limits</span> <span class='op'>&lt;-</span> <span class='fu'><a href='https://rdrr.io/r/stats/quantile.html'>quantile</a></span><span class='op'>(</span><span class='va'>draws</span>, <span class='fu'><a href='https://rdrr.io/r/base/c.html'>c</a></span><span class='op'>(</span><span class='fl'>0.025</span>, <span class='fl'>0.975</span><span class='op'>)</span><span class='op'>)</span></span>
+<span>  <span class='va'>center</span> <span class='op'>&lt;-</span> <span class='fu'><a href='https://rdrr.io/r/base/mean.html'>mean</a></span><span class='op'>(</span><span class='va'>draws</span><span class='op'>)</span></span>
+<span>  <span class='va'>window</span> <span class='op'>&lt;-</span> <span class='kw'>if</span> <span class='op'>(</span><span class='va'>slope</span><span class='op'>)</span> <span class='fu'><a href='https://rdrr.io/r/base/c.html'>c</a></span><span class='op'>(</span><span class='op'>-</span><span class='fl'>7</span>, <span class='fl'>7</span><span class='op'>)</span> <span class='kw'>else</span> <span class='fu'><a href='https://rdrr.io/r/base/c.html'>c</a></span><span class='op'>(</span><span class='op'>-</span><span class='fl'>55</span>, <span class='fl'>30</span><span class='op'>)</span></span>
+<span>  <span class='va'>curve</span> <span class='op'>&lt;-</span> <span class='fu'><a href='https://rdrr.io/r/stats/density.html'>density</a></span><span class='op'>(</span><span class='va'>draws</span>, n <span class='op'>=</span> <span class='fl'>1024</span>, from <span class='op'>=</span> <span class='va'>window</span><span class='op'>[</span><span class='fl'>1</span><span class='op'>]</span>, to <span class='op'>=</span> <span class='va'>window</span><span class='op'>[</span><span class='fl'>2</span><span class='op'>]</span><span class='op'>)</span></span>
+<span>  <span class='va'>df</span> <span class='op'>&lt;-</span> <span class='fu'><a href='https://tibble.tidyverse.org/reference/tibble.html'>tibble</a></span><span class='op'>(</span>value <span class='op'>=</span> <span class='va'>curve</span><span class='op'>$</span><span class='va'>x</span>, density <span class='op'>=</span> <span class='va'>curve</span><span class='op'>$</span><span class='va'>y</span><span class='op'>)</span></span>
+<span>  <span class='va'>title</span> <span class='op'>&lt;-</span> <span class='kw'>if</span> <span class='op'>(</span><span class='va'>slope</span><span class='op'>)</span> <span class='st'>"Slope change"</span> <span class='kw'>else</span> <span class='st'>"Level contrast"</span></span>
+<span>  <span class='va'>axis</span> <span class='op'>&lt;-</span> <span class='kw'>if</span> <span class='op'>(</span><span class='va'>slope</span><span class='op'>)</span> <span class='st'>"Change in Google Trends points per month"</span> <span class='kw'>else</span></span>
+<span>    <span class='st'>"Google Trends points before minus after the outbreak"</span></span>
+<span>  <span class='va'>note</span> <span class='op'>&lt;-</span> <span class='kw'>if</span> <span class='op'>(</span><span class='va'>slope</span><span class='op'>)</span> <span class='st'>"Positive values indicate a higher monthly slope after the outbreak."</span> <span class='kw'>else</span></span>
+<span>    <span class='st'>"Negative values indicate higher search interest after the outbreak."</span></span>
+<span>  <span class='va'>stats</span> <span class='op'>&lt;-</span> <span class='fu'><a href='https://rdrr.io/r/base/sprintf.html'>sprintf</a></span><span class='op'>(</span><span class='st'>"Mean %.2f     95%% credible interval from %.2f to %.2f"</span>,</span>
+<span>                   <span class='va'>center</span>, <span class='va'>limits</span><span class='op'>[</span><span class='fl'>1</span><span class='op'>]</span>, <span class='va'>limits</span><span class='op'>[</span><span class='fl'>2</span><span class='op'>]</span><span class='op'>)</span></span>
 <span></span>
-<span><span class='co'># visualizing posterior distribution of the pandemicBeforethepandemicoutbreak parameter in the modelWorkLifeBalance</span></span>
-<span><span class='va'>modelWorkLifeBalance</span> <span class='op'><a href='https://magrittr.tidyverse.org/reference/pipe.html'>%&gt;%</a></span></span>
-<span>  <span class='fu'>tidybayes</span><span class='fu'>::</span><span class='fu'><a href='https://mjskay.github.io/tidybayes/reference/spread_draws.html'>gather_draws</a></span><span class='op'>(</span></span>
-<span>    <span class='va'>b_pandemicBeforethepandemicoutbreak</span></span>
-<span>    <span class='op'>)</span> <span class='op'><a href='https://magrittr.tidyverse.org/reference/pipe.html'>%&gt;%</a></span></span>
-<span>  <span class='fu'>dplyr</span><span class='fu'>::</span><span class='fu'><a href='https://dplyr.tidyverse.org/reference/mutate.html'>mutate</a></span><span class='op'>(</span></span>
-<span>    .variable <span class='op'>=</span> <span class='fu'><a href='https://rdrr.io/r/base/factor.html'>factor</a></span><span class='op'>(</span></span>
-<span>      <span class='va'>.variable</span>, </span>
-<span>      levels <span class='op'>=</span> <span class='fu'><a href='https://rdrr.io/r/base/c.html'>c</a></span><span class='op'>(</span><span class='st'>"b_pandemicBeforethepandemicoutbreak"</span><span class='op'>)</span>, </span>
-<span>      ordered <span class='op'>=</span> <span class='cn'>TRUE</span></span>
-<span>      <span class='op'>)</span></span>
-<span>    <span class='op'>)</span> <span class='op'><a href='https://magrittr.tidyverse.org/reference/pipe.html'>%&gt;%</a></span></span>
-<span>  <span class='fu'>dplyr</span><span class='fu'>::</span><span class='fu'><a href='https://dplyr.tidyverse.org/reference/rename.html'>rename</a></span><span class='op'>(</span>value <span class='op'>=</span> <span class='va'>.value</span><span class='op'>)</span> <span class='op'><a href='https://magrittr.tidyverse.org/reference/pipe.html'>%&gt;%</a></span></span>
-<span>  <span class='fu'>ggplot2</span><span class='fu'>::</span><span class='fu'><a href='https://ggplot2.tidyverse.org/reference/ggplot.html'>ggplot</a></span><span class='op'>(</span></span>
-<span>    <span class='fu'><a href='https://ggplot2.tidyverse.org/reference/aes.html'>aes</a></span><span class='op'>(</span>x <span class='op'>=</span> <span class='va'>value</span><span class='op'>)</span></span>
-<span>    <span class='op'>)</span> <span class='op'>+</span></span>
-<span>  <span class='fu'>ggplot2</span><span class='fu'>::</span><span class='fu'><a href='https://ggplot2.tidyverse.org/reference/geom_density.html'>geom_density</a></span><span class='op'>(</span></span>
-<span>    fill <span class='op'>=</span> <span class='st'>"lightblue"</span></span>
-<span>  <span class='op'>)</span> <span class='op'>+</span></span>
-<span>  <span class='fu'>ggplot2</span><span class='fu'>::</span><span class='fu'><a href='https://ggplot2.tidyverse.org/reference/labs.html'>labs</a></span><span class='op'>(</span></span>
-<span>    title <span class='op'>=</span> <span class='st'>"Posterior distribution of the pandemicBeforethepandemicoutbreak parameter\nin the modelWorkLifeBalance"</span></span>
-<span>    <span class='op'>)</span></span></code></pre>
+<span>  <span class='fu'><a href='https://ggplot2.tidyverse.org/reference/ggplot.html'>ggplot</a></span><span class='op'>(</span><span class='va'>df</span>, <span class='fu'><a href='https://ggplot2.tidyverse.org/reference/aes.html'>aes</a></span><span class='op'>(</span><span class='va'>value</span>, <span class='va'>density</span><span class='op'>)</span><span class='op'>)</span> <span class='op'>+</span></span>
+<span>    <span class='fu'><a href='https://ggplot2.tidyverse.org/reference/geom_ribbon.html'>geom_area</a></span><span class='op'>(</span>fill <span class='op'>=</span> <span class='st'>"#DCE6EB"</span><span class='op'>)</span> <span class='op'>+</span></span>
+<span>    <span class='fu'><a href='https://ggplot2.tidyverse.org/reference/geom_ribbon.html'>geom_area</a></span><span class='op'>(</span>data <span class='op'>=</span> <span class='fu'><a href='https://dplyr.tidyverse.org/reference/filter.html'>filter</a></span><span class='op'>(</span><span class='va'>df</span>, <span class='fu'><a href='https://dplyr.tidyverse.org/reference/between.html'>between</a></span><span class='op'>(</span><span class='va'>value</span>, <span class='va'>limits</span><span class='op'>[</span><span class='fl'>1</span><span class='op'>]</span>, <span class='va'>limits</span><span class='op'>[</span><span class='fl'>2</span><span class='op'>]</span><span class='op'>)</span><span class='op'>)</span>, fill <span class='op'>=</span> <span class='st'>"#79BDB2"</span><span class='op'>)</span> <span class='op'>+</span></span>
+<span>    <span class='fu'><a href='https://ggplot2.tidyverse.org/reference/geom_path.html'>geom_line</a></span><span class='op'>(</span>colour <span class='op'>=</span> <span class='va'>teal</span>, linewidth <span class='op'>=</span> <span class='fl'>0.8</span><span class='op'>)</span> <span class='op'>+</span></span>
+<span>    <span class='fu'><a href='https://ggplot2.tidyverse.org/reference/geom_abline.html'>geom_vline</a></span><span class='op'>(</span>xintercept <span class='op'>=</span> <span class='fl'>0</span>, linetype <span class='op'>=</span> <span class='st'>"dashed"</span>, colour <span class='op'>=</span> <span class='va'>ink</span>, linewidth <span class='op'>=</span> <span class='fl'>0.7</span><span class='op'>)</span> <span class='op'>+</span></span>
+<span>    <span class='fu'><a href='https://ggplot2.tidyverse.org/reference/geom_abline.html'>geom_vline</a></span><span class='op'>(</span>xintercept <span class='op'>=</span> <span class='va'>center</span>, colour <span class='op'>=</span> <span class='va'>teal</span>, linewidth <span class='op'>=</span> <span class='fl'>0.9</span><span class='op'>)</span> <span class='op'>+</span></span>
+<span>    <span class='fu'><a href='https://ggplot2.tidyverse.org/reference/scale_continuous.html'>scale_x_continuous</a></span><span class='op'>(</span>breaks <span class='op'>=</span> <span class='kw'>if</span> <span class='op'>(</span><span class='va'>slope</span><span class='op'>)</span> <span class='fu'><a href='https://rdrr.io/r/base/seq.html'>seq</a></span><span class='op'>(</span><span class='op'>-</span><span class='fl'>6</span>, <span class='fl'>6</span>, <span class='fl'>2</span><span class='op'>)</span> <span class='kw'>else</span> <span class='fu'><a href='https://rdrr.io/r/base/seq.html'>seq</a></span><span class='op'>(</span><span class='op'>-</span><span class='fl'>50</span>, <span class='fl'>30</span>, <span class='fl'>10</span><span class='op'>)</span>,</span>
+<span>                       expand <span class='op'>=</span> <span class='fu'><a href='https://rdrr.io/r/base/c.html'>c</a></span><span class='op'>(</span><span class='fl'>0</span>, <span class='fl'>0</span><span class='op'>)</span><span class='op'>)</span> <span class='op'>+</span></span>
+<span>    <span class='fu'><a href='https://ggplot2.tidyverse.org/reference/scale_continuous.html'>scale_y_continuous</a></span><span class='op'>(</span>breaks <span class='op'>=</span> <span class='cn'>NULL</span>, expand <span class='op'>=</span> <span class='fu'><a href='https://ggplot2.tidyverse.org/reference/expansion.html'>expansion</a></span><span class='op'>(</span>mult <span class='op'>=</span> <span class='fu'><a href='https://rdrr.io/r/base/c.html'>c</a></span><span class='op'>(</span><span class='fl'>0</span>, <span class='fl'>0.04</span><span class='op'>)</span><span class='op'>)</span><span class='op'>)</span> <span class='op'>+</span></span>
+<span>    <span class='fu'><a href='https://ggplot2.tidyverse.org/reference/labs.html'>labs</a></span><span class='op'>(</span>title <span class='op'>=</span> <span class='fu'><a href='https://rdrr.io/r/base/paste.html'>paste</a></span><span class='op'>(</span><span class='va'>title</span>, <span class='st'>"for"</span>, <span class='va'>topic</span><span class='op'>)</span>, subtitle <span class='op'>=</span> <span class='va'>stats</span>,</span>
+<span>         x <span class='op'>=</span> <span class='va'>axis</span>, y <span class='op'>=</span> <span class='cn'>NULL</span>, caption <span class='op'>=</span> <span class='va'>note</span><span class='op'>)</span> <span class='op'>+</span></span>
+<span>    <span class='va'>style</span> <span class='op'>+</span></span>
+<span>    <span class='fu'><a href='https://ggplot2.tidyverse.org/reference/theme.html'>theme</a></span><span class='op'>(</span>plot.subtitle <span class='op'>=</span> <span class='fu'><a href='https://ggplot2.tidyverse.org/reference/element.html'>element_text</a></span><span class='op'>(</span>colour <span class='op'>=</span> <span class='va'>teal</span>, face <span class='op'>=</span> <span class='st'>"bold"</span><span class='op'>)</span>,</span>
+<span>          panel.grid.major <span class='op'>=</span> <span class='fu'><a href='https://ggplot2.tidyverse.org/reference/element.html'>element_blank</a></span><span class='op'>(</span><span class='op'>)</span><span class='op'>)</span></span>
+<span><span class='op'>}</span></span>
+<span></span>
+<span><span class='fu'>posterior_plot</span><span class='op'>(</span><span class='va'>modelWorkLifeBalance</span>, <span class='st'>"work-life balance"</span><span class='op'>)</span></span></code></pre>
 </div>
 </details>
-<p><img src="segmentedregression_files/figure-html5/unnamed-chunk-9-1.png" width="768" /></p>
+<p><img src="segmentedregression_files/figure-html5/unnamed-chunk-9-1.png" alt="The work-life balance level contrast is about minus 14 index points. Its 95% credible interval crosses zero." width="662.4" /></p>
 </div>
 <p><em>Graph 5: Visualization of the posterior distribution of the <code>pandemicBeforethepandemicoutbreak</code> parameter in the modelWorkLifeBalance.</em></p>
 <p><br></p>
@@ -1924,31 +1971,10 @@ Show code
 Show code
 </summary>
 <div class="sourceCode">
-<pre class="sourceCode r"><code class="sourceCode r"><span><span class='co'># visualizing posterior distribution of the pandemicBeforethepandemicoutbreak parameter in the modelWellBeing</span></span>
-<span><span class='va'>modelWellBeing</span> <span class='op'><a href='https://magrittr.tidyverse.org/reference/pipe.html'>%&gt;%</a></span></span>
-<span>  <span class='fu'>tidybayes</span><span class='fu'>::</span><span class='fu'><a href='https://mjskay.github.io/tidybayes/reference/spread_draws.html'>gather_draws</a></span><span class='op'>(</span></span>
-<span>    <span class='va'>b_pandemicBeforethepandemicoutbreak</span></span>
-<span>    <span class='op'>)</span> <span class='op'><a href='https://magrittr.tidyverse.org/reference/pipe.html'>%&gt;%</a></span></span>
-<span>  <span class='fu'>dplyr</span><span class='fu'>::</span><span class='fu'><a href='https://dplyr.tidyverse.org/reference/mutate.html'>mutate</a></span><span class='op'>(</span></span>
-<span>    .variable <span class='op'>=</span> <span class='fu'><a href='https://rdrr.io/r/base/factor.html'>factor</a></span><span class='op'>(</span></span>
-<span>      <span class='va'>.variable</span>, </span>
-<span>      levels <span class='op'>=</span> <span class='fu'><a href='https://rdrr.io/r/base/c.html'>c</a></span><span class='op'>(</span><span class='st'>"b_pandemicBeforethepandemicoutbreak"</span><span class='op'>)</span>, </span>
-<span>      ordered <span class='op'>=</span> <span class='cn'>TRUE</span></span>
-<span>      <span class='op'>)</span></span>
-<span>    <span class='op'>)</span> <span class='op'><a href='https://magrittr.tidyverse.org/reference/pipe.html'>%&gt;%</a></span></span>
-<span>  <span class='fu'>dplyr</span><span class='fu'>::</span><span class='fu'><a href='https://dplyr.tidyverse.org/reference/rename.html'>rename</a></span><span class='op'>(</span>value <span class='op'>=</span> <span class='va'>.value</span><span class='op'>)</span> <span class='op'><a href='https://magrittr.tidyverse.org/reference/pipe.html'>%&gt;%</a></span></span>
-<span>  <span class='fu'>ggplot2</span><span class='fu'>::</span><span class='fu'><a href='https://ggplot2.tidyverse.org/reference/ggplot.html'>ggplot</a></span><span class='op'>(</span></span>
-<span>    <span class='fu'><a href='https://ggplot2.tidyverse.org/reference/aes.html'>aes</a></span><span class='op'>(</span>x <span class='op'>=</span> <span class='va'>value</span><span class='op'>)</span></span>
-<span>    <span class='op'>)</span> <span class='op'>+</span></span>
-<span>  <span class='fu'>ggplot2</span><span class='fu'>::</span><span class='fu'><a href='https://ggplot2.tidyverse.org/reference/geom_density.html'>geom_density</a></span><span class='op'>(</span></span>
-<span>    fill <span class='op'>=</span> <span class='st'>"lightblue"</span></span>
-<span>  <span class='op'>)</span> <span class='op'>+</span></span>
-<span>  <span class='fu'>ggplot2</span><span class='fu'>::</span><span class='fu'><a href='https://ggplot2.tidyverse.org/reference/labs.html'>labs</a></span><span class='op'>(</span></span>
-<span>    title <span class='op'>=</span> <span class='st'>"Posterior distribution of the pandemicBeforethepandemicoutbreak parameter\nin the modelWellBeing"</span></span>
-<span>    <span class='op'>)</span></span></code></pre>
+<pre class="sourceCode r"><code class="sourceCode r"><span><span class='fu'>posterior_plot</span><span class='op'>(</span><span class='va'>modelWellBeing</span>, <span class='st'>"well-being"</span><span class='op'>)</span></span></code></pre>
 </div>
 </details>
-<p><img src="segmentedregression_files/figure-html5/unnamed-chunk-10-1.png" width="768" /></p>
+<p><img src="segmentedregression_files/figure-html5/unnamed-chunk-10-1.png" alt="The well-being level contrast is about minus 21 points. Its 95% credible interval lies entirely below zero." width="662.4" /></p>
 </div>
 <p><em>Graph 6: Visualization of the posterior distribution of the <code>pandemicBeforethepandemicoutbreak</code> parameter in the modelWellBeing.</em></p>
 <p><br></p>
@@ -1963,56 +1989,56 @@ Show code
 <span><span class='fu'><a href='https://rdrr.io/r/base/summary.html'>summary</a></span><span class='op'>(</span><span class='va'>modelWorkLifeBalance</span><span class='op'>)</span></span></code></pre>
 </div>
 </details>
-<pre><code> Family: gaussian 
-  Links: mu = identity; sigma = identity 
-Formula: workLifeBalance | trunc(lb = 0, ub = 100) ~ elapsedTime + pandemic + elapsedTimeAfterPandemic + month + ar(p = 1) 
-   Data: dfAll (Number of observations: 132) 
+<pre><code> Family: gaussian
+  Links: mu = identity
+Formula: workLifeBalance | trunc(lb = 0, ub = 100) ~ elapsedTime + pandemic + elapsedTimeAfterPandemic + month + ar(p = 1)
+   Data: dfAll (Number of observations: 132)
   Draws: 4 chains, each with iter = 3000; warmup = 1000; thin = 1;
          total post-warmup draws = 8000
 
 Correlation Structures:
       Estimate Est.Error l-95% CI u-95% CI Rhat Bulk_ESS Tail_ESS
-ar[1]     0.21      0.09     0.03     0.40 1.00     5935     4972
+ar[1]     0.21      0.09     0.02     0.40 1.00     6414     5162
 
-Population-Level Effects: 
-                                  Estimate Est.Error l-95% CI
-Intercept                            69.54     11.31    46.89
-elapsedTime                          -0.05      0.04    -0.13
-pandemicBeforethepandemicoutbreak   -13.91      9.98   -33.98
-elapsedTimeAfterPandemic              0.41      1.59    -2.79
-monthFeb                              3.48      4.37    -5.30
-monthMar                              4.54      4.87    -5.07
-monthApr                              6.54      4.98    -3.33
-monthMay                              8.68      4.97    -1.07
-monthJun                             -2.89      4.92   -12.41
-monthJul                             -7.38      4.97   -17.03
-monthAug                             -2.43      4.93   -12.02
-monthSep                             -2.18      4.89   -11.92
-monthOct                              5.35      4.95    -4.32
-monthNov                             12.36      4.89     2.78
-monthDec                             -0.63      4.46    -9.50
-                                  u-95% CI Rhat Bulk_ESS Tail_ESS
-Intercept                            91.86 1.00     3641     4716
-elapsedTime                           0.02 1.00     6751     4552
-pandemicBeforethepandemicoutbreak     5.97 1.00     5094     5003
-elapsedTimeAfterPandemic              3.54 1.00     5405     4903
-monthFeb                             12.01 1.00     3680     5197
-monthMar                             14.27 1.00     3019     5058
-monthApr                             16.45 1.00     2888     3990
-monthMay                             18.44 1.00     2953     4786
-monthJun                              6.71 1.00     2921     4573
-monthJul                              2.43 1.00     3035     5222
-monthAug                              7.20 1.00     3178     5221
-monthSep                              7.36 1.00     2919     4436
-monthOct                             15.07 1.00     3157     4681
-monthNov                             22.11 1.00     3288     4889
-monthDec                              8.12 1.00     3698     5337
+Regression Coefficients:
+                                  Estimate Est.Error l-95% CI u-95% CI Rhat
+Intercept                            69.49     11.40    47.01    92.19 1.00
+elapsedTime                          -0.05      0.04    -0.13     0.02 1.00
+pandemicBeforethepandemicoutbreak   -13.96     10.03   -33.71     5.86 1.00
+elapsedTimeAfterPandemic              0.40      1.60    -2.74     3.52 1.00
+monthFeb                              3.59      4.44    -5.11    12.25 1.00
+monthMar                              4.60      4.91    -4.89    14.37 1.00
+monthApr                              6.66      4.94    -3.20    16.30 1.00
+monthMay                              8.91      4.95    -0.71    18.58 1.00
+monthJun                             -2.79      4.92   -12.65     6.65 1.00
+monthJul                             -7.28      4.91   -17.05     2.48 1.00
+monthAug                             -2.36      4.89   -11.94     7.32 1.00
+monthSep                             -2.04      4.94   -11.73     7.65 1.00
+monthOct                              5.43      4.93    -4.22    15.18 1.00
+monthNov                             12.46      4.86     3.13    21.93 1.00
+monthDec                             -0.56      4.51    -9.49     8.05 1.00
+                                  Bulk_ESS Tail_ESS
+Intercept                             5014     5443
+elapsedTime                           7859     5495
+pandemicBeforethepandemicoutbreak     5793     5472
+elapsedTimeAfterPandemic              5732     5310
+monthFeb                              4013     5354
+monthMar                              3674     4868
+monthApr                              3572     4906
+monthMay                              3496     4684
+monthJun                              3426     4665
+monthJul                              3430     4941
+monthAug                              3525     5192
+monthSep                              3582     4994
+monthOct                              3641     5270
+monthNov                              3481     4966
+monthDec                              4174     5339
 
-Family Specific Parameters: 
+Further Distributional Parameters:
       Estimate Est.Error l-95% CI u-95% CI Rhat Bulk_ESS Tail_ESS
-sigma    11.53      0.78    10.16    13.18 1.00     6475     5643
+sigma    11.54      0.79    10.15    13.24 1.00     6989     5954
 
-Draws were sampled using sampling(NUTS). For each parameter, Bulk_ESS
+Draws were sampled using sample(hmc). For each parameter, Bulk_ESS
 and Tail_ESS are effective sample size measures, and Rhat is the potential
 scale reduction factor on split chains (at convergence, Rhat = 1).</code></pre>
 </div>
@@ -2027,56 +2053,56 @@ Show code
 <span><span class='fu'><a href='https://rdrr.io/r/base/summary.html'>summary</a></span><span class='op'>(</span><span class='va'>modelWellBeing</span><span class='op'>)</span></span></code></pre>
 </div>
 </details>
-<pre><code> Family: gaussian 
-  Links: mu = identity; sigma = identity 
-Formula: wellBeing | trunc(lb = 0, ub = 100) ~ elapsedTime + pandemic + elapsedTimeAfterPandemic + month + ar(p = 1) 
-   Data: dfAll (Number of observations: 132) 
+<pre><code> Family: gaussian
+  Links: mu = identity
+Formula: wellBeing | trunc(lb = 0, ub = 100) ~ elapsedTime + pandemic + elapsedTimeAfterPandemic + month + ar(p = 1)
+   Data: dfAll (Number of observations: 132)
   Draws: 4 chains, each with iter = 3000; warmup = 1000; thin = 1;
          total post-warmup draws = 8000
 
 Correlation Structures:
       Estimate Est.Error l-95% CI u-95% CI Rhat Bulk_ESS Tail_ESS
-ar[1]     0.24      0.10     0.05     0.43 1.00     5974     5561
+ar[1]     0.24      0.10     0.05     0.43 1.00     6827     5537
 
-Population-Level Effects: 
-                                  Estimate Est.Error l-95% CI
-Intercept                            56.16      4.60    47.07
-elapsedTime                           0.11      0.02     0.08
-pandemicBeforethepandemicoutbreak   -21.28      4.07   -29.32
-elapsedTimeAfterPandemic              0.51      0.64    -0.77
-monthFeb                              8.59      1.79     5.07
-monthMar                             10.59      1.99     6.75
-monthApr                              9.53      2.03     5.55
-monthMay                              3.48      2.03    -0.49
-monthJun                             -4.40      2.04    -8.34
-monthJul                             -8.07      2.04   -12.03
-monthAug                             -5.76      2.05    -9.71
-monthSep                              4.51      2.05     0.49
-monthOct                              8.11      2.04     4.19
-monthNov                              6.73      1.96     2.95
-monthDec                             -4.98      1.81    -8.49
-                                  u-95% CI Rhat Bulk_ESS Tail_ESS
-Intercept                            65.11 1.00     4345     5387
-elapsedTime                           0.14 1.00     8127     5839
-pandemicBeforethepandemicoutbreak   -13.36 1.00     5251     5499
-elapsedTimeAfterPandemic              1.78 1.00     5156     5478
-monthFeb                             12.05 1.00     3683     5782
-monthMar                             14.50 1.00     2997     5104
-monthApr                             13.46 1.00     3064     5093
-monthMay                              7.46 1.00     2896     5170
-monthJun                             -0.44 1.00     2892     5265
-monthJul                             -4.00 1.00     3092     5114
-monthAug                             -1.68 1.00     2967     4835
-monthSep                              8.53 1.00     3030     4612
-monthOct                             12.20 1.00     2890     4976
-monthNov                             10.54 1.00     3154     4545
-monthDec                             -1.38 1.00     3740     4991
+Regression Coefficients:
+                                  Estimate Est.Error l-95% CI u-95% CI Rhat
+Intercept                            56.07      4.67    46.81    65.30 1.00
+elapsedTime                           0.11      0.02     0.07     0.14 1.00
+pandemicBeforethepandemicoutbreak   -21.25      4.12   -29.25   -12.98 1.00
+elapsedTimeAfterPandemic              0.51      0.65    -0.75     1.80 1.00
+monthFeb                              8.61      1.80     5.08    12.12 1.00
+monthMar                             10.65      2.02     6.66    14.58 1.00
+monthApr                              9.57      2.06     5.49    13.68 1.00
+monthMay                              3.52      2.09    -0.57     7.63 1.00
+monthJun                             -4.32      2.07    -8.36    -0.28 1.00
+monthJul                             -8.03      2.07   -12.18    -3.93 1.00
+monthAug                             -5.70      2.06    -9.80    -1.70 1.00
+monthSep                              4.58      2.06     0.57     8.66 1.00
+monthOct                              8.16      2.06     4.08    12.21 1.00
+monthNov                              6.77      2.02     2.73    10.77 1.00
+monthDec                             -4.93      1.88    -8.63    -1.23 1.00
+                                  Bulk_ESS Tail_ESS
+Intercept                             4442     5137
+elapsedTime                           9052     5627
+pandemicBeforethepandemicoutbreak     5569     5614
+elapsedTimeAfterPandemic              5580     5146
+monthFeb                              3813     4815
+monthMar                              3181     4922
+monthApr                              3028     4588
+monthMay                              2857     4660
+monthJun                              2917     4331
+monthJul                              2870     4399
+monthAug                              3026     4383
+monthSep                              2858     4417
+monthOct                              2885     4027
+monthNov                              3179     4872
+monthDec                              3601     4735
 
-Family Specific Parameters: 
+Further Distributional Parameters:
       Estimate Est.Error l-95% CI u-95% CI Rhat Bulk_ESS Tail_ESS
-sigma     4.63      0.30     4.08     5.27 1.00     5879     5319
+sigma     4.63      0.31     4.07     5.32 1.00     7429     5526
 
-Draws were sampled using sampling(NUTS). For each parameter, Bulk_ESS
+Draws were sampled using sample(hmc). For each parameter, Bulk_ESS
 and Tail_ESS are effective sample size measures, and Rhat is the potential
 scale reduction factor on split chains (at convergence, Rhat = 1).</code></pre>
 </div>
@@ -2088,14 +2114,12 @@ scale reduction factor on split chains (at convergence, Rhat = 1).</code></pre>
 Show code
 </summary>
 <div class="sourceCode">
-<pre class="sourceCode r"><code class="sourceCode r"><span><span class='co'># extracting posterior samples</span></span>
-<span><span class='va'>samples</span> <span class='op'>&lt;-</span> <span class='fu'>brms</span><span class='fu'>::</span><span class='fu'><a href='https://paul-buerkner.github.io/brms/reference/posterior_samples.brmsfit.html'>posterior_samples</a></span><span class='op'>(</span><span class='va'>modelWorkLifeBalance</span>, seed <span class='op'>=</span> <span class='fl'>12345</span><span class='op'>)</span></span>
-<span></span>
-<span><span class='co'># probability of b_pandemicBeforethepandemicoutbreak coefficient being lower than 0</span></span>
-<span><span class='fu'><a href='https://rdrr.io/r/base/sum.html'>sum</a></span><span class='op'>(</span><span class='va'>samples</span><span class='op'>$</span><span class='va'>b_pandemicBeforethepandemicoutbreak</span> <span class='op'>&lt;</span> <span class='fl'>0</span><span class='op'>)</span> <span class='op'>/</span> <span class='fu'><a href='https://rdrr.io/r/base/nrow.html'>nrow</a></span><span class='op'>(</span><span class='va'>samples</span><span class='op'>)</span></span></code></pre>
+<pre class="sourceCode r"><code class="sourceCode r"><span><span class='co'># Proportion of posterior draws below zero</span></span>
+<span><span class='va'>samples</span> <span class='op'>&lt;-</span> <span class='fu'><a href='https://rdrr.io/r/base/as.data.frame.html'>as.data.frame</a></span><span class='op'>(</span><span class='va'>modelWorkLifeBalance</span><span class='op'>)</span></span>
+<span><span class='fu'><a href='https://rdrr.io/r/base/mean.html'>mean</a></span><span class='op'>(</span><span class='va'>samples</span><span class='op'>$</span><span class='va'>b_pandemicBeforethepandemicoutbreak</span> <span class='op'>&lt;</span> <span class='fl'>0</span><span class='op'>)</span></span></code></pre>
 </div>
 </details>
-<pre><code>[1] 0.921625</code></pre>
+<pre><code>[1] 0.92275</code></pre>
 </div>
 <p><br></p>
 <p>Now let’s check the parameter <code>elapsedTimeAfterPandemic</code>. Its posterior distribution in both models “safely” includes zero value, which indicates that there is not huge support for positive change in trend after the outbreak of pandemic.</p>
@@ -2105,31 +2129,10 @@ Show code
 Show code
 </summary>
 <div class="sourceCode">
-<pre class="sourceCode r"><code class="sourceCode r"><span><span class='co'># visualizing posterior distribution of the elapsedTimeAfterPandemic parameter in the modelWorkLifeBalance</span></span>
-<span><span class='va'>modelWorkLifeBalance</span> <span class='op'><a href='https://magrittr.tidyverse.org/reference/pipe.html'>%&gt;%</a></span></span>
-<span>  <span class='fu'>tidybayes</span><span class='fu'>::</span><span class='fu'><a href='https://mjskay.github.io/tidybayes/reference/spread_draws.html'>gather_draws</a></span><span class='op'>(</span></span>
-<span>    <span class='va'>b_elapsedTimeAfterPandemic</span></span>
-<span>    <span class='op'>)</span> <span class='op'><a href='https://magrittr.tidyverse.org/reference/pipe.html'>%&gt;%</a></span></span>
-<span>  <span class='fu'>dplyr</span><span class='fu'>::</span><span class='fu'><a href='https://dplyr.tidyverse.org/reference/mutate.html'>mutate</a></span><span class='op'>(</span></span>
-<span>    .variable <span class='op'>=</span> <span class='fu'><a href='https://rdrr.io/r/base/factor.html'>factor</a></span><span class='op'>(</span></span>
-<span>      <span class='va'>.variable</span>, </span>
-<span>      levels <span class='op'>=</span> <span class='fu'><a href='https://rdrr.io/r/base/c.html'>c</a></span><span class='op'>(</span><span class='st'>"b_elapsedTimeAfterPandemic"</span><span class='op'>)</span>, </span>
-<span>      ordered <span class='op'>=</span> <span class='cn'>TRUE</span></span>
-<span>      <span class='op'>)</span></span>
-<span>    <span class='op'>)</span> <span class='op'><a href='https://magrittr.tidyverse.org/reference/pipe.html'>%&gt;%</a></span></span>
-<span>  <span class='fu'>dplyr</span><span class='fu'>::</span><span class='fu'><a href='https://dplyr.tidyverse.org/reference/rename.html'>rename</a></span><span class='op'>(</span>value <span class='op'>=</span> <span class='va'>.value</span><span class='op'>)</span> <span class='op'><a href='https://magrittr.tidyverse.org/reference/pipe.html'>%&gt;%</a></span></span>
-<span>  <span class='fu'>ggplot2</span><span class='fu'>::</span><span class='fu'><a href='https://ggplot2.tidyverse.org/reference/ggplot.html'>ggplot</a></span><span class='op'>(</span></span>
-<span>    <span class='fu'><a href='https://ggplot2.tidyverse.org/reference/aes.html'>aes</a></span><span class='op'>(</span>x <span class='op'>=</span> <span class='va'>value</span><span class='op'>)</span></span>
-<span>    <span class='op'>)</span> <span class='op'>+</span></span>
-<span>  <span class='fu'>ggplot2</span><span class='fu'>::</span><span class='fu'><a href='https://ggplot2.tidyverse.org/reference/geom_density.html'>geom_density</a></span><span class='op'>(</span></span>
-<span>    fill <span class='op'>=</span> <span class='st'>"lightblue"</span></span>
-<span>  <span class='op'>)</span> <span class='op'>+</span></span>
-<span>  <span class='fu'>ggplot2</span><span class='fu'>::</span><span class='fu'><a href='https://ggplot2.tidyverse.org/reference/labs.html'>labs</a></span><span class='op'>(</span></span>
-<span>    title <span class='op'>=</span> <span class='st'>"Posterior distribution of the elapsedTimeAfterPandemic parameter\nin the modelWorkLifeBalance"</span></span>
-<span>    <span class='op'>)</span></span></code></pre>
+<pre class="sourceCode r"><code class="sourceCode r"><span><span class='fu'>posterior_plot</span><span class='op'>(</span><span class='va'>modelWorkLifeBalance</span>, <span class='st'>"work-life balance"</span>, slope <span class='op'>=</span> <span class='cn'>TRUE</span><span class='op'>)</span></span></code></pre>
 </div>
 </details>
-<p><img src="segmentedregression_files/figure-html5/unnamed-chunk-14-1.png" width="768" /></p>
+<p><img src="segmentedregression_files/figure-html5/unnamed-chunk-14-1.png" alt="The 95% credible interval for the monthly change in the work-life balance trend includes zero." width="662.4" /></p>
 </div>
 <p><em>Graph 7: Visualization of the posterior distribution of the <code>elapsedTimeAfterPandemic</code> parameter in the modelWorkLifeBalance.</em></p>
 <p><br></p>
@@ -2139,31 +2142,10 @@ Show code
 Show code
 </summary>
 <div class="sourceCode">
-<pre class="sourceCode r"><code class="sourceCode r"><span><span class='co'># visualizing posterior distribution of the elapsedTimeAfterPandemic parameter in the modelWellBeing</span></span>
-<span><span class='va'>modelWellBeing</span> <span class='op'><a href='https://magrittr.tidyverse.org/reference/pipe.html'>%&gt;%</a></span></span>
-<span>  <span class='fu'>tidybayes</span><span class='fu'>::</span><span class='fu'><a href='https://mjskay.github.io/tidybayes/reference/spread_draws.html'>gather_draws</a></span><span class='op'>(</span></span>
-<span>    <span class='va'>b_elapsedTimeAfterPandemic</span></span>
-<span>    <span class='op'>)</span> <span class='op'><a href='https://magrittr.tidyverse.org/reference/pipe.html'>%&gt;%</a></span></span>
-<span>  <span class='fu'>dplyr</span><span class='fu'>::</span><span class='fu'><a href='https://dplyr.tidyverse.org/reference/mutate.html'>mutate</a></span><span class='op'>(</span></span>
-<span>    .variable <span class='op'>=</span> <span class='fu'><a href='https://rdrr.io/r/base/factor.html'>factor</a></span><span class='op'>(</span></span>
-<span>      <span class='va'>.variable</span>, </span>
-<span>      levels <span class='op'>=</span> <span class='fu'><a href='https://rdrr.io/r/base/c.html'>c</a></span><span class='op'>(</span><span class='st'>"b_elapsedTimeAfterPandemic"</span><span class='op'>)</span>, </span>
-<span>      ordered <span class='op'>=</span> <span class='cn'>TRUE</span></span>
-<span>      <span class='op'>)</span></span>
-<span>    <span class='op'>)</span> <span class='op'><a href='https://magrittr.tidyverse.org/reference/pipe.html'>%&gt;%</a></span></span>
-<span>  <span class='fu'>dplyr</span><span class='fu'>::</span><span class='fu'><a href='https://dplyr.tidyverse.org/reference/rename.html'>rename</a></span><span class='op'>(</span>value <span class='op'>=</span> <span class='va'>.value</span><span class='op'>)</span> <span class='op'><a href='https://magrittr.tidyverse.org/reference/pipe.html'>%&gt;%</a></span></span>
-<span>  <span class='fu'>ggplot2</span><span class='fu'>::</span><span class='fu'><a href='https://ggplot2.tidyverse.org/reference/ggplot.html'>ggplot</a></span><span class='op'>(</span></span>
-<span>    <span class='fu'><a href='https://ggplot2.tidyverse.org/reference/aes.html'>aes</a></span><span class='op'>(</span>x <span class='op'>=</span> <span class='va'>value</span><span class='op'>)</span></span>
-<span>    <span class='op'>)</span> <span class='op'>+</span></span>
-<span>  <span class='fu'>ggplot2</span><span class='fu'>::</span><span class='fu'><a href='https://ggplot2.tidyverse.org/reference/geom_density.html'>geom_density</a></span><span class='op'>(</span></span>
-<span>    fill <span class='op'>=</span> <span class='st'>"lightblue"</span></span>
-<span>  <span class='op'>)</span> <span class='op'>+</span></span>
-<span>  <span class='fu'>ggplot2</span><span class='fu'>::</span><span class='fu'><a href='https://ggplot2.tidyverse.org/reference/labs.html'>labs</a></span><span class='op'>(</span></span>
-<span>    title <span class='op'>=</span> <span class='st'>"Posterior distribution of the elapsedTimeAfterPandemic parameter\nin the modelWellBeing"</span></span>
-<span>    <span class='op'>)</span></span></code></pre>
+<pre class="sourceCode r"><code class="sourceCode r"><span><span class='fu'>posterior_plot</span><span class='op'>(</span><span class='va'>modelWellBeing</span>, <span class='st'>"well-being"</span>, slope <span class='op'>=</span> <span class='cn'>TRUE</span><span class='op'>)</span></span></code></pre>
 </div>
 </details>
-<p><img src="segmentedregression_files/figure-html5/unnamed-chunk-15-1.png" width="768" /></p>
+<p><img src="segmentedregression_files/figure-html5/unnamed-chunk-15-1.png" alt="The 95% credible interval for the monthly change in the well-being trend includes zero." width="662.4" /></p>
 </div>
 <p><em>Graph 8: Visualization of the posterior distribution of the <code>elapsedTimeAfterPandemic</code> parameter in the modelWellBeing.</em></p>
 <p><br></p>

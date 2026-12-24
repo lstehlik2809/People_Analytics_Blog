@@ -106,8 +106,8 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
 <meta property="og:description" content="A demonstration of how the outputs of Bayesian analysis can be used to simulate business processes while preserving inherent uncertainties."/>
 <meta property="og:url" content="https://blog-about-people-analytics.netlify.app/posts/2023-09-17-bayesian-simulation/"/>
 <meta property="og:image" content="https://blog-about-people-analytics.netlify.app/posts/2023-09-17-bayesian-simulation/./plot.png"/>
-<meta property="og:image:width" content="1248"/>
-<meta property="og:image:height" content="768"/>
+<meta property="og:image:width" content="1324"/>
+<meta property="og:image:height" content="816"/>
 <meta property="og:locale" content="en_US"/>
 <meta property="og:site_name" content="Ludek&#39;s Blog About People Analytics"/>
 
@@ -117,8 +117,8 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
 <meta property="twitter:description" content="A demonstration of how the outputs of Bayesian analysis can be used to simulate business processes while preserving inherent uncertainties."/>
 <meta property="twitter:url" content="https://blog-about-people-analytics.netlify.app/posts/2023-09-17-bayesian-simulation/"/>
 <meta property="twitter:image" content="https://blog-about-people-analytics.netlify.app/posts/2023-09-17-bayesian-simulation/./plot.png"/>
-<meta property="twitter:image:width" content="1248"/>
-<meta property="twitter:image:height" content="768"/>
+<meta property="twitter:image:width" content="1324"/>
+<meta property="twitter:image:height" content="816"/>
 
 <!--  https://scholar.google.com/intl/en/scholar/inclusion.html#indexing -->
 <meta name="citation_title" content="Ludek&#39;s Blog About People Analytics: Harnessing Bayesian analysis for business process simulation"/>
@@ -2253,13 +2253,13 @@ Show code
 <span id="cb5-9"><a href="#cb5-9" aria-hidden="true" tabindex="-1"></a><span class="cf">with</span> pm.Model() <span class="im">as</span> participationModel:</span>
 <span id="cb5-10"><a href="#cb5-10" aria-hidden="true" tabindex="-1"></a>  <span class="co"># assigning a flat Beta prior for p</span></span>
 <span id="cb5-11"><a href="#cb5-11" aria-hidden="true" tabindex="-1"></a>  p <span class="op">=</span> pm.Beta(<span class="st">&quot;p&quot;</span>, alpha<span class="op">=</span><span class="dv">1</span>, beta<span class="op">=</span><span class="dv">1</span>)</span>
-<span id="cb5-12"><a href="#cb5-12" aria-hidden="true" tabindex="-1"></a>  </span>
+<span id="cb5-12"><a href="#cb5-12" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb5-13"><a href="#cb5-13" aria-hidden="true" tabindex="-1"></a>  <span class="co"># defining likelihood</span></span>
 <span id="cb5-14"><a href="#cb5-14" aria-hidden="true" tabindex="-1"></a>  obs <span class="op">=</span> pm.Binomial(<span class="st">&quot;obs&quot;</span>, p<span class="op">=</span>p, n<span class="op">=</span>nominated, observed<span class="op">=</span>participated)</span>
-<span id="cb5-15"><a href="#cb5-15" aria-hidden="true" tabindex="-1"></a>  </span>
+<span id="cb5-15"><a href="#cb5-15" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb5-16"><a href="#cb5-16" aria-hidden="true" tabindex="-1"></a>  <span class="co"># running mcmc</span></span>
-<span id="cb5-17"><a href="#cb5-17" aria-hidden="true" tabindex="-1"></a>  idata <span class="op">=</span> pm.sample(<span class="dv">3000</span>, tune<span class="op">=</span><span class="dv">500</span>, chains<span class="op">=</span><span class="dv">3</span>, cores<span class="op">=</span><span class="dv">1</span>)</span>
-<span id="cb5-18"><a href="#cb5-18" aria-hidden="true" tabindex="-1"></a>  </span>
+<span id="cb5-17"><a href="#cb5-17" aria-hidden="true" tabindex="-1"></a>  idata <span class="op">=</span> pm.sample(<span class="dv">10000</span>, tune<span class="op">=</span><span class="dv">1000</span>, chains<span class="op">=</span><span class="dv">4</span>, cores<span class="op">=</span><span class="dv">1</span>, random_seed<span class="op">=</span><span class="dv">2025</span>)</span>
+<span id="cb5-18"><a href="#cb5-18" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb5-19"><a href="#cb5-19" aria-hidden="true" tabindex="-1"></a>  <span class="co"># generating posterior predictive sample</span></span>
 <span id="cb5-20"><a href="#cb5-20" aria-hidden="true" tabindex="-1"></a>  participationModelPosterior <span class="op">=</span> pm.sample_posterior_predictive(idata, extend_inferencedata<span class="op">=</span><span class="va">True</span>)</span></code></pre></div>
 </details>
@@ -2281,14 +2281,55 @@ Show code
 <span id="cb6-10"><a href="#cb6-10" aria-hidden="true" tabindex="-1"></a>az.summary(idata).<span class="bu">round</span>(<span class="dv">2</span>)</span></code></pre></div>
 </details>
 <pre><code>   mean    sd  hdi_3%  hdi_97%  mcse_mean  mcse_sd  ess_bulk  ess_tail  r_hat
-p  0.28  0.04    0.21     0.35        0.0      0.0    3713.0    5984.0    1.0</code></pre>
+p  0.28  0.04    0.21     0.35        0.0      0.0   17509.0   28158.0    1.0</code></pre>
 <details>
 <summary>
 Show code
 </summary>
-<div class="sourceCode" id="cb8"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a>az.plot_posterior(idata, hdi_prob<span class="op">=</span><span class="fl">.95</span>, show<span class="op">=</span><span class="va">True</span>)</span></code></pre></div>
+<div class="sourceCode" id="cb8"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
+<span id="cb8-2"><a href="#cb8-2" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> matplotlib.pyplot <span class="im">as</span> plt</span>
+<span id="cb8-3"><a href="#cb8-3" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> matplotlib.ticker <span class="im">import</span> PercentFormatter, StrMethodFormatter</span>
+<span id="cb8-4"><a href="#cb8-4" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb8-5"><a href="#cb8-5" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> posterior_chart(draws, title, xlabel, percent<span class="op">=</span><span class="va">False</span>, rollout<span class="op">=</span><span class="va">False</span>):</span>
+<span id="cb8-6"><a href="#cb8-6" aria-hidden="true" tabindex="-1"></a>    x <span class="op">=</span> np.asarray(draws).ravel()</span>
+<span id="cb8-7"><a href="#cb8-7" aria-hidden="true" tabindex="-1"></a>    <span class="cf">if</span> rollout:</span>
+<span id="cb8-8"><a href="#cb8-8" aria-hidden="true" tabindex="-1"></a>        lo, center, hi <span class="op">=</span> np.quantile(x, [<span class="fl">0.25</span>, <span class="fl">0.5</span>, <span class="fl">0.75</span>])</span>
+<span id="cb8-9"><a href="#cb8-9" aria-hidden="true" tabindex="-1"></a>        summary <span class="op">=</span> <span class="ss">f&quot;Median </span><span class="sc">{</span>center<span class="sc">:,.0f}</span><span class="ss">   ·   Middle 50% from </span><span class="sc">{</span>lo<span class="sc">:,.0f}</span><span class="ss"> to </span><span class="sc">{</span>hi<span class="sc">:,.0f}</span><span class="ss">   ·   Mean </span><span class="sc">{</span>x<span class="sc">.</span>mean()<span class="sc">:,.0f}</span><span class="ss">&quot;</span></span>
+<span id="cb8-10"><a href="#cb8-10" aria-hidden="true" tabindex="-1"></a>    <span class="cf">else</span>:</span>
+<span id="cb8-11"><a href="#cb8-11" aria-hidden="true" tabindex="-1"></a>        lo, hi <span class="op">=</span> az.hdi(x, hdi_prob<span class="op">=</span><span class="fl">0.95</span>)</span>
+<span id="cb8-12"><a href="#cb8-12" aria-hidden="true" tabindex="-1"></a>        center <span class="op">=</span> x.mean()</span>
+<span id="cb8-13"><a href="#cb8-13" aria-hidden="true" tabindex="-1"></a>        fmt <span class="op">=</span> <span class="st">&quot;.1%&quot;</span> <span class="cf">if</span> percent <span class="cf">else</span> <span class="st">&quot;.2f&quot;</span></span>
+<span id="cb8-14"><a href="#cb8-14" aria-hidden="true" tabindex="-1"></a>        summary <span class="op">=</span> (<span class="ss">f&quot;Mean </span><span class="sc">{</span>center<span class="sc">:</span>{fmt}<span class="sc">}</span><span class="ss">   ·   95% HDI from </span><span class="sc">{</span>lo<span class="sc">:</span>{fmt}<span class="sc">}</span><span class="ss"> to </span><span class="sc">{</span>hi<span class="sc">:</span>{fmt}<span class="sc">}</span><span class="ss">&quot;</span>)</span>
+<span id="cb8-15"><a href="#cb8-15" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb8-16"><a href="#cb8-16" aria-hidden="true" tabindex="-1"></a>    ink, teal <span class="op">=</span> <span class="st">&quot;#182F3B&quot;</span>, <span class="st">&quot;#006D59&quot;</span></span>
+<span id="cb8-17"><a href="#cb8-17" aria-hidden="true" tabindex="-1"></a>    fig, ax <span class="op">=</span> plt.subplots(figsize<span class="op">=</span>(<span class="fl">6.9</span>, <span class="fl">4.25</span>))</span>
+<span id="cb8-18"><a href="#cb8-18" aria-hidden="true" tabindex="-1"></a>    fig.subplots_adjust(left<span class="op">=</span><span class="fl">0.11</span>, right<span class="op">=</span><span class="fl">0.97</span>, bottom<span class="op">=</span><span class="fl">0.23</span>, top<span class="op">=</span><span class="fl">0.77</span>)</span>
+<span id="cb8-19"><a href="#cb8-19" aria-hidden="true" tabindex="-1"></a>    fig.text(<span class="fl">0.02</span>, <span class="fl">0.91</span>, title, fontsize<span class="op">=</span><span class="dv">15</span>, color<span class="op">=</span>ink, weight<span class="op">=</span><span class="st">&quot;bold&quot;</span>)</span>
+<span id="cb8-20"><a href="#cb8-20" aria-hidden="true" tabindex="-1"></a>    fig.text(<span class="fl">0.02</span>, <span class="fl">0.825</span>, summary, fontsize<span class="op">=</span><span class="dv">12</span>, color<span class="op">=</span>teal, weight<span class="op">=</span><span class="st">&quot;bold&quot;</span>)</span>
+<span id="cb8-21"><a href="#cb8-21" aria-hidden="true" tabindex="-1"></a>    <span class="co"># Include the exact interval boundaries among the histogram edges.</span></span>
+<span id="cb8-22"><a href="#cb8-22" aria-hidden="true" tabindex="-1"></a>    edges <span class="op">=</span> np.unique(np.r_[np.linspace(x.<span class="bu">min</span>(), x.<span class="bu">max</span>(), <span class="dv">43</span>), lo, hi])</span>
+<span id="cb8-23"><a href="#cb8-23" aria-hidden="true" tabindex="-1"></a>    heights, _, bars <span class="op">=</span> ax.hist(x, bins<span class="op">=</span>edges, density<span class="op">=</span><span class="va">True</span>, color<span class="op">=</span><span class="st">&quot;#C6D5DD&quot;</span>)</span>
+<span id="cb8-24"><a href="#cb8-24" aria-hidden="true" tabindex="-1"></a>    <span class="cf">for</span> bar, left, right <span class="kw">in</span> <span class="bu">zip</span>(bars, edges[:<span class="op">-</span><span class="dv">1</span>], edges[<span class="dv">1</span>:]):</span>
+<span id="cb8-25"><a href="#cb8-25" aria-hidden="true" tabindex="-1"></a>        <span class="cf">if</span> left <span class="op">&gt;=</span> lo <span class="kw">and</span> right <span class="op">&lt;=</span> hi:</span>
+<span id="cb8-26"><a href="#cb8-26" aria-hidden="true" tabindex="-1"></a>            bar.set_facecolor(<span class="st">&quot;#6FBBAE&quot;</span>)</span>
+<span id="cb8-27"><a href="#cb8-27" aria-hidden="true" tabindex="-1"></a>    ax.axvline(center, color<span class="op">=</span>teal, lw<span class="op">=</span><span class="dv">2</span>)</span>
+<span id="cb8-28"><a href="#cb8-28" aria-hidden="true" tabindex="-1"></a>    ax.spines[:].set_visible(<span class="va">False</span>)</span>
+<span id="cb8-29"><a href="#cb8-29" aria-hidden="true" tabindex="-1"></a>    ax.set_yticks([])</span>
+<span id="cb8-30"><a href="#cb8-30" aria-hidden="true" tabindex="-1"></a>    ax.tick_params(length<span class="op">=</span><span class="dv">0</span>, colors<span class="op">=</span>ink, labelsize<span class="op">=</span><span class="dv">11</span>, pad<span class="op">=</span><span class="dv">6</span>)</span>
+<span id="cb8-31"><a href="#cb8-31" aria-hidden="true" tabindex="-1"></a>    <span class="cf">if</span> percent:</span>
+<span id="cb8-32"><a href="#cb8-32" aria-hidden="true" tabindex="-1"></a>        ax.xaxis.set_major_formatter(PercentFormatter(<span class="dv">1</span>, decimals<span class="op">=</span><span class="dv">0</span>))</span>
+<span id="cb8-33"><a href="#cb8-33" aria-hidden="true" tabindex="-1"></a>    <span class="cf">if</span> rollout:</span>
+<span id="cb8-34"><a href="#cb8-34" aria-hidden="true" tabindex="-1"></a>        ax.xaxis.set_major_formatter(StrMethodFormatter(<span class="st">&quot;</span><span class="sc">{x:,.0f}</span><span class="st">&quot;</span>))</span>
+<span id="cb8-35"><a href="#cb8-35" aria-hidden="true" tabindex="-1"></a>    ax.set_xlabel(xlabel, fontsize<span class="op">=</span><span class="dv">11</span>, color<span class="op">=</span>ink, labelpad<span class="op">=</span><span class="dv">7</span>)</span>
+<span id="cb8-36"><a href="#cb8-36" aria-hidden="true" tabindex="-1"></a>    foot <span class="op">=</span> (<span class="st">&quot;Shading shows uncertainty in the expected total for 1,500 nominees.&quot;</span></span>
+<span id="cb8-37"><a href="#cb8-37" aria-hidden="true" tabindex="-1"></a>            <span class="cf">if</span> rollout <span class="cf">else</span> <span class="st">&quot;Shading marks the 95</span><span class="sc">% hi</span><span class="st">ghest density interval of the posterior.&quot;</span>)</span>
+<span id="cb8-38"><a href="#cb8-38" aria-hidden="true" tabindex="-1"></a>    fig.text(<span class="fl">0.02</span>, <span class="fl">0.03</span>, foot, fontsize<span class="op">=</span><span class="dv">10</span>, color<span class="op">=</span><span class="st">&quot;#435969&quot;</span>)</span>
+<span id="cb8-39"><a href="#cb8-39" aria-hidden="true" tabindex="-1"></a>    plt.show()</span>
+<span id="cb8-40"><a href="#cb8-40" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb8-41"><a href="#cb8-41" aria-hidden="true" tabindex="-1"></a>posterior_chart(idata.posterior[<span class="st">&quot;p&quot;</span>], <span class="st">&quot;How many nominees will take part?&quot;</span>,</span>
+<span id="cb8-42"><a href="#cb8-42" aria-hidden="true" tabindex="-1"></a>                <span class="st">&quot;Probability of participation&quot;</span>, percent<span class="op">=</span><span class="va">True</span>)</span></code></pre></div>
 </details>
-<p><img src="bayesian-simulation_files/figure-html5/unnamed-chunk-3-1.png" alt="" width="624" /></p>
+<p><img src="bayesian-simulation_files/figure-html5/unnamed-chunk-3-1.png" alt="Mean participation probability is about 28%. The 95% highest density interval runs from roughly 21% to 35%." width="662.4" /></p>
 </div>
 <p>The second model then suggests that program participants brought in an average of 1.7 to 2.5 referrals.</p>
 <div class="layout-chunk" data-layout="l-body">
@@ -2302,13 +2343,13 @@ Show code
 <span id="cb9-4"><a href="#cb9-4" aria-hidden="true" tabindex="-1"></a>  lambda_ <span class="op">=</span> pm.Exponential(<span class="st">&#39;lambda&#39;</span>, <span class="dv">1</span><span class="op">/</span><span class="dv">3</span>)</span>
 <span id="cb9-5"><a href="#cb9-5" aria-hidden="true" tabindex="-1"></a>  <span class="co"># alternative flat prior for lambda parameter</span></span>
 <span id="cb9-6"><a href="#cb9-6" aria-hidden="true" tabindex="-1"></a>  <span class="co">#lambda_ = pm.Uniform(&#39;lambda&#39;, lower=0, upper=25)</span></span>
-<span id="cb9-7"><a href="#cb9-7" aria-hidden="true" tabindex="-1"></a>  </span>
+<span id="cb9-7"><a href="#cb9-7" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb9-8"><a href="#cb9-8" aria-hidden="true" tabindex="-1"></a>  <span class="co"># Poisson likelihood</span></span>
 <span id="cb9-9"><a href="#cb9-9" aria-hidden="true" tabindex="-1"></a>  y_obs <span class="op">=</span> pm.Poisson(<span class="st">&#39;y_obs&#39;</span>, mu<span class="op">=</span>lambda_, observed<span class="op">=</span>participants[<span class="st">&#39;referrals&#39;</span>])</span>
-<span id="cb9-10"><a href="#cb9-10" aria-hidden="true" tabindex="-1"></a>  </span>
+<span id="cb9-10"><a href="#cb9-10" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb9-11"><a href="#cb9-11" aria-hidden="true" tabindex="-1"></a>  <span class="co"># running mcmc</span></span>
-<span id="cb9-12"><a href="#cb9-12" aria-hidden="true" tabindex="-1"></a>  trace <span class="op">=</span> pm.sample(<span class="dv">3000</span>, tune<span class="op">=</span><span class="dv">500</span>, chains<span class="op">=</span><span class="dv">3</span>, cores<span class="op">=</span><span class="dv">1</span>)</span>
-<span id="cb9-13"><a href="#cb9-13" aria-hidden="true" tabindex="-1"></a>  </span>
+<span id="cb9-12"><a href="#cb9-12" aria-hidden="true" tabindex="-1"></a>  trace <span class="op">=</span> pm.sample(<span class="dv">10000</span>, tune<span class="op">=</span><span class="dv">1000</span>, chains<span class="op">=</span><span class="dv">4</span>, cores<span class="op">=</span><span class="dv">1</span>, random_seed<span class="op">=</span><span class="dv">2027</span>)</span>
+<span id="cb9-13"><a href="#cb9-13" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb9-14"><a href="#cb9-14" aria-hidden="true" tabindex="-1"></a>  <span class="co"># generating posterior predictive sample</span></span>
 <span id="cb9-15"><a href="#cb9-15" aria-hidden="true" tabindex="-1"></a>  referralModelPosterior <span class="op">=</span> pm.sample_posterior_predictive(trace, extend_inferencedata<span class="op">=</span><span class="va">True</span>)</span></code></pre></div>
 </details>
@@ -2324,20 +2365,21 @@ Show code
 <span id="cb10-4"><a href="#cb10-4" aria-hidden="true" tabindex="-1"></a><span class="co"># posterior predictive check</span></span>
 <span id="cb10-5"><a href="#cb10-5" aria-hidden="true" tabindex="-1"></a><span class="co">#az.plot_ppc(referralModelPosterior, num_pp_samples=500, random_seed=7, alpha=0.3, textsize=14, kind=&#39;kde&#39;, show=True)</span></span>
 <span id="cb10-6"><a href="#cb10-6" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb10-7"><a href="#cb10-7" aria-hidden="true" tabindex="-1"></a><span class="co"># tabular and visual summary of the posterior probability distribution of the p parameter value</span></span>
+<span id="cb10-7"><a href="#cb10-7" aria-hidden="true" tabindex="-1"></a><span class="co"># tabular and visual summary of the posterior probability distribution of the referral rate</span></span>
 <span id="cb10-8"><a href="#cb10-8" aria-hidden="true" tabindex="-1"></a>az.summary(trace).<span class="bu">round</span>(<span class="dv">2</span>)</span></code></pre></div>
 </details>
 <pre><code>        mean    sd  hdi_3%  hdi_97%  ...  mcse_sd  ess_bulk  ess_tail  r_hat
-lambda   2.1  0.22    1.68     2.52  ...      0.0    3717.0    5616.0    1.0
+lambda   2.1  0.22    1.68     2.53  ...      0.0   16303.0   26981.0    1.0
 
 [1 rows x 9 columns]</code></pre>
 <details>
 <summary>
 Show code
 </summary>
-<div class="sourceCode" id="cb12"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb12-1"><a href="#cb12-1" aria-hidden="true" tabindex="-1"></a>az.plot_posterior(trace, hdi_prob<span class="op">=</span><span class="fl">.95</span>, show<span class="op">=</span><span class="va">True</span>)</span></code></pre></div>
+<div class="sourceCode" id="cb12"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb12-1"><a href="#cb12-1" aria-hidden="true" tabindex="-1"></a>posterior_chart(trace.posterior[<span class="st">&quot;lambda&quot;</span>], <span class="st">&quot;How many referrals per participant?&quot;</span>,</span>
+<span id="cb12-2"><a href="#cb12-2" aria-hidden="true" tabindex="-1"></a>                <span class="st">&quot;Expected referrals per participant&quot;</span>)</span></code></pre></div>
 </details>
-<p><img src="bayesian-simulation_files/figure-html5/unnamed-chunk-5-3.png" alt="" width="624" /></p>
+<p><img src="bayesian-simulation_files/figure-html5/unnamed-chunk-5-3.png" alt="Participants bring in an estimated 2.1 referrals each, with a 95% interval of roughly 1.7 to 2.5." width="662.4" /></p>
 </div>
 <p>We can now sample the posterior distributions of the parameters <code>p</code> and <code>lambda</code>, insert them into the dataframe, and for each row/combination calculate the expected number of referrals brought in by participating employees when the program is rolled out to the entire population of 1500 employees. As you can see below, using the IQR, our CHRO can expect recruiters to reach 790 to 990 potential candidates once the new company-wide referral program is in place.</p>
 <div class="layout-chunk" data-layout="l-body">
@@ -2345,33 +2387,18 @@ Show code
 <summary>
 Show code
 </summary>
-<div class="sourceCode" id="cb13"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb13-1"><a href="#cb13-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
-<span id="cb13-2"><a href="#cb13-2" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> matplotlib.pyplot <span class="im">as</span> plt</span>
-<span id="cb13-3"><a href="#cb13-3" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> seaborn <span class="im">as</span> sns</span>
-<span id="cb13-4"><a href="#cb13-4" aria-hidden="true" tabindex="-1"></a>sns.set_theme(style<span class="op">=</span><span class="st">&quot;white&quot;</span>)</span>
-<span id="cb13-5"><a href="#cb13-5" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb13-6"><a href="#cb13-6" aria-hidden="true" tabindex="-1"></a><span class="co"># sampling from the posterior distribution the parameters p and lambda</span></span>
-<span id="cb13-7"><a href="#cb13-7" aria-hidden="true" tabindex="-1"></a>posterior <span class="op">=</span> pd.DataFrame({</span>
-<span id="cb13-8"><a href="#cb13-8" aria-hidden="true" tabindex="-1"></a>    <span class="st">&#39;p&#39;</span>: idata[<span class="st">&#39;posterior&#39;</span>][<span class="st">&#39;p&#39;</span>].values.flatten(),</span>
-<span id="cb13-9"><a href="#cb13-9" aria-hidden="true" tabindex="-1"></a>    <span class="st">&#39;lambda&#39;</span>: trace[<span class="st">&#39;posterior&#39;</span>][<span class="st">&#39;lambda&#39;</span>].values.flatten()</span>
-<span id="cb13-10"><a href="#cb13-10" aria-hidden="true" tabindex="-1"></a>})</span>
-<span id="cb13-11"><a href="#cb13-11" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb13-12"><a href="#cb13-12" aria-hidden="true" tabindex="-1"></a><span class="co"># computing expected number of referrals with 1500 nominees</span></span>
-<span id="cb13-13"><a href="#cb13-13" aria-hidden="true" tabindex="-1"></a>posterior[<span class="st">&#39;expectedReferrals&#39;</span>] <span class="op">=</span> <span class="dv">1500</span><span class="op">*</span>posterior[<span class="st">&#39;p&#39;</span>]<span class="op">*</span>posterior[<span class="st">&#39;lambda&#39;</span>]</span>
-<span id="cb13-14"><a href="#cb13-14" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb13-15"><a href="#cb13-15" aria-hidden="true" tabindex="-1"></a><span class="co"># computing summary statistics</span></span>
-<span id="cb13-16"><a href="#cb13-16" aria-hidden="true" tabindex="-1"></a>m <span class="op">=</span> posterior[<span class="st">&#39;expectedReferrals&#39;</span>].mean().<span class="bu">round</span>(<span class="dv">1</span>)</span>
-<span id="cb13-17"><a href="#cb13-17" aria-hidden="true" tabindex="-1"></a>Q1 <span class="op">=</span> np.percentile(posterior[<span class="st">&#39;expectedReferrals&#39;</span>], <span class="dv">25</span>).<span class="bu">round</span>(<span class="dv">1</span>)</span>
-<span id="cb13-18"><a href="#cb13-18" aria-hidden="true" tabindex="-1"></a>Q2 <span class="op">=</span> np.percentile(posterior[<span class="st">&#39;expectedReferrals&#39;</span>], <span class="dv">50</span>).<span class="bu">round</span>(<span class="dv">1</span>)</span>
-<span id="cb13-19"><a href="#cb13-19" aria-hidden="true" tabindex="-1"></a>Q3 <span class="op">=</span> np.percentile(posterior[<span class="st">&#39;expectedReferrals&#39;</span>], <span class="dv">75</span>).<span class="bu">round</span>(<span class="dv">1</span>)</span>
-<span id="cb13-20"><a href="#cb13-20" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb13-21"><a href="#cb13-21" aria-hidden="true" tabindex="-1"></a><span class="co"># visualizing results</span></span>
-<span id="cb13-22"><a href="#cb13-22" aria-hidden="true" tabindex="-1"></a>sns.histplot(posterior[<span class="st">&#39;expectedReferrals&#39;</span>], bins<span class="op">=</span><span class="dv">30</span>, kde<span class="op">=</span><span class="va">True</span>, color<span class="op">=</span><span class="st">&#39;#5b7db6&#39;</span>).<span class="bu">set</span>(xlabel <span class="op">=</span><span class="st">&quot;Number of new referrals&quot;</span>, ylabel <span class="op">=</span> <span class="st">&quot;Count&quot;</span>)</span>
-<span id="cb13-23"><a href="#cb13-23" aria-hidden="true" tabindex="-1"></a>plt.gcf().suptitle(<span class="st">&#39;Expected referrals for program rollout to all 1500 employees&#39;</span>, fontsize<span class="op">=</span><span class="dv">13</span>)</span>
-<span id="cb13-24"><a href="#cb13-24" aria-hidden="true" tabindex="-1"></a>plt.gca().set_title(<span class="ss">f&#39;Mean=</span><span class="sc">{</span>m<span class="sc">}</span><span class="ss">, Q1=</span><span class="sc">{</span>Q1<span class="sc">}</span><span class="ss">, Median=</span><span class="sc">{</span>Q2<span class="sc">}</span><span class="ss">, Q3=</span><span class="sc">{</span>Q3<span class="sc">}</span><span class="ss">&#39;</span>, fontsize<span class="op">=</span><span class="dv">10</span>)</span>
-<span id="cb13-25"><a href="#cb13-25" aria-hidden="true" tabindex="-1"></a>plt.show()</span></code></pre></div>
+<div class="sourceCode" id="cb13"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb13-1"><a href="#cb13-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Pair independent draws from the two posterior distributions.</span></span>
+<span id="cb13-2"><a href="#cb13-2" aria-hidden="true" tabindex="-1"></a>posterior <span class="op">=</span> pd.DataFrame({</span>
+<span id="cb13-3"><a href="#cb13-3" aria-hidden="true" tabindex="-1"></a>    <span class="st">&quot;p&quot;</span>: idata.posterior[<span class="st">&quot;p&quot;</span>].values.ravel(),</span>
+<span id="cb13-4"><a href="#cb13-4" aria-hidden="true" tabindex="-1"></a>    <span class="st">&quot;lambda&quot;</span>: trace.posterior[<span class="st">&quot;lambda&quot;</span>].values.ravel()</span>
+<span id="cb13-5"><a href="#cb13-5" aria-hidden="true" tabindex="-1"></a>})</span>
+<span id="cb13-6"><a href="#cb13-6" aria-hidden="true" tabindex="-1"></a>posterior[<span class="st">&quot;expectedReferrals&quot;</span>] <span class="op">=</span> <span class="dv">1500</span> <span class="op">*</span> posterior[<span class="st">&quot;p&quot;</span>] <span class="op">*</span> posterior[<span class="st">&quot;lambda&quot;</span>]</span>
+<span id="cb13-7"><a href="#cb13-7" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb13-8"><a href="#cb13-8" aria-hidden="true" tabindex="-1"></a>posterior_chart(posterior[<span class="st">&quot;expectedReferrals&quot;</span>],</span>
+<span id="cb13-9"><a href="#cb13-9" aria-hidden="true" tabindex="-1"></a>                <span class="st">&quot;Expected referrals for 1,500 nominees&quot;</span>,</span>
+<span id="cb13-10"><a href="#cb13-10" aria-hidden="true" tabindex="-1"></a>                <span class="st">&quot;Expected number of referrals&quot;</span>, rollout<span class="op">=</span><span class="va">True</span>)</span></code></pre></div>
 </details>
-<p><img src="bayesian-simulation_files/figure-html5/unnamed-chunk-6-5.png" alt="" width="624" /></p>
+<p><img src="bayesian-simulation_files/figure-html5/unnamed-chunk-6-5.png" alt="Median of 882 expected referrals for 1,500 nominees. The middle half of posterior estimates spans 787 to 988 referrals." width="662.4" /></p>
 </div>
 <p>And it doesn’t have to end there. For example, this estimate can be combined with other inputs, e.g. the cost of a new referral program, the cost of an alternative solution, etc., to make a better informed decision, taking into account the existing uncertainty.</p>
 <div class="sourceCode" id="cb14"><pre class="sourceCode r distill-force-highlighting-css"><code class="sourceCode r"></code></pre></div>
