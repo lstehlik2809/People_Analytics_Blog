@@ -11,6 +11,8 @@ categories:
   - personality
   - psychometrics
   - validity
+  - recruitment and selection
+  - meta-analysis
 output:
   distill::distill_article:
     self_contained: false

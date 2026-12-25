@@ -8,11 +8,10 @@ author:
     url: https://www.linkedin.com/in/ludekstehlik/
 date: 08-15-2024
 categories:
-  - nlp
+  - text analytics
   - generative ai
-  - topic analysis
-  - linkedin
-  - collaboration
+  - embeddings
+  - python
 output:
   distill::distill_article:
     self_contained: false

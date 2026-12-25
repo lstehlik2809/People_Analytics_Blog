@@ -9,6 +9,8 @@ date: 08-29-2024
 categories:
   - teams
   - network analysis
+  - leadership and management
+  - r
 output:
   distill::distill_article:
     self_contained: false

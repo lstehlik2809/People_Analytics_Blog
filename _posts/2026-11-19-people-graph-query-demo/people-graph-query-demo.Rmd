@@ -14,8 +14,6 @@ categories:
   - career development
   - people analytics practice
   - web apps
-  - data visualization
-  - agentic ai
 output:
   distill::distill_article:
     toc: true

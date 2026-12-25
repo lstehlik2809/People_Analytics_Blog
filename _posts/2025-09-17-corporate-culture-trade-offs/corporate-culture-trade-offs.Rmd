@@ -9,8 +9,9 @@ date: 09-17-2025
 categories:
   - organizational culture
   - network analysis
-  - employee experience
   - glassdoor
+  - remote work
+  - r
 output:
   distill::distill_article:
     self_contained: false

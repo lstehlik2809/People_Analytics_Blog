@@ -8,11 +8,10 @@ author:
 date: 2026-11-24
 use_frontmatter_date: true
 categories:
-  - personality
   - well-being
+  - personality
   - experiments
   - causal inference
-  - mindfulness
 output:
   distill::distill_article:
     highlight: null

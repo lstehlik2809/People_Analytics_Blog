@@ -8,7 +8,8 @@ author:
 date: 08-06-2025
 categories:
   - data visualization
-  - hr management
+  - performance management
+  - r
 output:
   distill::distill_article:
     self_contained: false

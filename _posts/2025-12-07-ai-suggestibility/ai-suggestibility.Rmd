@@ -9,10 +9,9 @@ author:
 date: 12-07-2025
 categories:
   - generative ai
-  - behavioral science
-  - data science
+  - cognitive biases
   - cognitive science
-  - human-ai interaction
+  - experiments
 output:
   distill::distill_article:
     self_contained: false

@@ -9,7 +9,8 @@ author:
 date: 01-20-2023
 categories:
   - communication
-  - evidence-based management
+  - collaboration
+  - hr metrics
 output:
   distill::distill_article:
     self_contained: false

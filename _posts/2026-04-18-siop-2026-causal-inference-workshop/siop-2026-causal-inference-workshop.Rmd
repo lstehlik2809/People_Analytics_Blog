@@ -9,8 +9,9 @@ author:
 date: 2026-04-13
 categories:
   - causal inference
-  - siop
   - impact evaluation
+  - siop
+  - double machine learning
 output:
   distill::distill_article:
     self_contained: false

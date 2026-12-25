@@ -11,6 +11,7 @@ categories:
   - bayesian statistics
   - regression analysis
   - multilevel modeling
+  - teaching tools
   - web apps
 output:
   distill::distill_article:

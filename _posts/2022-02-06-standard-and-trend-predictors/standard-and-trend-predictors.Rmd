@@ -8,13 +8,10 @@ author:
     url: https://www.linkedin.com/in/ludekstehlik/
 date: 02-06-2022
 categories:
-  - predictive analytics
   - machine learning
-  - employee experience
-  - employee engagement
-  - employee satisfaction
-  - employee turnover
+  - engagement and satisfaction
   - collaboration
+  - employee turnover
 
 output:
   distill::distill_article:

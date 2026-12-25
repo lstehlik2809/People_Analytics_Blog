@@ -11,8 +11,9 @@ use_frontmatter_date: true
 categories:
   - bayesian statistics
   - causal inference
+  - quasi-experiments
+  - decision making
   - impact evaluation
-  - decision analysis
   - employee turnover
 output:
   distill::distill_article:

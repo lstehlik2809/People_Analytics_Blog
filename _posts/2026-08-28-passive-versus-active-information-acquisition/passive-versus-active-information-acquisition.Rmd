@@ -11,7 +11,8 @@ categories:
   - bayesian statistics
   - psychometrics
   - simulation
-  - adaptive methods
+  - teaching tools
+  - r
 output:
   distill::distill_article:
     toc: true

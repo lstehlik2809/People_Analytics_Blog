@@ -11,7 +11,6 @@ categories:
   - communication
   - collaboration
   - time management
-  - psychometrics
 output:
   distill::distill_article:
     self_contained: false

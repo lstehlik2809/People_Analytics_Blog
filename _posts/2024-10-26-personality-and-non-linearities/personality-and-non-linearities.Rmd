@@ -9,10 +9,11 @@ author:
 date: 10-26-2024
 categories:
   - personality
-  - predictive analytics
-  - regression analysis
+  - hogan assessments
   - machine learning
   - interpretability
+  - job performance
+  - r
 output:
   distill::distill_article:
     self_contained: false

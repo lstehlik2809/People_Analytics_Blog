@@ -9,7 +9,8 @@ author:
 date: 11-27-2023
 categories:
   - employee survey
-  - nlp
+  - embeddings
+  - text analytics
   - generative ai
   - psychometrics
 output:

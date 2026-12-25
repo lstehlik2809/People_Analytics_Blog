@@ -9,10 +9,9 @@ author:
 date: 05-02-2023
 categories:
   - generative ai
-  - ai
   - evidence-based management
   - hr management
-  - people management
+  - r
 output:
   distill::distill_article:
     self_contained: false

@@ -10,9 +10,8 @@ date: 2026-12-14
 use_frontmatter_date: true
 categories:
   - generative ai
-  - human-ai interaction
-  - behavioral science
   - ai ethics
+  - behavioral science
 output:
   distill::distill_article:
     toc: true

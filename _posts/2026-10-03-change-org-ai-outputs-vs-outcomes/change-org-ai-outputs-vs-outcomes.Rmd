@@ -8,14 +8,11 @@ author:
     url: https://www.linkedin.com/in/ludekstehlik/
 date: 2026-10-03
 categories:
-  - ai
   - generative ai
   - causal inference
-  - difference-in-differences
-  - embeddings
-  - evidence-based management
+  - quasi-experiments
   - impact evaluation
-  - human-ai interaction
+  - communication
 output:
   distill::distill_article:
     toc: true

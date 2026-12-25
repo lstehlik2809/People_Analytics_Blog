@@ -9,11 +9,9 @@ author:
 date: 2026-05-16
 categories:
   - causal inference
+  - causal graphs
   - agentic ai
-  - ai
   - generative ai
-  - impact evaluation
-  - human-ai interaction
 output:
   distill::distill_article:
     self_contained: false

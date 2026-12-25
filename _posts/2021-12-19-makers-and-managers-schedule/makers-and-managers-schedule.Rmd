@@ -10,6 +10,7 @@ date: 2021-12-19
 categories:
   - time management
   - collaboration
+  - meetings
 output:
   distill::distill_article:
     self_contained: false

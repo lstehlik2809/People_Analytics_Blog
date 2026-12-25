@@ -9,9 +9,9 @@ author:
 date: 2026-11-04
 categories:
   - generative ai
-  - statistics
   - cognitive science
   - communication
+  - statistics
 output:
   distill::distill_article:
     toc: true

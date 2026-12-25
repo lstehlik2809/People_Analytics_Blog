@@ -9,8 +9,9 @@ author:
 date: 03-12-2026
 categories:
   - causal inference
-  - experiments
+  - quasi-experiments
   - impact evaluation
+  - experiments
 output:
   distill::distill_article:
     self_contained: false

@@ -8,14 +8,12 @@ author:
     url: https://www.linkedin.com/in/ludekstehlik/
 date: 2026-07-28
 categories:
-  - web apps
-  - people analytics practice
-  - ai
-  - agentic ai
-  - embeddings
-  - nlp
   - knowledge management
-  - data visualization
+  - agentic ai
+  - generative ai
+  - embeddings
+  - people analytics practice
+  - web apps
 output:
   distill::distill_article:
     self_contained: false

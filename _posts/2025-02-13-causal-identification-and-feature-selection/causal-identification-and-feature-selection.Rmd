@@ -10,7 +10,7 @@ date: 02-13-2025
 categories:
   - causal inference
   - machine learning
-  - predictive analytics
+  - causal graphs
   - interpretability
 output:
   distill::distill_article:

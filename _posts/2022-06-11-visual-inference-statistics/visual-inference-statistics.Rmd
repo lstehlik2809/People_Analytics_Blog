@@ -10,6 +10,7 @@ date: 06-13-2022
 categories:
   - statistics
   - bayesian statistics
+  - data visualization
   - r
 
 output:

@@ -11,8 +11,10 @@ categories:
   - personality
   - big five
   - validity
-  - performance
-  - i/o psychology
+  - job performance
+  - meta-analysis
+  - recruitment and selection
+  - python
 output:
   distill::distill_article:
     self_contained: false

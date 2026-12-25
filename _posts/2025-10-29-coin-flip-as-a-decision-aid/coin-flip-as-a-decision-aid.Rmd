@@ -10,7 +10,7 @@ date: 10-29-2025
 categories:
   - decision making
   - behavioral science
-  - cognitive science
+  - experiments
 output:
   distill::distill_article:
     self_contained: false

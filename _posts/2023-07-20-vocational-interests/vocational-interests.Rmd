@@ -11,7 +11,7 @@ categories:
   - career development
   - meta-analysis
   - validity
-  - performance
+  - job performance
 output:
   distill::distill_article:
     self_contained: false

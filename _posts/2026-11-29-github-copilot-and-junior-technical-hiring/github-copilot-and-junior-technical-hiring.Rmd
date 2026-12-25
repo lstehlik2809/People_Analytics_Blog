@@ -13,7 +13,8 @@ categories:
   - generative ai
   - labor economics
   - causal inference
-  - impact evaluation
+  - quasi-experiments
+  - recruitment and selection
 output:
   distill::distill_article:
     highlight: null

@@ -9,9 +9,8 @@ author:
 date: 01-12-2023
 categories:
   - collaboration
-  - layoffs
+  - well-being
   - employee turnover
-  - employee engagement
 output:
   distill::distill_article:
     self_contained: false

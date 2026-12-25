@@ -8,10 +8,11 @@ author:
     url: https://www.linkedin.com/in/ludekstehlik/
 date: 03-14-2023
 categories:
-  - performance
-  - employee satisfaction
+  - engagement and satisfaction
+  - business outcomes
+  - longitudinal data
   - meta-analysis
-  - i/o psychology
+  - causal inference
 output:
   distill::distill_article:
     self_contained: false

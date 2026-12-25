@@ -9,9 +9,10 @@ author:
 date: 01-08-2026
 categories:
   - organizational design
-  - leadership
-  - people management
-  - future of work
+  - leadership and management
+  - causal inference
+  - machine learning
+  - python
 output:
   distill::distill_article:
     self_contained: false

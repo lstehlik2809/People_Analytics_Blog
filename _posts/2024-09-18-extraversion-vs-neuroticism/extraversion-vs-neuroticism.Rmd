@@ -10,6 +10,8 @@ date: 09-18-2024
 categories:
   - personality
   - big five
+  - psychometrics
+  - r
 output:
   distill::distill_article:
     self_contained: false

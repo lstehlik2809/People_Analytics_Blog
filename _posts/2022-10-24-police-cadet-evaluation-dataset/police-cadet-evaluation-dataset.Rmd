@@ -8,9 +8,9 @@ author:
     url: https://www.linkedin.com/in/ludekstehlik/
 date: 10-24-2022
 categories:
-  - data science
-  - recruitment
-  - learning and development
+  - recruitment and selection
+  - job performance
+  - r
 output:
   distill::distill_article:
     self_contained: false

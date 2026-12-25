@@ -9,7 +9,7 @@ author:
 date: 04-28-2024
 categories:
   - simulation
-  - learning and development
+  - teaching tools
 output:
   distill::distill_article:
     self_contained: false

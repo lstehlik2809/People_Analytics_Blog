@@ -8,9 +8,8 @@ author:
     url: https://www.linkedin.com/in/ludekstehlik/
 date: 05-30-2024
 categories:
-  - web apps
   - psychometrics
-  - learning and development
+  - teaching tools
 output:
   distill::distill_article:
     self_contained: false

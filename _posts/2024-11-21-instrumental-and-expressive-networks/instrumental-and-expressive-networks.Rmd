@@ -11,6 +11,7 @@ categories:
   - network analysis
   - employee turnover
   - meta-analysis
+  - collaboration
 output:
   distill::distill_article:
     self_contained: false

@@ -8,9 +8,9 @@ author:
     url: https://www.linkedin.com/in/ludekstehlik/
 date: 04-08-2025
 categories:
-  - employee engagement
   - personality
   - big five
+  - engagement and satisfaction
   - meta-analysis
 output:
   distill::distill_article:

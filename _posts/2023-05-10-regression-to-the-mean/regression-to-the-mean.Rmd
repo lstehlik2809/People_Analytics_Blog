@@ -8,8 +8,10 @@ author:
     url: https://www.linkedin.com/in/ludekstehlik/
 date: 05-10-2023
 categories:
-  - critical thinking
   - statistics
+  - critical thinking
+  - simulation
+  - engagement and satisfaction
   - r
 output:
   distill::distill_article:

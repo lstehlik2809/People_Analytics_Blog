@@ -9,10 +9,8 @@ author:
 date: 12-07-2022
 categories:
   - teams
-  - organizational culture
   - motivation
-  - goal setting
-  - hr metrics
+  - employee survey
 output:
   distill::distill_article:
     self_contained: false

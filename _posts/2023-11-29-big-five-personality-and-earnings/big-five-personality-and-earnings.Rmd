@@ -12,6 +12,7 @@ categories:
   - big five
   - labor economics
   - meta-analysis
+  - compensation and incentives
 output:
   distill::distill_article:
     self_contained: false

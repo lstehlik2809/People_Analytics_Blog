@@ -9,11 +9,11 @@ author:
 date: 2026-12-03
 use_frontmatter_date: true
 categories:
-  - people analytics
   - dashboards
   - data visualization
-  - workforce planning
   - bayesian statistics
+  - time series
+  - people analytics practice
   - web apps
 output:
   distill::distill_article:

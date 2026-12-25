@@ -9,8 +9,9 @@ author:
 date: 07-31-2025
 categories:
   - well-being
-  - psychology
   - causal inference
+  - longitudinal data
+  - labor economics
 output:
   distill::distill_article:
     self_contained: false

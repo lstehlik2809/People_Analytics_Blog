@@ -9,8 +9,9 @@ author:
 date: 05-06-2025
 categories:
   - well-being
-  - psychology
   - meta-analysis
+  - experiments
+  - r
 output:
   distill::distill_article:
     self_contained: false

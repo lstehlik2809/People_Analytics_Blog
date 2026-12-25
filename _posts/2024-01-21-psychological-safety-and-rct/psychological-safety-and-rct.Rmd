@@ -9,8 +9,8 @@ author:
 date: 01-21-2024
 categories:
   - teams
+  - leadership and management
   - experiments
-  - evidence-based management
   - causal inference
   - impact evaluation
 output:

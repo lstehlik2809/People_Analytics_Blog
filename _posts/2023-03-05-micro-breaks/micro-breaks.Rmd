@@ -9,7 +9,7 @@ author:
 date: 03-03-2023
 categories:
   - well-being
-  - performance
+  - job performance
   - meta-analysis
 output:
   distill::distill_article:

@@ -8,12 +8,10 @@ author:
     url: https://www.linkedin.com/in/ludekstehlik/
 date: 11-22-2023
 categories:
-  - gender bias
-  - diversity
+  - gender equality
+  - recruitment and selection
   - experiments
   - meta-analysis
-  - open science
-  - time series
 output:
   distill::distill_article:
     self_contained: false

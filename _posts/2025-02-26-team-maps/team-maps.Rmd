@@ -9,9 +9,9 @@ author:
 date: 02-26-2025
 categories:
   - personality
+  - hogan assessments
   - teams
   - data visualization
-  - feedback
 output:
   distill::distill_article:
     self_contained: false

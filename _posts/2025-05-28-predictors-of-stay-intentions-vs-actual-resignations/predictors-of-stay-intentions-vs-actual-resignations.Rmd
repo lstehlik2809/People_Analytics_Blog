@@ -9,8 +9,8 @@ author:
 date: 05-28-2025
 categories:
   - employee turnover
+  - employee survey
   - behavioral science
-  - predictive analytics
 output:
   distill::distill_article:
     self_contained: false

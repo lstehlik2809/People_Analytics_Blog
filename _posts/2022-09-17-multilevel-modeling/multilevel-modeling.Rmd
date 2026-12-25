@@ -11,7 +11,7 @@ categories:
   - multilevel modeling
   - bayesian statistics
   - collaboration
-  - employee engagement
+  - engagement and satisfaction
   - r
 output:
   distill::distill_article:

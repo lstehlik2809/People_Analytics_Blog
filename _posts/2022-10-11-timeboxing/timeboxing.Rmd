@@ -9,8 +9,9 @@ author:
 date: 10-11-2022
 categories:
   - time management
-  - regression analysis
   - causal inference
+  - regression analysis
+  - collaboration
 output:
   distill::distill_article:
     self_contained: false

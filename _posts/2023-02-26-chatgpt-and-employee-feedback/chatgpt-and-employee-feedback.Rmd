@@ -9,11 +9,8 @@ author:
 date: 02-22-2023
 categories:
   - generative ai
-  - ai
-  - hr management
-  - employee engagement
+  - text analytics
   - employee survey
-  - ai at work
 output:
   distill::distill_article:
     self_contained: false

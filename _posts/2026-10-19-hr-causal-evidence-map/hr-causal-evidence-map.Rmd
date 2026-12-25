@@ -8,16 +8,12 @@ author:
     url: https://www.linkedin.com/in/ludekstehlik/
 date: 2026-10-19
 categories:
-  - web apps
   - causal inference
+  - impact evaluation
   - evidence-based management
   - hr management
-  - research methods
-  - experiments
-  - performance
-  - people analytics practice
-  - data visualization
-  - impact evaluation
+  - business outcomes
+  - web apps
 output:
   distill::distill_article:
     toc: true

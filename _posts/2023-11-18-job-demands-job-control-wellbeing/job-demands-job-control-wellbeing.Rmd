@@ -10,6 +10,7 @@ date: 11-18-2023
 categories:
   - well-being
   - meta-analysis
+  - bayesian statistics
 output:
   distill::distill_article:
     self_contained: false

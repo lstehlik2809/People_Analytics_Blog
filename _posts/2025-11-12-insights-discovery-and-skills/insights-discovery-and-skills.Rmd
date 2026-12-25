@@ -9,9 +9,8 @@ author:
 date: 11-12-2025
 categories:
   - personality
-  - skills
-  - psychometrics
   - validity
+  - skills
 output:
   distill::distill_article:
     self_contained: false

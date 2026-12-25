@@ -9,14 +9,13 @@ author:
 date: 2026-12-08
 use_frontmatter_date: true
 categories:
-  - web apps
-  - people analytics practice
   - agentic ai
-  - people management
-  - employee experience
-  - evidence-based management
-  - human-ai interaction
+  - generative ai
+  - leadership and management
   - ai ethics
+  - people analytics practice
+  - human-ai interaction
+  - web apps
 output:
   distill::distill_article:
     highlight: null

@@ -11,8 +11,7 @@ categories:
   - network analysis
   - psychometrics
   - employee survey
-  - employee engagement
-  - employee satisfaction
+  - engagement and satisfaction
   - r
 output:
   distill::distill_article:

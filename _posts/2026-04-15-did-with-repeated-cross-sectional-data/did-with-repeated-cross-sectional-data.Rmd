@@ -9,11 +9,11 @@ author:
 date: 2026-04-17
 categories:
   - causal inference
-  - panel data
-  - employee survey
-  - difference-in-differences
+  - quasi-experiments
   - double machine learning
+  - employee survey
   - impact evaluation
+  - longitudinal data
 output:
   distill::distill_article:
     self_contained: false

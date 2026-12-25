@@ -8,11 +8,10 @@ author:
     url: https://www.linkedin.com/in/ludekstehlik/
 date: 11-06-2025
 categories:
-  - ai
   - generative ai
+  - recruitment and selection
   - labor economics
-  - future of work
-  - human-ai interaction
+  - ai at work
 output:
   distill::distill_article:
     self_contained: false

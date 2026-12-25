@@ -10,10 +10,9 @@ date: 2026-11-24
 use_frontmatter_date: true
 categories:
   - machine learning
-  - ai
-  - predictive analytics
-  - web apps
   - employee turnover
+  - people analytics practice
+  - web apps
 output:
   distill::distill_article:
     highlight: null

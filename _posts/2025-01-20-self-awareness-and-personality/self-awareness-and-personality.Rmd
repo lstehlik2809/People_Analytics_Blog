@@ -9,7 +9,10 @@ author:
 date: 01-20-2025
 categories:
   - personality
+  - hogan assessments
   - feedback
+  - cognitive biases
+  - leadership and management
 output:
   distill::distill_article:
     self_contained: false

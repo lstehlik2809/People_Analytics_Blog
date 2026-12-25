@@ -11,15 +11,11 @@ use_frontmatter_date: true
 categories:
   - personality
   - big five
-  - web apps
-  - machine learning
-  - embeddings
-  - generative ai
-  - fun with data
-  - agentic ai
-  - validity
   - computer vision
+  - validity
+  - fun with data
   - ai ethics
+  - web apps
 output:
   distill::distill_article:
     toc: true

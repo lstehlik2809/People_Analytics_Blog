@@ -10,7 +10,6 @@ date: 01-08-2023
 categories:
   - evidence-based management
   - hr management
-  - people management
 output:
   distill::distill_article:
     self_contained: false

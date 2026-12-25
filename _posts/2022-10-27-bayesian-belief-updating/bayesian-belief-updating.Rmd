@@ -10,8 +10,8 @@ date: 10-27-2022
 categories:
   - bayesian statistics
   - simulation
+  - teaching tools
   - critical thinking
-  - rationality
   - r
 output:
   distill::distill_article:

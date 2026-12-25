@@ -8,10 +8,8 @@ author:
     url: https://www.linkedin.com/in/ludekstehlik/
 date: 12-15-2025
 categories:
-  - data science
+  - causal graphs
   - causal inference
-  - network analysis
-  - critical thinking
 output:
   distill::distill_article:
     self_contained: false

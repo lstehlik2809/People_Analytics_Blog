@@ -8,8 +8,12 @@ author:
     url: https://www.linkedin.com/in/ludekstehlik/
 date: 2026-06-29
 categories:
-  - fun with data
+  - critical thinking
   - cognitive biases
+  - teaching tools
+  - simulation
+  - web apps
+  - fun with data
 output:
   distill::distill_article:
     self_contained: false

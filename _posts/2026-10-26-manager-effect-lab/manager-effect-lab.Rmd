@@ -8,16 +8,12 @@ author:
     url: https://www.linkedin.com/in/ludekstehlik/
 date: 2026-10-26
 categories:
-  - web apps
-  - leadership
+  - leadership and management
+  - teams
   - human-ai interaction
   - generative ai
-  - teams
-  - decision making
-  - communication
   - psychometrics
-  - causal inference
-  - learning and development
+  - web apps
 output:
   distill::distill_article:
     toc: true

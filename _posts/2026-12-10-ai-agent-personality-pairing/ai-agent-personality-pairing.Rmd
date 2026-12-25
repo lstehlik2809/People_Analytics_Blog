@@ -9,10 +9,12 @@ date: 2026-12-10
 use_frontmatter_date: true
 categories:
   - agentic ai
+  - generative ai
   - human-ai interaction
   - personality
+  - big five
   - bayesian statistics
-  - open science
+  - research methods
 output:
   distill::distill_article:
     highlight: null

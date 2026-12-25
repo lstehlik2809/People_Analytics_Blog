@@ -9,13 +9,9 @@ author:
 date: 2026-07-07
 categories:
   - employee survey
-  - employee engagement
-  - employee experience
-  - employee listening
-  - survey participation
+  - engagement and satisfaction
   - regression analysis
   - psychometrics
-  - statistics
 output:
   distill::distill_article:
     self_contained: false

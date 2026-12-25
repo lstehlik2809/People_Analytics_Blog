@@ -12,6 +12,7 @@ categories:
   - communication
   - personality
   - big five
+  - r
 output:
   distill::distill_article:
     self_contained: false

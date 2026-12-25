@@ -9,9 +9,10 @@ author:
 date: 2026-11-18
 use_frontmatter_date: true
 categories:
-  - employee listening
-  - human-ai interaction
+  - employee survey
   - ai at work
+  - human-ai interaction
+  - experiments
 output:
   distill::distill_article:
     toc: true

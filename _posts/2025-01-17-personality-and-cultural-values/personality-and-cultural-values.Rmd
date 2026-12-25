@@ -10,9 +10,8 @@ date: 01-17-2025
 categories:
   - personality
   - big five
-  - organizational culture
-  - multilevel modeling
   - cross-cultural differences
+  - multilevel modeling
 output:
   distill::distill_article:
     self_contained: false

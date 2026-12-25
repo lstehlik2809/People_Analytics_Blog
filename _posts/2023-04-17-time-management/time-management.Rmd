@@ -10,8 +10,8 @@ date: 04-17-2023
 categories:
   - time management
   - meta-analysis
-  - employee satisfaction
-  - performance
+  - engagement and satisfaction
+  - job performance
   - well-being
 output:
   distill::distill_article:

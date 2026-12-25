@@ -8,13 +8,10 @@ author:
     url: https://www.linkedin.com/in/ludekstehlik/
 date: 10-10-2023
 categories:
-  - web apps
-  - employee experience
-  - nlp
-  - generative ai
+  - knowledge management
   - embeddings
-  - ai
-  - ai at work
+  - generative ai
+  - web apps
 output:
   distill::distill_article:
     self_contained: false

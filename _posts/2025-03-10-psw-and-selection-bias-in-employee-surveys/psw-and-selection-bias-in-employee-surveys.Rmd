@@ -10,6 +10,7 @@ date: 03-10-2025
 categories:
   - employee survey
   - causal inference
+  - python
 output:
   distill::distill_article:
     self_contained: false

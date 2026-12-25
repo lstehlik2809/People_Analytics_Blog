@@ -10,8 +10,9 @@ date: 2026-11-14
 use_frontmatter_date: true
 categories:
   - people analytics practice
-  - agentic ai
   - knowledge management
+  - agentic ai
+  - generative ai
 output:
   distill::distill_article:
     toc: true

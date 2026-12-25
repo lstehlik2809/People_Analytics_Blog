@@ -9,8 +9,10 @@ author:
 date: 2026-06-14
 categories:
   - causal inference
+  - quasi-experiments
   - research methods
   - critical thinking
+  - well-being
 output:
   distill::distill_article:
     self_contained: false

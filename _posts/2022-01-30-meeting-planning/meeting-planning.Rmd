@@ -9,6 +9,8 @@ author:
 date: 2022-01-30
 categories:
   - meetings
+  - time management
+  - r
 output:
   distill::distill_article:
     self_contained: false

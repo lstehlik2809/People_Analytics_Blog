@@ -9,9 +9,10 @@ author:
 date: 04-24-2023
 categories:
   - glassdoor
-  - employee experience
-  - employee satisfaction
+  - engagement and satisfaction
   - employee turnover
+  - multilevel modeling
+  - r
 output:
   distill::distill_article:
     self_contained: false

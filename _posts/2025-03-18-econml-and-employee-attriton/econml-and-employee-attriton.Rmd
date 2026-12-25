@@ -9,8 +9,10 @@ author:
 date: 03-18-2025
 categories:
   - causal inference
-  - python
+  - double machine learning
+  - machine learning
   - employee turnover
+  - python
 output:
   distill::distill_article:
     self_contained: false

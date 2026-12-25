@@ -9,6 +9,8 @@ author:
 date: 06-01-2023
 categories:
   - bayesian statistics
+  - causal graphs
+  - machine learning
 output:
   distill::distill_article:
     self_contained: false

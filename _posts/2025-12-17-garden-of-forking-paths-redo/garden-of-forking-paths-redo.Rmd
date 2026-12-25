@@ -9,7 +9,7 @@ author:
 date: 12-17-2025
 categories:
   - career development
-  - time series
+  - decision making
 output:
   distill::distill_article:
     self_contained: false

@@ -9,8 +9,9 @@ author:
 date: 10-02-2024
 categories:
   - employee turnover
-  - employee satisfaction
+  - engagement and satisfaction
   - simulation
+  - longitudinal data
   - r
 output:
   distill::distill_article:

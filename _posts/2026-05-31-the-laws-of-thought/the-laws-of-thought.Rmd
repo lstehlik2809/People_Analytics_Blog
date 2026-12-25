@@ -9,9 +9,8 @@ author:
 date: 2026-05-31
 categories:
   - cognitive science
-  - ai
-  - machine learning
   - generative ai
+  - knowledge management
 output:
   distill::distill_article:
     self_contained: false

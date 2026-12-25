@@ -10,6 +10,7 @@ date: 04-22-2025
 categories:
   - employee survey
   - regression analysis
+  - r
 output:
   distill::distill_article:
     self_contained: false

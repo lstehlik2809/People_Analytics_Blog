@@ -10,8 +10,9 @@ date: 2026-06-25
 categories:
   - organizational culture
   - glassdoor
-  - performance
+  - business outcomes
   - bayesian statistics
+  - multilevel modeling
 output:
   distill::distill_article:
     self_contained: false

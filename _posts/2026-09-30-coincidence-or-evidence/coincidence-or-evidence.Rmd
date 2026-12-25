@@ -11,11 +11,8 @@ categories:
   - cognitive science
   - bayesian statistics
   - critical thinking
-  - rationality
   - cognitive biases
-  - causal reasoning
   - psychometrics
-  - cognitive psychometrics
 output:
   distill::distill_article:
     toc: true

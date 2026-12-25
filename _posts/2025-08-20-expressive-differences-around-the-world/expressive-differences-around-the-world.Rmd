@@ -8,8 +8,8 @@ author:
     url: https://www.linkedin.com/in/ludekstehlik/
 date: 08-15-2025
 categories:
-  - communication
   - cross-cultural differences
+  - communication
 output:
   distill::distill_article:
     self_contained: false

@@ -8,14 +8,12 @@ author:
     url: https://www.linkedin.com/in/ludekstehlik/
 date: 2026-08-18
 categories:
-  - web apps
   - knowledge management
-  - topic analysis
+  - text analytics
   - network analysis
-  - data visualization
-  - generative ai
   - embeddings
   - people analytics practice
+  - web apps
 output:
   distill::distill_article:
     toc: true

@@ -9,9 +9,11 @@ author:
 date: 01-08-2024
 categories:
   - teams
-  - innovation
-  - leadership
   - meta-analysis
+  - leadership and management
+  - diversity
+  - r
+  - python
 output:
   distill::distill_article:
     self_contained: false

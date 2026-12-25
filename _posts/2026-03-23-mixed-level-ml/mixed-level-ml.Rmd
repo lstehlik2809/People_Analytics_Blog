@@ -11,7 +11,8 @@ categories:
   - machine learning
   - multilevel modeling
   - causal inference
-  - predictive analytics
+  - double machine learning
+  - python
 output:
   distill::distill_article:
     self_contained: false

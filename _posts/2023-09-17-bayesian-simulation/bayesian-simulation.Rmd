@@ -10,8 +10,9 @@ date: 09-17-2023
 categories:
   - bayesian statistics
   - simulation
-  - python
   - decision making
+  - recruitment and selection
+  - python
 output:
   distill::distill_article:
     self_contained: false

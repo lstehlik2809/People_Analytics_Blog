@@ -12,8 +12,8 @@ categories:
   - personality
   - big five
   - meta-analysis
+  - communication
   - web apps
-  - data visualization
 output:
   distill::distill_article:
     toc: true

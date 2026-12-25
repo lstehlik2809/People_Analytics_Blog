@@ -9,10 +9,9 @@ author:
 date: 02-05-2026
 categories:
   - employee turnover
-  - people management
-  - panel data
-  - statistics
-  - causal inference
+  - leadership and management
+  - longitudinal data
+  - regression analysis
 output:
   distill::distill_article:
     self_contained: false

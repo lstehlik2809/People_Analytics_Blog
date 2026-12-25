@@ -9,8 +9,8 @@ author:
 date: 02-29-2024
 categories:
   - personality
-  - validity
   - big five
+  - validity
   - critical thinking
 output:
   distill::distill_article:

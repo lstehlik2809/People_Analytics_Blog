@@ -9,10 +9,8 @@ author:
 date: 09-29-2025
 categories:
   - cognitive science
-  - data science
   - critical thinking
-  - well-being
-  - rationality
+  - cognitive biases
 output:
   distill::distill_article:
     self_contained: false

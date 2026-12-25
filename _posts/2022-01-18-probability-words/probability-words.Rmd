@@ -10,6 +10,8 @@ date: 2022-01-18
 categories:
   - statistics
   - cognitive science
+  - communication
+  - r
 output:
   distill::distill_article:
     self_contained: false

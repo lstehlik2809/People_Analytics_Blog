@@ -9,8 +9,7 @@ author:
 date: 12-12-2024
 categories:
   - performance management
-  - employee survey
-  - i/o psychology
+  - leadership and management
 output:
   distill::distill_article:
     self_contained: false

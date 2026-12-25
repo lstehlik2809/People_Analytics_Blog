@@ -9,8 +9,8 @@ author:
 date: 02-05-2025
 categories:
   - career development
-  - i/o psychology
   - meta-analysis
+  - r
 output:
   distill::distill_article:
     self_contained: false

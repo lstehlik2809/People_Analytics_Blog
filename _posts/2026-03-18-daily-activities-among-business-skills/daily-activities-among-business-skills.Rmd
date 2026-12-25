@@ -9,8 +9,8 @@ author:
 date: 03-18-2026
 categories:
   - skills
-  - time management
   - embeddings
+  - fun with data
 output:
   distill::distill_article:
     self_contained: false

@@ -9,6 +9,7 @@ author:
 date: 03-17-2023
 categories:
   - meetings
+  - collaboration
 output:
   distill::distill_article:
     self_contained: false
