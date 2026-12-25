@@ -1,0 +1,36 @@
+---
+title: "Time to fill fell from 47 to 35 days"
+description: |
+  An example using six months of illustrative hiring data.
+draft: true
+output:
+  distill::distill_article:
+    self_contained: false
+    code_folding: true
+---
+
+<!-- Replace the demo data, title, alt text and caption. Add your author, date and categories before publication. -->
+
+```{r setup, include=FALSE}
+library(ggplot2)
+source(here::here("scripts/charts/pa_charts.R"), local = TRUE)
+```
+
+```{r trend, fig.width=6.9, fig.height=4.6, fig.retina=2, dev="ragg_png", fig.alt="Illustrative median time to fill fell from 47 days in January to 35 in June, below the 40-day target."}
+trend <- data.frame(month = 1:6, days = c(47, 45, 46, 41, 38, 35))
+line <- ggplot(trend, aes(month, days)) +
+  geom_hline(yintercept = 40, colour = pa$slate, linetype = "dashed", linewidth = .65) +
+  annotate("text", x = 1, y = 41.1, label = "Target  40 days", colour = pa$muted,
+           hjust = 0, size = 3.8) +
+  geom_line(colour = pa$petrol, linewidth = 1.05) +
+  geom_point(colour = pa$petrol, size = 2.9) +
+  geom_text(data = subset(trend, month %in% c(1, 6)), aes(label = days),
+            nudge_y = 1.35, colour = pa$petrol, fontface = "bold", size = 4.3) +
+  scale_x_continuous(breaks = 1:6, labels = month.abb[1:6]) +
+  scale_y_continuous(breaks = seq(30, 50, 5), limits = c(30, 50)) +
+  labs(title = "Time to fill fell from 47 to 35 days",
+       subtitle = "Median days from opening a role to accepting an offer",
+       x = NULL, y = "Days", caption = "Illustrative data · Roles grouped by month of acceptance.") +
+  theme_pa()
+line
+```

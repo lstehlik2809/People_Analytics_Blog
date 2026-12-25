@@ -1,0 +1,37 @@
+---
+title: "Time to fill fell from 47 to 35 days"
+description: |
+  An example using six months of illustrative hiring data.
+draft: true
+output:
+  distill::distill_article:
+    self_contained: false
+    code_folding: true
+---
+
+<!-- Replace the demo data, title, alt text and caption. Add your author, date and categories before publication. -->
+
+```{r setup, include=FALSE}
+library(reticulate)
+invisible(import_from_path("pa_charts", here::here("scripts/charts")))
+```
+
+```{python trend, fig.width=6.9, fig.height=4.6, fig.retina=2, fig.alt="Illustrative median time to fill fell from 47 days in January to 35 in June, below the 40-day target."}
+import matplotlib.pyplot as plt
+from pa_charts import PA, pa_figure
+
+months = ["Jan", "Feb", "Mar", "Apr", "May", "Jun"]
+days = [47, 45, 46, 41, 38, 35]
+fig, ax = pa_figure(
+    "Time to fill fell from 47 to 35 days",
+    "Median days from opening a role to accepting an offer",
+    "Illustrative data · Roles grouped by month of acceptance.")
+_ = ax.axhline(40, linestyle="--", color=PA["slate"], linewidth=1.35)
+_ = ax.text(0, 41.1, "Target  40 days", color=PA["muted"], fontsize=10.5, va="center")
+_ = ax.plot(months, days, color=PA["petrol"], lw=2.3, marker="o", markersize=7)
+for i in [0, len(months)-1]:
+    _ = ax.text(i, days[i]+1.35, str(days[i]), ha="center", va="center",
+            color=PA["petrol"], weight="bold", fontsize=11.5)
+_ = ax.set(ylim=(29, 51), yticks=range(30, 51, 5), ylabel="Days")
+plt.show()
+```
