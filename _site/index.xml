@@ -154,7 +154,7 @@
       <category>agentic ai</category>
       <guid>https://blog-about-people-analytics.netlify.app/posts/2026-11-19-people-graph-query-demo</guid>
       <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
-      <media:content url="https://blog-about-people-analytics.netlify.app/posts/2026-11-19-people-graph-query-demo/./people-graph-demo.gif" medium="image" type="image/gif"/>
+      <media:content url="https://blog-about-people-analytics.netlify.app/posts/2026-11-19-people-graph-query-demo/./people-graph-preview.png" medium="image" type="image/png" width="1607" height="1484"/>
     </item>
     <item>
       <title>AI implementation at work: worker preferences for task changes</title>
@@ -404,7 +404,7 @@
       <category>performance management</category>
       <guid>https://blog-about-people-analytics.netlify.app/posts/2026-10-06-decision-tree-foldback</guid>
       <pubDate>Tue, 06 Oct 2026 00:00:00 +0000</pubDate>
-      <media:content url="https://blog-about-people-analytics.netlify.app/posts/2026-10-06-decision-tree-foldback/./foldback_pic.png" medium="image" type="image/png" width="1426" height="1232"/>
+      <media:content url="https://blog-about-people-analytics.netlify.app/posts/2026-10-06-decision-tree-foldback/./foldback_pic.png" medium="image" type="image/png" width="1607" height="1118"/>
     </item>
     <item>
       <title>Change.org: AI outputs vs outcomes</title>
@@ -524,7 +524,7 @@
       <category>psychometrics</category>
       <guid>https://blog-about-people-analytics.netlify.app/posts/2026-09-07-life-success-personality-profiles</guid>
       <pubDate>Tue, 08 Sep 2026 00:00:00 +0000</pubDate>
-      <media:content url="https://blog-about-people-analytics.netlify.app/posts/2026-09-07-life-success-personality-profiles/./chart_pic.png" medium="image" type="image/png" width="553" height="772"/>
+      <media:content url="https://blog-about-people-analytics.netlify.app/posts/2026-09-07-life-success-personality-profiles/./life-success-preview.png" medium="image" type="image/png" width="1607" height="1382"/>
     </item>
     <item>
       <title>Causal Inference with Bayesian Networks</title>
@@ -582,7 +582,7 @@
       <category>people analytics practice</category>
       <guid>https://blog-about-people-analytics.netlify.app/posts/2026-08-18-directionally-correct-podcast-topic-explorer</guid>
       <pubDate>Tue, 18 Aug 2026 00:00:00 +0000</pubDate>
-      <media:content url="https://blog-about-people-analytics.netlify.app/posts/2026-08-18-directionally-correct-podcast-topic-explorer/./illustrative_pic.png" medium="image" type="image/png" width="1473" height="885"/>
+      <media:content url="https://blog-about-people-analytics.netlify.app/posts/2026-08-18-directionally-correct-podcast-topic-explorer/./illustrative_pic.png" medium="image" type="image/png" width="1607" height="1314"/>
     </item>
     <item>
       <title>Turning Outlook calendar data into a collaboration map</title>
@@ -596,7 +596,7 @@
       <category>generative ai</category>
       <guid>https://blog-about-people-analytics.netlify.app/posts/2026-08-11-meeting-ego-network-app</guid>
       <pubDate>Tue, 11 Aug 2026 00:00:00 +0000</pubDate>
-      <media:content url="https://blog-about-people-analytics.netlify.app/posts/2026-08-11-meeting-ego-network-app/./calendar_ego_network_pic.png" medium="image" type="image/png" width="1375" height="829"/>
+      <media:content url="https://blog-about-people-analytics.netlify.app/posts/2026-08-11-meeting-ego-network-app/./calendar_ego_network_pic.png" medium="image" type="image/png" width="1607" height="1266"/>
     </item>
     <item>
       <title>Women, men, and sixteen sinking ships</title>

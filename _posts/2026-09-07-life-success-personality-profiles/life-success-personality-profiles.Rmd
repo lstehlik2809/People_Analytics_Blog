@@ -2,7 +2,7 @@
 title: "The Big Five and different ways of succeeding"
 description: |
   See how your Big Five traits compare with 10 different success profiles from a large meta-analysis.
-preview: ./chart_pic.png
+preview: ./life-success-preview.png
 author:
   - name: Luděk Stehlík
     url: https://www.linkedin.com/in/ludekstehlik/
@@ -46,10 +46,14 @@ You enter your Big Five percentiles and the app converts them into standardized 
 
 Under the hood, it uses a Pearson correlation across the five traits, based on the study’s centred regression profiles. Overall personality elevation is shown separately, and there’s also an optional exploratory regression view that includes both level and pattern effects.
 
-In the default view, what you get is a ranking of how closely your profile resembles the research profiles.
+The app opens with an example you can edit. In the default view, Ingenuity comes out on top for that profile. Switch to Combined model and Accomplishment takes first place. To try your own scores, select My profile and paste all five percentiles at once.
 
 If you want to try it, go 👉 [here](https://lstehlik2809.github.io/life-success-profile-match/){target="_blank"}.
 
+<div>
+<a href="https://lstehlik2809.github.io/life-success-profile-match/" target="_blank" rel="noopener"><img src="life-success-preview.png" data-external="1" alt="The Big Five example profile, ranked by shape similarity to ten forms of life success, with Ingenuity selected." width="1607" height="1382" style="width:100%;height:auto;display:block;"></a>
+<details style="margin-top:1rem"><summary style="cursor:pointer">View the 4-page walkthrough (PDF)</summary>
+<p><a href="files/life-success-linkedin-carousel.pdf" target="_blank" rel="noopener">Open the PDF in a new tab</a></p>
 <object
   data="files/life-success-linkedin-carousel.pdf"
   type="application/pdf"
@@ -60,6 +64,8 @@ If you want to try it, go 👉 [here](https://lstehlik2809.github.io/life-succes
     <a href="files/life-success-linkedin-carousel.pdf" download>Download the PDF</a>.
   </p>
 </object>
+</details>
+</div>
 <br>
 
 ⚠️ A few caveats are worth keeping in mind. Most of the evidence in the study is cross-sectional and correlational. A strong match may suggest greater aptitude for that form of success, but it doesn’t give you a precise probability of achieving it, and it doesn’t mean that changing a personality trait would cause a particular outcome.
