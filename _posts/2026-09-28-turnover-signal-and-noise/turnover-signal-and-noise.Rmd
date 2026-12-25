@@ -34,13 +34,13 @@ A few things it shows:
 4. So the issue is less how often we look and more which yardstick we use. A rolling 12-month TR has the same variability as the annual one, but spreads a real change over several months. Window-specific reference bands - or [XmR](https://blog-about-people-analytics.netlify.app/posts/2024-10-30-xmr-charts-in-people-analytics/){target="_blank"} limits estimated from monthly data - give us a more appropriate yardstick, but there's no free lunch. At the app's default settings, with XmR limits based on one year of data, relying only on points outside the limits misses ~58% of real 25-60% relative shifts starting between months 7 and 18 of a 24-month dashboard: no signal at or after the change before the dashboard ends. Adding the other two rules used here cuts those misses to ~20%, but then at least one rule also fires in ~4 in 10 dashboards where nothing changed at all. More ways to look, more chances to see something.
 
 <figure style="text-align:center;">
-  <img src="./app_pic.png" style="width:100%;">
+  <a href="https://lstehlik2809.github.io/turnover-signal-noise/" target="_blank" rel="noopener"><img src="./app_pic.png" alt="With a constant 10% turnover rate, annualized monthly figures vary much more than annual figures across 1,000 simulated years." style="width:100%;height:auto;"></a>
 </figure>
 
-The second part is a game: 24 monthly readings, half the time with a hidden real change, and a scoreboard comparing your calls with the XmR rules. After answering, you can hide or show a rolling 12-month line beside the true rate to explore smoothing and the gradual response to change. Telling signal from noise by eye is hard, yet an approximate model that knows the true baseline and how rounds are generated gets ~94% right by combining evidence across months.
+After looking at one year and then replaying many years, you get to play a game with 24 monthly readings, half the time with a hidden real change, and a scoreboard comparing your calls with the XmR rules. After answering, you can hide or show a rolling 12-month line beside the true rate to explore smoothing and the gradual response to change. Telling signal from noise by eye is hard, yet an approximate model that knows the true baseline and how rounds are generated gets ~94% right by combining evidence across months.
 
 <figure style="text-align:center;">
-  <img src="./app_pic2.png" style="width:100%;">
+  <a href="https://lstehlik2809.github.io/turnover-signal-noise/" target="_blank" rel="noopener"><img src="./app_pic2.png" alt="Turnover fell in month 7. The chart shows the monthly readings, the true rate and the gradual response of the rolling 12-month rate." style="width:100%;height:auto;"></a>
 </figure>
 
 You can play with it [here](https://lstehlik2809.github.io/turnover-signal-noise/){target="_blank"}.
