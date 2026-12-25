@@ -39,4 +39,4 @@ Curious about [those 7 studies where things got worse](https://lstehlik2809.gith
 
 [Sharing it here](https://lstehlik2809.github.io/hr-evidence-atlas/){target="_blank"} in case you find something interesting, or an approach worth trying in a project of your own. 
 
-<a href="https://lstehlik2809.github.io/hr-evidence-atlas/" target="_blank" rel="noopener"><img src="evidence-map2.png" data-external="1" alt="HR practices and outcomes measured in the 68 studies in the evidence map." width="2360" height="1230" style="width:100%;height:auto;display:block;"></a>
+<a href="https://lstehlik2809.github.io/hr-evidence-atlas/" target="_blank" rel="noopener"><img src="evidence-map2.png" data-external="1" alt="Of 31 studies measuring business output, 16 reported improvement, 7 mixed results, 7 worse outcomes and 1 no detectable effect." width="2360" height="1230" style="width:100%;height:auto;display:block;"></a>
