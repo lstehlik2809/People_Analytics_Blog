@@ -7,6 +7,7 @@ author:
   - name: Luděk Stehlík
     url: https://www.linkedin.com/in/ludekstehlik/
 date: 2026-11-11
+use_frontmatter_date: true
 categories:
   - personality
   - big five
