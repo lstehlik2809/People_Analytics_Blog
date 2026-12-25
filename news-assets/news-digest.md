@@ -1,6 +1,32 @@
 # People Analytics News
 
-30-day digest through 2026-12-24 (Europe/Prague).
+30-day digest through 2026-12-25 (Europe/Prague).
+
+## 2026-12-25
+
+### [Organizational culture, salary, and turnover intention among Chinese social workers: a national study](<https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.1924974/full>)
+
+Frontiers in Psychology · Peer-reviewed research · 2026-12-24
+
+In a stratified survey of 5,174 social workers across 56 Chinese cities, pay satisfaction and supervisor support were more strongly associated with intent to leave than salary alone. The study measured intentions at one point in time, not actual departures.
+
+**Why it matters for practice** — When investigating retention in social service agencies, measure pay satisfaction and supervisor support alongside salary. Link those responses to later voluntary exits before deciding which factors should guide retention spending.
+
+### [Perceived feedback quality, recognition, and employees’ sense of competence at work: a self-determination theory perspective](<https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.2013151/full>)
+
+Frontiers in Psychology · Peer-reviewed research · 2026-12-21
+
+In a survey of 161 white-collar employees, recognition accounted for most of the statistical overlap between perceived feedback quality and feeling competent, even after the researchers removed the most similar survey items. The one-time survey could not establish causality or clearly distinguish recognition from perceived competence.
+
+**Why it matters for practice** — When evaluating manager feedback training, measure actionable feedback and recognition separately. In a survey-based analysis, report how the feedback association changes when recognition is included rather than labeling the initial correlation a feedback effect.
+
+### [Exploring the nonwork ramifications of workaholism: its relationship with leisure, friendship, and community involvement and satisfaction](<https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.1984489/pdf>)
+
+Frontiers in Psychology · Peer-reviewed research · 2026-12-24
+
+A three-wave survey of Quebec workers found that compulsive overwork was associated with less subsequent leisure involvement but not less involvement with friends or the community. The study measured satisfaction at baseline and follow-up, but only 311 of 769 workers completed the final wave.
+
+**Why it matters for practice** — When piloting an after-hours availability policy, measure employees’ ability to take part in leisure activities separately from family or social outcomes. Check whether employees reporting more compulsive overwork at baseline are less likely to complete follow-up surveys.
 
 ## 2026-12-24
 
@@ -811,13 +837,3 @@ Diagnostica · Peer-reviewed research · 2026-11-26
 A preregistered reanalysis of five questionnaire datasets modeled response times and edits using cross-classified models and independently rated item desirability. Results illustrate an approach to assessment-process analysis, but mostly unsuccessful stakes manipulations and inconsistent effects substantially limit conclusions about detecting faking.
 
 **Why it matters for practice** — When auditing personality assessments used in selection, model item and block characteristics before interpreting fast responses or answer changes as suspicious. Treat such process measures as exploratory diagnostic evidence, not as validated grounds for rejecting applicants.
-
-## 2026-11-25
-
-### [Correcting Bias When Using Latent Regressors](<https://www.cambridge.org/core/journals/political-analysis/article/correcting-bias-when-using-latent-regressors/C6C42CD8A39396D3A2915471F68D5CD6>)
-
-Political Analysis · Peer-reviewed research · 2026-11-24
-
-The authors derive a split-indicator correction for regression models using estimated latent traits, comparing it with conventional regression and alternative corrections through simulations and empirical applications. It reduced bias under the studied assumptions, although confidence intervals could undercover with few indicators and the method requires suitable independent measurement errors across indicator splits.
-
-**Why it matters for practice** — When using multi-item engagement or psychological-safety scores as predictors in a linear model, compare conventional estimates with a measurement-error-corrected sensitivity analysis before ranking their associations with outcomes. Check whether the items support comparable indicator splits; do not automatically apply the correction to multidimensional scales or interpret corrected associations as causal effects.
