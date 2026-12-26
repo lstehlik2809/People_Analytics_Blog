@@ -1,6 +1,32 @@
 # People Analytics News
 
-30-day digest through 2026-12-25 (Europe/Prague).
+30-day digest through 2026-12-26 (Europe/Prague).
+
+## 2026-12-26
+
+### [Generalized Difference-in-Differences: Honest DiD on Two Axes, and Its Regularization Counterpart](<https://arxiv.org/abs/2612.25389>)
+
+arXiv · Preprint · 2026-12-15
+
+This preprint shows mathematically how pooling comparison groups or pre-policy periods can make a difference-in-differences estimate look more robust than it is. It provides reproducible examples and code for checking sensitivity along both dimensions, but the method cannot detect a shock that affects only the treated group when the policy starts.
+
+**Why it matters for practice** — When evaluating whether a scheduling policy changed absenteeism at pilot sites, keep two credible comparison groups separate and retain multiple pre-policy periods. Report how large a departure from parallel trends would have to be to overturn the estimated direction of the effect.
+
+### [Cross-cohort variation in the wages for U.S. care workers](<https://academic.oup.com/socpro/advance-article-abstract/doi/10.1093/socpro/spag087/9280351>)
+
+Social Problems · Peer-reviewed research · 2026-12-23
+
+Using fixed-effects models in two U.S. longitudinal cohorts, the study found that women’s average care-work wage penalty became a premium in the younger cohort, driven by stronger wage growth in college-educated roles involving direct care. The estimates are observational, and the pattern differed by gender and type of care work.
+
+**Why it matters for practice** — When benchmarking pay for care roles, compare jobs with similar duties and credential requirements rather than applying a single care-sector adjustment. In an internal pay audit, check whether the aggregate result masks different patterns by gender and job family.
+
+### [How Fluid Is the U.S. Labor Market? Reconstructing Worker Flows, 1978–2026](<https://www.dallasfed.org/research/papers/2026/wp2645>)
+
+Federal Reserve Bank of Dallas · Preprint · 2026-12-21
+
+This working paper combines monthly survey records with employer tenure, work histories, and weekly job-search data to distinguish genuine transitions from reporting errors and short breaks. The reconstruction estimates about 40% fewer employer switches than published measures imply, though the national estimate depends on the model used to classify transitions.
+
+**Why it matters for practice** — When using national job-switching rates to set a retention baseline, check whether the benchmark counts the same events as your HR records. Run the forecast with both the published and reconstructed rates to see whether the benchmark changes the staffing decision.
 
 ## 2026-12-25
 
@@ -811,29 +837,3 @@ arXiv · Preprint · 2026-11-20
 This preprint combines cross-model AI-consumption data with 34.8 million US job postings and finds that market-implied exposure to agentic AI predicts slower posting growth, concentrated in non-senior roles. Independent validation using corporate disclosures and an event-study comparison strengthen the evidence, but exposure is indirect and postings do not measure realized employment.
 
 **Why it matters for practice** — When evaluating AI-related workforce changes, distinguish tool-using agents from general AI use and segment recruitment outcomes by seniority. Track postings, actual hires and employment separately; use these findings to frame internal analyses, not as a causal estimate for staffing reductions.
-
-## 2026-11-26
-
-### [Digital inclusion and labor market performance: an experimental evaluation](<https://link.springer.com/article/10.1007/s13209-026-00349-w>)
-
-SERIEs · Peer-reviewed research · 2026-11-24
-
-A randomized trial assigned more than 2,900 disadvantaged adults aged 45–64 to digital access, access plus training, or a control group; skills and job-search gains did not translate into detectable employment gains, including in administrative records. Six-month follow-up strengthens the evaluation, although employment effects below approximately 3.5 percentage points could remain undetected.
-
-**Why it matters for practice** — When evaluating digital upskilling or employment-support programs for older job seekers, measure actual employment separately from digital proficiency and search activity. Do not treat improvements in intermediate outcomes as sufficient evidence of placement impact.
-
-### [Interpersonal incivility among trauma team members impairs performance and patient outcomes in crisis care settings](<https://www.nature.com/articles/s41598-026-73686-2_reference.pdf>)
-
-Scientific Reports · Peer-reviewed research · 2026-11-24
-
-Real-time observations of trauma resuscitations linked team incivility to slower diagnostic imaging and greater patient pain, with team-level analyses covering 52 teams and individual-level observations covering 59 resuscitations. The connection to operational and patient outcomes makes this useful field evidence, but the observational design cannot establish causation.
-
-**Why it matters for practice** — In crisis-care workforce analytics, supplement employee climate surveys with event-level behavioral observations linked to treatment latency and patient outcomes. Evaluate civility initiatives against these operational measures rather than assuming that better survey scores demonstrate better performance.
-
-### [Using Process Data to Understand Faking in Questionnaires](<https://kar.kent.ac.uk/116535/13/frick-et-al-2026-using-process-data-to-understand-faking-in-questionnaires.pdf>)
-
-Diagnostica · Peer-reviewed research · 2026-11-26
-
-A preregistered reanalysis of five questionnaire datasets modeled response times and edits using cross-classified models and independently rated item desirability. Results illustrate an approach to assessment-process analysis, but mostly unsuccessful stakes manipulations and inconsistent effects substantially limit conclusions about detecting faking.
-
-**Why it matters for practice** — When auditing personality assessments used in selection, model item and block characteristics before interpreting fast responses or answer changes as suspicious. Treat such process measures as exploratory diagnostic evidence, not as validated grounds for rejecting applicants.
