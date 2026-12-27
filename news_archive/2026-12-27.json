@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-27",
+  "entries": [
+    {
+      "title": "It's Fair and Intelligible: How Justice Evaluations of Algorithmic Management Affect Workers",
+      "source": "Human Resource Management Journal",
+      "summary": "Across two worker samples, one surveyed in two waves, perceived procedural fairness and ease of understanding were linked to trust in the algorithmic system. Trust in the system and trust in the employer were distinct, and their associations with intent to quit do not establish a causal chain.",
+      "why_it_matters": "When piloting automated scheduling or work allocation, ask separately whether workers understand the decisions, consider the process fair, and trust the tool and the employer. A single trust item can obscure which part of the rollout needs attention.",
+      "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/1748-8583.70087",
+      "published_date": "2026-12-20",
+      "source_type": "Peer-reviewed research",
+      "doi": "10.1111/1748-8583.70087"
+    },
+    {
+      "title": "Validity, reliability, and measurement invariance of the Perceived Job Insecurity Scale (LABOR-PE) among Peruvian educators",
+      "source": "Frontiers in Psychology",
+      "summary": "A four-item job insecurity scale showed good reliability and supported score comparisons by sex, academic degree, and number of jobs in a nonrandom sample of 488 teachers in southern Peru. The study did not validate cutoffs or test whether scores predict later outcomes.",
+      "why_it_matters": "In a staff survey during contract renewals or restructuring, consider piloting the four items to measure perceived job insecurity separately from actual contract status. Check that the scale works similarly across local groups before comparing averages, and avoid using it to flag individuals.",
+      "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.2024021/full",
+      "published_date": "2026-12-24",
+      "source_type": "Peer-reviewed research",
+      "doi": "10.3389/fpsyg.2026.2024021"
+    },
+    {
+      "title": "The six-month burden of workplace violence and its graded associations with compassion fatigue and turnover intention among emergency nurses: a cross-sectional secondary analysis",
+      "source": "Frontiers in Public Health",
+      "summary": "In survey records from 138 emergency nurses at one hospital, prespecified incident-count groups revealed a graded association: nurses who reported more incidents also reported greater compassion fatigue and stronger intentions to quit. The study measured exposure and outcomes at the same time and did not track actual departures.",
+      "why_it_matters": "In emergency department safety reviews, track repeat exposure and incident type, including nonphysical incidents, rather than reporting only the share of staff exposed at least once. Link those measures to later departures before using them as retention indicators.",
+      "url": "https://www.frontiersin.org/journals/public-health/articles/10.3389/fpubh.2026.2013059/full",
+      "published_date": "2026-12-17",
+      "source_type": "Peer-reviewed research",
+      "doi": "10.3389/fpubh.2026.2013059"
+    },
+    {
+      "title": "The 2026 PhD Board-Certified Clinical Chemist Compensation Survey",
+      "source": "The Journal of Applied Laboratory Medicine",
+      "summary": "The survey provides compensation benchmarks for a hard-to-benchmark specialty, breaking out pay by factors such as experience, employment setting, and local cost of living. The main pay analysis covered 129 U.S. respondents, and the 11% survey response rate leaves room for nonresponse bias.",
+      "why_it_matters": "When setting an offer range for a U.S. clinical chemistry laboratory director, check the most comparable experience and practice-setting figures rather than relying on a pooled median. Use the survey as a cross-check against other market data, not as the sole basis for a pay band.",
+      "url": "https://academic.oup.com/jalm/advance-article/doi/10.1093/jalm/jfag200/9260215",
+      "published_date": "2026-12-18",
+      "source_type": "Peer-reviewed research",
+      "doi": "10.1093/jalm/jfag200"
+    }
+  ]
+}

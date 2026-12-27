@@ -1,6 +1,40 @@
 # People Analytics News
 
-30-day digest through 2026-12-26 (Europe/Prague).
+30-day digest through 2026-12-27 (Europe/Prague).
+
+## 2026-12-27
+
+### [It's Fair and Intelligible: How Justice Evaluations of Algorithmic Management Affect Workers](<https://onlinelibrary.wiley.com/doi/full/10.1111/1748-8583.70087>)
+
+Human Resource Management Journal · Peer-reviewed research · 2026-12-20
+
+Across two worker samples, one surveyed in two waves, perceived procedural fairness and ease of understanding were linked to trust in the algorithmic system. Trust in the system and trust in the employer were distinct, and their associations with intent to quit do not establish a causal chain.
+
+**Why it matters for practice** — When piloting automated scheduling or work allocation, ask separately whether workers understand the decisions, consider the process fair, and trust the tool and the employer. A single trust item can obscure which part of the rollout needs attention.
+
+### [Validity, reliability, and measurement invariance of the Perceived Job Insecurity Scale (LABOR-PE) among Peruvian educators](<https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.2024021/full>)
+
+Frontiers in Psychology · Peer-reviewed research · 2026-12-24
+
+A four-item job insecurity scale showed good reliability and supported score comparisons by sex, academic degree, and number of jobs in a nonrandom sample of 488 teachers in southern Peru. The study did not validate cutoffs or test whether scores predict later outcomes.
+
+**Why it matters for practice** — In a staff survey during contract renewals or restructuring, consider piloting the four items to measure perceived job insecurity separately from actual contract status. Check that the scale works similarly across local groups before comparing averages, and avoid using it to flag individuals.
+
+### [The six-month burden of workplace violence and its graded associations with compassion fatigue and turnover intention among emergency nurses: a cross-sectional secondary analysis](<https://www.frontiersin.org/journals/public-health/articles/10.3389/fpubh.2026.2013059/full>)
+
+Frontiers in Public Health · Peer-reviewed research · 2026-12-17
+
+In survey records from 138 emergency nurses at one hospital, prespecified incident-count groups revealed a graded association: nurses who reported more incidents also reported greater compassion fatigue and stronger intentions to quit. The study measured exposure and outcomes at the same time and did not track actual departures.
+
+**Why it matters for practice** — In emergency department safety reviews, track repeat exposure and incident type, including nonphysical incidents, rather than reporting only the share of staff exposed at least once. Link those measures to later departures before using them as retention indicators.
+
+### [The 2026 PhD Board-Certified Clinical Chemist Compensation Survey](<https://academic.oup.com/jalm/advance-article/doi/10.1093/jalm/jfag200/9260215>)
+
+The Journal of Applied Laboratory Medicine · Peer-reviewed research · 2026-12-18
+
+The survey provides compensation benchmarks for a hard-to-benchmark specialty, breaking out pay by factors such as experience, employment setting, and local cost of living. The main pay analysis covered 129 U.S. respondents, and the 11% survey response rate leaves room for nonresponse bias.
+
+**Why it matters for practice** — When setting an offer range for a U.S. clinical chemistry laboratory director, check the most comparable experience and practice-setting figures rather than relying on a pooled median. Use the survey as a cross-check against other market data, not as the sole basis for a pay band.
 
 ## 2026-12-26
 
@@ -803,37 +837,3 @@ Scientific Reports · Peer-reviewed research · 2026-11-26
 A pre–post evaluation involving 272 employees found a modest 6.1% reduction in presenteeism behaviour scores after tailored e-learning, but no statistically significant improvement in team health climate or supervision distrust. Mixed-effects models accounted for intervention exposure and relevant covariates, although the absence of a control group prevents attributing the change to training.
 
 **Why it matters for practice** — When piloting training intended to reduce working while ill, measure individual attendance behaviour separately from team climate and supervisor-related perceptions. Use a comparison group before claiming effectiveness, and do not assume that individual e-learning alone changes organizational attendance culture.
-
-## 2026-11-27
-
-### [Disclosing work-from-home flexibility to compete for talent? Evidence from job postings](<https://link.springer.com/article/10.1007/s11142-026-10001-4>)
-
-Review of Accounting Studies · Peer-reviewed research · 2026-11-21
-
-US job postings from 2017–2024, linked to employee flows, associate prominent work-from-home disclosures with higher vacancy-filling rates but also higher subsequent turnover. Multiple subsamples and external policy indicators strengthen the comparison, although the observational design cannot fully separate disclosure effects from underlying remote-work policies.
-
-**Why it matters for practice** — When testing how flexibility is presented in job advertisements, measure subsequent retention alongside hiring conversion. Compare advertisements within the same actual work policy rather than treating remote-work wording as a reliable measure of employee flexibility.
-
-### [Will AI Replace Juniors? How Task Complexity Reduces Automation Risk](<https://arxiv.org/abs/2611.34099>)
-
-arXiv · Preprint · 2026-11-25
-
-A preregistered survey experiment randomly assigned managers from 1,435 German firms to standardized or complex task scenarios; complexity reduced stated willingness to substitute AI for an entry-level hire by 0.54 points on a five-point scale. The randomization supports the scenario comparison, but this preprint measures hypothetical choices rather than actual hiring or technical automation capability.
-
-**Why it matters for practice** — Build entry-level workforce scenarios around task complexity, contextual judgment and oversight requirements rather than applying one automation assumption to all junior roles. Validate managers’ stated substitution plans against actual deployment costs, output quality and hiring decisions before changing headcount.
-
-### [Using multimodal passive workplace technologies for unobtrusive employee stress, anxiety and burnout monitoring: a systematic review of evidence and relevance](<https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.2011664/full>)
-
-Frontiers in Psychology · Peer-reviewed research · 2026-11-18
-
-This preregistered systematic review assessed 15 peer-reviewed publications and found preliminary stress-detection evidence, but no study directly assessed burnout and only one assessed anxiety. Its assessment of study quality and workplace realism makes it useful for evaluating sensing claims, although computing-focused databases were not systematically searched.
-
-**Why it matters for practice** — Before adopting passive employee well-being monitoring, require validation against the specific intended outcome in a real workplace rather than accepting laboratory classification accuracy. Treat burnout-detection claims as unvalidated by this evidence and establish employee participation, access restrictions and independent oversight before any pilot.
-
-### [The Rise of Agents and the Labor Market](<https://arxiv.org/abs/2611.27210>)
-
-arXiv · Preprint · 2026-11-20
-
-This preprint combines cross-model AI-consumption data with 34.8 million US job postings and finds that market-implied exposure to agentic AI predicts slower posting growth, concentrated in non-senior roles. Independent validation using corporate disclosures and an event-study comparison strengthen the evidence, but exposure is indirect and postings do not measure realized employment.
-
-**Why it matters for practice** — When evaluating AI-related workforce changes, distinguish tool-using agents from general AI use and segment recruitment outcomes by seniority. Track postings, actual hires and employment separately; use these findings to frame internal analyses, not as a causal estimate for staffing reductions.
