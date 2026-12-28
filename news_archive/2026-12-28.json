@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-28",
+  "entries": [
+    {
+      "title": "No AI, AI Before, AI After, or AI Throughout? How AI Workflow Configuration Shapes Experiences and Outcomes in Workplace Tasks",
+      "source": "arXiv",
+      "summary": "A randomized experiment with 103 workers compared four ways of timing AI access across three workplace tasks. Compared with no AI, continuous access improved output scores but lowered self-reported engagement and ownership; an AI grader scored the outputs, with blinded human ratings on a small subsample.",
+      "why_it_matters": "When piloting AI for work that doubles as training, compare an independent first draft followed by AI feedback with continuous access. Measure both the quality of the final work and what employees can do unaided later, rather than treating better output as evidence of learning.",
+      "url": "https://arxiv.org/abs/2612.39877v1",
+      "published_date": "2026-12-23",
+      "source_type": "Preprint",
+      "doi": "10.48550/arxiv.2612.39877"
+    },
+    {
+      "title": "Navigating the Team Adaptation Process: A Dynamic Regulatory Focus Model of Ambidextrous Leadership",
+      "source": "Journal of Organizational Behavior",
+      "summary": "A study of 108 production teams paired repeated surveys with monthly performance records during a manufacturing-system rollout. Leaders who reinforced procedures had teams with smaller initial losses, while leaders who encouraged experimentation saw larger gains during recovery in less bureaucratic teams; the study followed one company and did not assign leadership behaviors.",
+      "why_it_matters": "When evaluating a systems rollout, track the initial performance drop and the subsequent recovery separately. Use those measures to test whether teams benefit from tighter guidance early and more room to experiment once operations stabilize.",
+      "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/job.70141",
+      "published_date": "2026-12-27",
+      "source_type": "Peer-reviewed research",
+      "doi": "10.1002/job.70141"
+    },
+    {
+      "title": "Comparing Perceptions of Election Integrity: Challenges and Solutions for Measurement Equivalence in Global Surveys",
+      "source": "PS: Political Science & Politics",
+      "summary": "Tests of a six-item election survey across 13 countries found that separating perceived safeguards from perceived threats fit better than a single score. Even the better-fitting model did not achieve full scalar invariance: item baselines still differed across countries.",
+      "why_it_matters": "Before ranking countries on an employee survey, test whether the same dimensions hold across countries and whether item baselines are comparable. A shared questionnaire and good overall model fit are not enough to justify comparing average scores.",
+      "url": "https://www.cambridge.org/core/journals/ps-political-science-and-politics/article/comparing-perceptions-of-election-integrity-challenges-and-solutions-for-measurement-equivalence-in-global-surveys/5081C5C991E5705E96CA9B3C809E2C78",
+      "published_date": "2026-12-23",
+      "source_type": "Peer-reviewed research",
+      "doi": "10.1017/s104909652610242x"
+    },
+    {
+      "title": "The role of personal demands in job‐demands resources theory: A theoretical integration and systematic review",
+      "source": "Journal of Occupational and Organizational Psychology",
+      "summary": "A preregistered systematic review compared how 21 articles defined and measured personal demands, finding that studies often conflated internal pressure to overexert with external demands. Links with strain and perceived workload had the clearest support, but the evidence did not show that internal pressure increased objectively measured workload.",
+      "why_it_matters": "In a burnout survey, ask separately about workload, pressure to keep working beyond what the job requires, and exhaustion. Pair the survey with staffing or workload records before deciding whether the results point to a work-design problem.",
+      "url": "https://bpspsychub.onlinelibrary.wiley.com/doi/full/10.1111/joop.70186",
+      "published_date": "2026-12-17",
+      "source_type": "Peer-reviewed research",
+      "doi": "10.1111/joop.70186"
+    },
+    {
+      "title": "The daily emotional complexity of downward social comparisons: Implications for knowledge exchange among colleagues",
+      "source": "Journal of Occupational and Organizational Psychology",
+      "summary": "Across 889 employee-days, repeated surveys linked afternoon sympathy to later reports of proactively sharing knowledge with a colleague, while pleasure at a colleague’s misfortune was linked to reports of distorting knowledge. The surveys separated emotions from behaviors in time, but both were self-reported and the links were observational.",
+      "why_it_matters": "When diagnosing poor handoffs, use short, confidential diaries tied to specific interactions instead of relying only on a general collaboration score. Measure whether people volunteered useful information separately from whether the information they passed on was accurate.",
+      "url": "https://bpspsychub.onlinelibrary.wiley.com/doi/10.1111/joop.70180?af=R",
+      "published_date": "2026-12-18",
+      "source_type": "Peer-reviewed research",
+      "doi": "10.1111/joop.70180"
+    }
+  ]
+}

@@ -1,6 +1,48 @@
 # People Analytics News
 
-30-day digest through 2026-12-27 (Europe/Prague).
+30-day digest through 2026-12-28 (Europe/Prague).
+
+## 2026-12-28
+
+### [No AI, AI Before, AI After, or AI Throughout? How AI Workflow Configuration Shapes Experiences and Outcomes in Workplace Tasks](<https://arxiv.org/abs/2612.39877v1>)
+
+arXiv · Preprint · 2026-12-23
+
+A randomized experiment with 103 workers compared four ways of timing AI access across three workplace tasks. Compared with no AI, continuous access improved output scores but lowered self-reported engagement and ownership; an AI grader scored the outputs, with blinded human ratings on a small subsample.
+
+**Why it matters for practice** — When piloting AI for work that doubles as training, compare an independent first draft followed by AI feedback with continuous access. Measure both the quality of the final work and what employees can do unaided later, rather than treating better output as evidence of learning.
+
+### [Navigating the Team Adaptation Process: A Dynamic Regulatory Focus Model of Ambidextrous Leadership](<https://onlinelibrary.wiley.com/doi/full/10.1002/job.70141>)
+
+Journal of Organizational Behavior · Peer-reviewed research · 2026-12-27
+
+A study of 108 production teams paired repeated surveys with monthly performance records during a manufacturing-system rollout. Leaders who reinforced procedures had teams with smaller initial losses, while leaders who encouraged experimentation saw larger gains during recovery in less bureaucratic teams; the study followed one company and did not assign leadership behaviors.
+
+**Why it matters for practice** — When evaluating a systems rollout, track the initial performance drop and the subsequent recovery separately. Use those measures to test whether teams benefit from tighter guidance early and more room to experiment once operations stabilize.
+
+### [Comparing Perceptions of Election Integrity: Challenges and Solutions for Measurement Equivalence in Global Surveys](<https://www.cambridge.org/core/journals/ps-political-science-and-politics/article/comparing-perceptions-of-election-integrity-challenges-and-solutions-for-measurement-equivalence-in-global-surveys/5081C5C991E5705E96CA9B3C809E2C78>)
+
+PS: Political Science & Politics · Peer-reviewed research · 2026-12-23
+
+Tests of a six-item election survey across 13 countries found that separating perceived safeguards from perceived threats fit better than a single score. Even the better-fitting model did not achieve full scalar invariance: item baselines still differed across countries.
+
+**Why it matters for practice** — Before ranking countries on an employee survey, test whether the same dimensions hold across countries and whether item baselines are comparable. A shared questionnaire and good overall model fit are not enough to justify comparing average scores.
+
+### [The role of personal demands in job‐demands resources theory: A theoretical integration and systematic review](<https://bpspsychub.onlinelibrary.wiley.com/doi/full/10.1111/joop.70186>)
+
+Journal of Occupational and Organizational Psychology · Peer-reviewed research · 2026-12-17
+
+A preregistered systematic review compared how 21 articles defined and measured personal demands, finding that studies often conflated internal pressure to overexert with external demands. Links with strain and perceived workload had the clearest support, but the evidence did not show that internal pressure increased objectively measured workload.
+
+**Why it matters for practice** — In a burnout survey, ask separately about workload, pressure to keep working beyond what the job requires, and exhaustion. Pair the survey with staffing or workload records before deciding whether the results point to a work-design problem.
+
+### [The daily emotional complexity of downward social comparisons: Implications for knowledge exchange among colleagues](<https://bpspsychub.onlinelibrary.wiley.com/doi/10.1111/joop.70180?af=R>)
+
+Journal of Occupational and Organizational Psychology · Peer-reviewed research · 2026-12-18
+
+Across 889 employee-days, repeated surveys linked afternoon sympathy to later reports of proactively sharing knowledge with a colleague, while pleasure at a colleague’s misfortune was linked to reports of distorting knowledge. The surveys separated emotions from behaviors in time, but both were self-reported and the links were observational.
+
+**Why it matters for practice** — When diagnosing poor handoffs, use short, confidential diaries tied to specific interactions instead of relying only on a general collaboration score. Measure whether people volunteered useful information separately from whether the information they passed on was accurate.
 
 ## 2026-12-27
 
@@ -819,21 +861,3 @@ Journal of Public Health · Peer-reviewed research · 2026-11-21
 Among 3,112 employees followed for ten years, baseline workplace bullying was not clearly associated with retirement before age 65. Two bullying instruments and adjusted prospective analyses strengthen the finding, but confidence intervals allow meaningful effects, and self-reported retirement did not distinguish disability retirement from other retirement pathways.
 
 **Why it matters for practice** — When estimating the workforce costs of bullying, avoid importing an assumed early-retirement effect into a business case. Distinguish retirement pathways from other employment exits, and do not interpret this endpoint-specific null result as evidence that bullying is harmless.
-
-## 2026-11-28
-
-### [Maintaining Effort Amid Shared Adversity: How Hyperinflation Alters the Motivational Influence of Economic Hardship](<https://onlinelibrary.wiley.com/doi/10.1111/peps.70049?af=R>)
-
-Personnel Psychology · Peer-reviewed research · 2026-11-25
-
-A nine-week field study in Turkish healthcare organizations and two experiments examined how shared economic adversity changes employees’ responses to financial hardship. The experiments supported context-dependent effects on effort, but the field study’s overall hardship–effort relationship was not statistically significant, cautioning against a general claim that hardship increases motivation.
-
-**Why it matters for practice** — When analyzing employee financial strain during an inflation shock, measure hardship and work effort separately and test whether their relationship varies with economic context. Maintained performance should not be treated as evidence that employees are financially secure or need less support.
-
-### [An E-learning intervention for reducing presenteeism behaviour among employees in a Swiss insurance company—a quasi-experimental study](<https://www.nature.com/articles/s41598-026-82049-w_reference.pdf>)
-
-Scientific Reports · Peer-reviewed research · 2026-11-26
-
-A pre–post evaluation involving 272 employees found a modest 6.1% reduction in presenteeism behaviour scores after tailored e-learning, but no statistically significant improvement in team health climate or supervision distrust. Mixed-effects models accounted for intervention exposure and relevant covariates, although the absence of a control group prevents attributing the change to training.
-
-**Why it matters for practice** — When piloting training intended to reduce working while ill, measure individual attendance behaviour separately from team climate and supervisor-related perceptions. Use a comparison group before claiming effectiveness, and do not assume that individual e-learning alone changes organizational attendance culture.
