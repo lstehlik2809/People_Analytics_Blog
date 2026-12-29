@@ -50,4 +50,4 @@ All the original caveats still apply, including the one about the Barnum effect.
 
 <a href="https://ask-your-personality.ludek-stehlik.workers.dev/" target="_blank" rel="noopener noreferrer" data-router-ignore="true">Try the updated app</a>
 
-<a href="https://ask-your-personality.ludek-stehlik.workers.dev/" target="_blank" rel="noopener noreferrer" data-router-ignore="true"><img src="./ask-your-personality-2026.png" style="display: block; width: 100%; max-width: 100%; height: auto;" alt="Ask Your Personality with a fictional profile and the Adjustment subscales expanded."></a>
+<a href="https://ask-your-personality.ludek-stehlik.workers.dev/" target="_blank" rel="noopener noreferrer" data-router-ignore="true"><img src="./ask-your-personality-reader.png" style="display: block; width: 100%; max-width: 100%; height: auto;" alt="Ask Your Personality showing an illustrative answer for a fictional profile, with the scores behind each observation and a field for a follow-up question."></a>
