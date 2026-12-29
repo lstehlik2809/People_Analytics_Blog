@@ -5,8 +5,24 @@
     <link>https://blog-about-people-analytics.netlify.app/news.html</link>
     <description>Recent research and writing with practical implications for people analytics.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 28 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://blog-about-people-analytics.netlify.app/news-assets/news.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Design and validation of a multidimensional school social climate inventory for teachers (MSSCI-T) in Chile</title>
+      <link>https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.1856027/full</link>
+      <guid isPermaLink="true">https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.1856027/full</guid>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Peer-reviewed research</category>
+      <description>&lt;p&gt;Frontiers in Psychology · Peer-reviewed research · 2026-12-23&lt;/p&gt;&lt;p&gt;Responses from 1,064 teachers at 92 Chilean schools supported 11 climate dimensions; network comparisons detected structural differences between public and government-subsidized schools. The study pooled responses across schools, so it did not establish that the same structure holds for school-level scores.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters for practice&lt;/strong&gt; — When piloting a teacher climate survey, report dimensions such as participatory leadership and professional development separately rather than collapsing them into one score. Check that the measures work comparably at the school level before ranking schools or comparing sectors.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Timing generative AI integration in Design Thinking: when teams negotiate the AI’s role in collaborative creative problem-solving</title>
+      <link>https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.2026461/full</link>
+      <guid isPermaLink="true">https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.2026461/full</guid>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Peer-reviewed research</category>
+      <description>&lt;p&gt;Frontiers in Psychology · Peer-reviewed research · 2026-12-16&lt;/p&gt;&lt;p&gt;In four established teams working on real company problems, time-stamped evidence from five sources per team showed more debate over AI’s role when access began after the first design round. The study did not measure the quality of the resulting ideas.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters for practice&lt;/strong&gt; — In a team AI pilot, compare access from the start with access after an unaided first round. Track time spent negotiating AI’s role and which suggestions teams accept or reject, alongside independent ratings of the finished work.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>No AI, AI Before, AI After, or AI Throughout? How AI Workflow Configuration Shapes Experiences and Outcomes in Workplace Tasks</title>
       <link>https://arxiv.org/abs/2612.39877v1</link>
@@ -774,38 +790,6 @@
       <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
       <category>Preprint</category>
       <description>&lt;p&gt;arXiv · Preprint · 2026-11-18&lt;/p&gt;&lt;p&gt;This preprint tests an AI-assisted robustness workflow using a 150-agent pilot and 1,755 specification estimates across ten published studies, showing how analytical choices can alter conclusions despite successful reproduction of original estimates. Cross-model checks expose disagreement about valid inference, while anonymized studies and withheld assessment reports limit independent verification.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters for practice&lt;/strong&gt; — For consequential observational analyses of retention, promotion or program outcomes, pilot a human-reviewed specification grid instead of relying on one model or agreement among AI reviewers. Define acceptable analytical alternatives before inspecting results and report sensitivity in effect direction, magnitude and uncertainty.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Novices Outperform Hiring Experts With Their Own Algorithmic Advice</title>
-      <link>https://onlinelibrary.wiley.com/doi/full/10.1111/ijsa.70089</link>
-      <guid isPermaLink="true">https://onlinelibrary.wiley.com/doi/full/10.1111/ijsa.70089</guid>
-      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
-      <category>Peer-reviewed research</category>
-      <description>&lt;p&gt;International Journal of Selection and Assessment · Peer-reviewed research · 2026-11-24&lt;/p&gt;&lt;p&gt;In an experiment involving 530 hiring experts and novices predicting performance for 30 real applicants, advice from participants’ own weighted scoring rules modestly improved accuracy; consistently applying those rules would have performed best. The direct comparison against observed performance is valuable, although participants were not making operational hiring decisions and had only three predefined cues.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters for practice&lt;/strong&gt; — When combining assessment scores, pilot an explicit, recruiter-designed weighting rule and evaluate whether discretionary overrides actually improve prediction. Do not assume that hiring experience alone makes holistic score integration more accurate.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>The phantom shift: after-hours digital reentry, anticipatory rumination, and sleep-fractured recovery among hybrid employees</title>
-      <link>https://www.frontiersin.org/journals/psychiatry/articles/10.3389/fpsyt.2026.1996967/full</link>
-      <guid isPermaLink="true">https://www.frontiersin.org/journals/psychiatry/articles/10.3389/fpsyt.2026.1996967/full</guid>
-      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
-      <category>Peer-reviewed research</category>
-      <description>&lt;p&gt;Frontiers in Psychiatry · Peer-reviewed research · 2026-11-26&lt;/p&gt;&lt;p&gt;A 14-day diary study of 240 employees found that repeated after-hours returns to work applications were associated with rumination and fragmented sleep even after accounting for total connection time. Matched-sample comparisons and within-person analyses support measuring frequency separately, but retrospective reporting and shared self-report measures prevent causal interpretation.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters for practice&lt;/strong&gt; — In a hybrid-work recovery study, measure the number of after-hours work returns alongside total minutes rather than treating duration as the complete exposure. Separate daily deviations from stable employee differences before evaluating communication practices.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Effects of acupuncture-assisted power nap on presenteeism, fatigue, and psychomotor vigilance in female workers with self-reported fatigue: a randomized controlled trial</title>
-      <link>https://www.frontiersin.org/journals/organizational-psychology/articles/10.3389/forgp.2026.1939725/full</link>
-      <guid isPermaLink="true">https://www.frontiersin.org/journals/organizational-psychology/articles/10.3389/forgp.2026.1939725/full</guid>
-      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
-      <category>Peer-reviewed research</category>
-      <description>&lt;p&gt;Frontiers in Organizational Psychology · Peer-reviewed research · 2026-11-18&lt;/p&gt;&lt;p&gt;An eight-week randomized trial of 61 female workers compared acupuncture-assisted naps with naps alone and found no demonstrated additional benefit for the primary fatigue or vigilance outcomes. The active comparator and sensitivity analyses make the incremental-benefit question worth examining; favorable secondary presenteeism findings were less consistent, and the small sample limits precision.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters for practice&lt;/strong&gt; — When evaluating an enhanced workplace recovery program, compare it with the simpler intervention rather than relying on before-and-after improvement. Keep primary fatigue and objective vigilance outcomes separate from secondary self-reported productivity measures before justifying additional spending.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Effects of workplace bullying on early retirement: a prospective cohort study of the Gutenberg Health Study with a 10-year follow-up</title>
-      <link>https://link.springer.com/article/10.1007/s10389-026-02929-3</link>
-      <guid isPermaLink="true">https://link.springer.com/article/10.1007/s10389-026-02929-3</guid>
-      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
-      <category>Peer-reviewed research</category>
-      <description>&lt;p&gt;Journal of Public Health · Peer-reviewed research · 2026-11-21&lt;/p&gt;&lt;p&gt;Among 3,112 employees followed for ten years, baseline workplace bullying was not clearly associated with retirement before age 65. Two bullying instruments and adjusted prospective analyses strengthen the finding, but confidence intervals allow meaningful effects, and self-reported retirement did not distinguish disability retirement from other retirement pathways.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters for practice&lt;/strong&gt; — When estimating the workforce costs of bullying, avoid importing an assumed early-retirement effect into a business case. Distinguish retirement pathways from other employment exits, and do not interpret this endpoint-specific null result as evidence that bullying is harmless.&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

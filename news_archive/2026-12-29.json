@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-29",
+  "entries": [
+    {
+      "title": "Design and validation of a multidimensional school social climate inventory for teachers (MSSCI-T) in Chile",
+      "source": "Frontiers in Psychology",
+      "summary": "Responses from 1,064 teachers at 92 Chilean schools supported 11 climate dimensions; network comparisons detected structural differences between public and government-subsidized schools. The study pooled responses across schools, so it did not establish that the same structure holds for school-level scores.",
+      "why_it_matters": "When piloting a teacher climate survey, report dimensions such as participatory leadership and professional development separately rather than collapsing them into one score. Check that the measures work comparably at the school level before ranking schools or comparing sectors.",
+      "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.1856027/full",
+      "published_date": "2026-12-23",
+      "source_type": "Peer-reviewed research",
+      "doi": "10.3389/fpsyg.2026.1856027"
+    },
+    {
+      "title": "Timing generative AI integration in Design Thinking: when teams negotiate the AI’s role in collaborative creative problem-solving",
+      "source": "Frontiers in Psychology",
+      "summary": "In four established teams working on real company problems, time-stamped evidence from five sources per team showed more debate over AI’s role when access began after the first design round. The study did not measure the quality of the resulting ideas.",
+      "why_it_matters": "In a team AI pilot, compare access from the start with access after an unaided first round. Track time spent negotiating AI’s role and which suggestions teams accept or reject, alongside independent ratings of the finished work.",
+      "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.2026461/full",
+      "published_date": "2026-12-16",
+      "source_type": "Peer-reviewed research",
+      "doi": "10.3389/fpsyg.2026.2026461"
+    }
+  ]
+}

@@ -1,6 +1,24 @@
 # People Analytics News
 
-30-day digest through 2026-12-28 (Europe/Prague).
+30-day digest through 2026-12-29 (Europe/Prague).
+
+## 2026-12-29
+
+### [Design and validation of a multidimensional school social climate inventory for teachers (MSSCI-T) in Chile](<https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.1856027/full>)
+
+Frontiers in Psychology · Peer-reviewed research · 2026-12-23
+
+Responses from 1,064 teachers at 92 Chilean schools supported 11 climate dimensions; network comparisons detected structural differences between public and government-subsidized schools. The study pooled responses across schools, so it did not establish that the same structure holds for school-level scores.
+
+**Why it matters for practice** — When piloting a teacher climate survey, report dimensions such as participatory leadership and professional development separately rather than collapsing them into one score. Check that the measures work comparably at the school level before ranking schools or comparing sectors.
+
+### [Timing generative AI integration in Design Thinking: when teams negotiate the AI’s role in collaborative creative problem-solving](<https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.2026461/full>)
+
+Frontiers in Psychology · Peer-reviewed research · 2026-12-16
+
+In four established teams working on real company problems, time-stamped evidence from five sources per team showed more debate over AI’s role when access began after the first design round. The study did not measure the quality of the resulting ideas.
+
+**Why it matters for practice** — In a team AI pilot, compare access from the start with access after an unaided first round. Track time spent negotiating AI’s role and which suggestions teams accept or reject, alongside independent ratings of the finished work.
 
 ## 2026-12-28
 
@@ -827,37 +845,3 @@ arXiv · Preprint · 2026-11-18
 This preprint tests an AI-assisted robustness workflow using a 150-agent pilot and 1,755 specification estimates across ten published studies, showing how analytical choices can alter conclusions despite successful reproduction of original estimates. Cross-model checks expose disagreement about valid inference, while anonymized studies and withheld assessment reports limit independent verification.
 
 **Why it matters for practice** — For consequential observational analyses of retention, promotion or program outcomes, pilot a human-reviewed specification grid instead of relying on one model or agreement among AI reviewers. Define acceptable analytical alternatives before inspecting results and report sensitivity in effect direction, magnitude and uncertainty.
-
-## 2026-11-29
-
-### [Novices Outperform Hiring Experts With Their Own Algorithmic Advice](<https://onlinelibrary.wiley.com/doi/full/10.1111/ijsa.70089>)
-
-International Journal of Selection and Assessment · Peer-reviewed research · 2026-11-24
-
-In an experiment involving 530 hiring experts and novices predicting performance for 30 real applicants, advice from participants’ own weighted scoring rules modestly improved accuracy; consistently applying those rules would have performed best. The direct comparison against observed performance is valuable, although participants were not making operational hiring decisions and had only three predefined cues.
-
-**Why it matters for practice** — When combining assessment scores, pilot an explicit, recruiter-designed weighting rule and evaluate whether discretionary overrides actually improve prediction. Do not assume that hiring experience alone makes holistic score integration more accurate.
-
-### [The phantom shift: after-hours digital reentry, anticipatory rumination, and sleep-fractured recovery among hybrid employees](<https://www.frontiersin.org/journals/psychiatry/articles/10.3389/fpsyt.2026.1996967/full>)
-
-Frontiers in Psychiatry · Peer-reviewed research · 2026-11-26
-
-A 14-day diary study of 240 employees found that repeated after-hours returns to work applications were associated with rumination and fragmented sleep even after accounting for total connection time. Matched-sample comparisons and within-person analyses support measuring frequency separately, but retrospective reporting and shared self-report measures prevent causal interpretation.
-
-**Why it matters for practice** — In a hybrid-work recovery study, measure the number of after-hours work returns alongside total minutes rather than treating duration as the complete exposure. Separate daily deviations from stable employee differences before evaluating communication practices.
-
-### [Effects of acupuncture-assisted power nap on presenteeism, fatigue, and psychomotor vigilance in female workers with self-reported fatigue: a randomized controlled trial](<https://www.frontiersin.org/journals/organizational-psychology/articles/10.3389/forgp.2026.1939725/full>)
-
-Frontiers in Organizational Psychology · Peer-reviewed research · 2026-11-18
-
-An eight-week randomized trial of 61 female workers compared acupuncture-assisted naps with naps alone and found no demonstrated additional benefit for the primary fatigue or vigilance outcomes. The active comparator and sensitivity analyses make the incremental-benefit question worth examining; favorable secondary presenteeism findings were less consistent, and the small sample limits precision.
-
-**Why it matters for practice** — When evaluating an enhanced workplace recovery program, compare it with the simpler intervention rather than relying on before-and-after improvement. Keep primary fatigue and objective vigilance outcomes separate from secondary self-reported productivity measures before justifying additional spending.
-
-### [Effects of workplace bullying on early retirement: a prospective cohort study of the Gutenberg Health Study with a 10-year follow-up](<https://link.springer.com/article/10.1007/s10389-026-02929-3>)
-
-Journal of Public Health · Peer-reviewed research · 2026-11-21
-
-Among 3,112 employees followed for ten years, baseline workplace bullying was not clearly associated with retirement before age 65. Two bullying instruments and adjusted prospective analyses strengthen the finding, but confidence intervals allow meaningful effects, and self-reported retirement did not distinguish disability retirement from other retirement pathways.
-
-**Why it matters for practice** — When estimating the workforce costs of bullying, avoid importing an assumed early-retirement effect into a business case. Distinguish retirement pathways from other employment exits, and do not interpret this endpoint-specific null result as evidence that bullying is harmless.
