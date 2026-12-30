@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-30",
+  "entries": [
+    {
+      "title": "Psychosocial working conditions and mental health among teachers in Japan: a 14-year open-cohort study",
+      "source": "Journal of Occupational Health",
+      "summary": "Across 14 years of surveys from 11,561 teachers in Nagoya, workload was higher than both national workforce and education-sector benchmarks, while workplace support was generally more favorable. Distress declined among respondents, though the study could not rule out selective participation or the possibility that healthier teachers were more likely to remain employed.",
+      "why_it_matters": "When building a school workforce dashboard, track workload, job control, workplace support, and distress separately rather than rolling them into one score. Check who remains employed and who responds each year before treating an improving trend as a workforce-wide gain.",
+      "url": "https://academic.oup.com/joh/advance-article/doi/10.1093/joccuh/uiag087/9258735",
+      "published_date": "2026-12-17",
+      "source_type": "Peer-reviewed research",
+      "doi": "10.1093/joccuh/uiag087"
+    },
+    {
+      "title": "Employee attrition classification with machine learning: reproducible assessment of thresholds, calibration, and subgroup diagnostics",
+      "source": "Frontiers in Psychology",
+      "summary": "Repeated nested cross-validation on a fictional HR dataset showed how precision and recall changed with the share of records flagged for review. A separate held-out comparison showed that calibration could improve without changing the ranking, but neither exercise validates predictions for a real workforce.",
+      "why_it_matters": "Before piloting an attrition model, compare it with a simple baseline on a later cohort of actual departures. Report precision and recall at the review volume your team can handle, and check calibration and subgroup uncertainty separately.",
+      "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.1995429/full",
+      "published_date": "2026-12-28",
+      "source_type": "Peer-reviewed research",
+      "doi": "10.3389/fpsyg.2026.1995429"
+    },
+    {
+      "title": "Perceived Physical Difficulty in Continuing Work and Subsequent Work-Related Falls Among Older Workers: A Prospective Cohort Study",
+      "source": "Journal of Occupational Health",
+      "summary": "In a two-year study of 1,859 Japanese service-sector workers aged 60 to 75, those who initially reported difficulty meeting the physical demands of their job were 1.81 times as likely to report a work-related fall after adjustment for prior falls, self-reported walking speed, and other factors. The association does not establish that the question works as a stand-alone screen.",
+      "why_it_matters": "Pilot a confidential question about the physical demands of current tasks in routine safety check-ins. Use responses to invite a review of tasks and hazards, not to make automatic job assignments.",
+      "url": "https://academic.oup.com/joh/advance-article/doi/10.1093/joccuh/uiag093/9273548",
+      "published_date": "2026-12-22",
+      "source_type": "Peer-reviewed research",
+      "doi": "10.1093/joccuh/uiag093"
+    },
+    {
+      "title": "Use factor-augmented regularized latent regression to analyze complex large-scale assessment",
+      "source": "Psychometrika",
+      "summary": "In simulations, a model that retained selected predictor information lost by standard principal-component reduction produced less biased and more accurate subgroup estimates than the comparison method. The authors also demonstrated it on an international math and science assessment, not a workplace test.",
+      "why_it_matters": "If employees answer different subsets of a large skills assessment, benchmark this approach against your current scoring model before reporting proficiency gaps between job families. Evaluate it for group estimates, not for ranking individual employees.",
+      "url": "https://www.cambridge.org/core/journals/psychometrika/article/use-factoraugmented-regularized-latent-regression-to-analyze-complex-largescale-assessment/CBC130138C03858A162DDCDAFC275249",
+      "published_date": "2026-12-28",
+      "source_type": "Peer-reviewed research",
+      "doi": "10.1017/psy.2026.10169"
+    },
+    {
+      "title": "A conservation of resources perspective on how the density and homogeneity of AI-generated information relate to employee creativity",
+      "source": "Scientific Reports",
+      "summary": "Four waves of data from 382 employees and their supervisors linked denser, more repetitive AI-generated information to less engagement in creative work. The study used separate supervisor ratings of creativity, but the observational model explained little of the variation in those ratings.",
+      "why_it_matters": "When piloting AI for brainstorming, measure how repetitive and cognitively demanding employees find the outputs, not just how often they use the tool. Compare shorter or more varied outputs before concluding that producing more suggestions improves creative work.",
+      "url": "https://www.nature.com/articles/s41598-026-84719-1?error=cookies_not_supported",
+      "published_date": "2026-12-21",
+      "source_type": "Peer-reviewed research",
+      "doi": "10.1038/s41598-026-84719-1"
+    }
+  ]
+}

@@ -1,6 +1,48 @@
 # People Analytics News
 
-30-day digest through 2026-12-29 (Europe/Prague).
+30-day digest through 2026-12-30 (Europe/Prague).
+
+## 2026-12-30
+
+### [Psychosocial working conditions and mental health among teachers in Japan: a 14-year open-cohort study](<https://academic.oup.com/joh/advance-article/doi/10.1093/joccuh/uiag087/9258735>)
+
+Journal of Occupational Health · Peer-reviewed research · 2026-12-17
+
+Across 14 years of surveys from 11,561 teachers in Nagoya, workload was higher than both national workforce and education-sector benchmarks, while workplace support was generally more favorable. Distress declined among respondents, though the study could not rule out selective participation or the possibility that healthier teachers were more likely to remain employed.
+
+**Why it matters for practice** — When building a school workforce dashboard, track workload, job control, workplace support, and distress separately rather than rolling them into one score. Check who remains employed and who responds each year before treating an improving trend as a workforce-wide gain.
+
+### [Employee attrition classification with machine learning: reproducible assessment of thresholds, calibration, and subgroup diagnostics](<https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.1995429/full>)
+
+Frontiers in Psychology · Peer-reviewed research · 2026-12-28
+
+Repeated nested cross-validation on a fictional HR dataset showed how precision and recall changed with the share of records flagged for review. A separate held-out comparison showed that calibration could improve without changing the ranking, but neither exercise validates predictions for a real workforce.
+
+**Why it matters for practice** — Before piloting an attrition model, compare it with a simple baseline on a later cohort of actual departures. Report precision and recall at the review volume your team can handle, and check calibration and subgroup uncertainty separately.
+
+### [Perceived Physical Difficulty in Continuing Work and Subsequent Work-Related Falls Among Older Workers: A Prospective Cohort Study](<https://academic.oup.com/joh/advance-article/doi/10.1093/joccuh/uiag093/9273548>)
+
+Journal of Occupational Health · Peer-reviewed research · 2026-12-22
+
+In a two-year study of 1,859 Japanese service-sector workers aged 60 to 75, those who initially reported difficulty meeting the physical demands of their job were 1.81 times as likely to report a work-related fall after adjustment for prior falls, self-reported walking speed, and other factors. The association does not establish that the question works as a stand-alone screen.
+
+**Why it matters for practice** — Pilot a confidential question about the physical demands of current tasks in routine safety check-ins. Use responses to invite a review of tasks and hazards, not to make automatic job assignments.
+
+### [Use factor-augmented regularized latent regression to analyze complex large-scale assessment](<https://www.cambridge.org/core/journals/psychometrika/article/use-factoraugmented-regularized-latent-regression-to-analyze-complex-largescale-assessment/CBC130138C03858A162DDCDAFC275249>)
+
+Psychometrika · Peer-reviewed research · 2026-12-28
+
+In simulations, a model that retained selected predictor information lost by standard principal-component reduction produced less biased and more accurate subgroup estimates than the comparison method. The authors also demonstrated it on an international math and science assessment, not a workplace test.
+
+**Why it matters for practice** — If employees answer different subsets of a large skills assessment, benchmark this approach against your current scoring model before reporting proficiency gaps between job families. Evaluate it for group estimates, not for ranking individual employees.
+
+### [A conservation of resources perspective on how the density and homogeneity of AI-generated information relate to employee creativity](<https://www.nature.com/articles/s41598-026-84719-1?error=cookies_not_supported>)
+
+Scientific Reports · Peer-reviewed research · 2026-12-21
+
+Four waves of data from 382 employees and their supervisors linked denser, more repetitive AI-generated information to less engagement in creative work. The study used separate supervisor ratings of creativity, but the observational model explained little of the variation in those ratings.
+
+**Why it matters for practice** — When piloting AI for brainstorming, measure how repetitive and cognitively demanding employees find the outputs, not just how often they use the tool. Compare shorter or more varied outputs before concluding that producing more suggestions improves creative work.
 
 ## 2026-12-29
 
@@ -819,29 +861,3 @@ arXiv · Preprint · 2026-11-19
 This preprint proposes an additive-baseline method for distinguishing demographic interactions from combined single-attribute effects. On synthetic benchmarks with known interactions, it reports fewer false subgroup flags and higher recovery than the tested baseline; its application to 13 models concerns attributed questionnaire profiles, not actual hiring outcomes.
 
 **Why it matters for practice** — When auditing LLM-generated personality assessments or candidate evaluations, distinguish overall subgroup disparities from departures beyond additive demographic effects, and control error across subgroup tests. Pilot the method on the actual assessment scale, while retaining separate checks for harmful disparities that do not involve statistical interactions.
-
-## 2026-11-30
-
-### [Sampling Schemes and the Recovery of Within-Person Dynamics in Intensive Longitudinal Data: A Two-Timescale Continuous-Time Approach](<https://www.tandfonline.com/doi/pdf/10.1080/10705511.2026.2749517>)
-
-Structural Equation Modeling: A Multidisciplinary Journal · Peer-reviewed research · 2026-11-19
-
-Mathematical derivations, 32,000 simulated series and an experience-sampling reanalysis show how unequal observation intervals, measurement error and slow trends can distort estimated within-person relationships. A continuous-time model separating fast dynamics from slow change performed well under the tested conditions; the empirical illustration is not workplace-specific.
-
-**Why it matters for practice** — When analyzing repeated employee stress or engagement surveys, retain actual timestamps and test whether overnight gaps, survey bursts and slow trends change the conclusions. Compare models that represent those features before interpreting a lagged association as evidence for when to intervene.
-
-### [Effects of arts interventions and arts-based interventions on stress, cortisol levels and blood pressure among workers: a systematic review and meta-analysis](<https://bmjopen.bmj.com/content/bmjopen/16/11/e122280.full.pdf>)
-
-BMJ Open · Peer-reviewed research · 2026-11-26
-
-This prospectively registered review assessed 14 controlled studies involving 1,100 workers, mostly healthcare personnel, and found that stress-related benefits remain uncertain. Design-specific risk-of-bias assessments and a sensitivity analysis strengthen its caution: only two comparable randomized trials entered the primary meta-analysis, with substantial heterogeneity and low-certainty evidence.
-
-**Why it matters for practice** — Before scaling workplace music or creative-arts programs as stress interventions, treat effectiveness as a question for a controlled local pilot rather than an established benefit. Prespecify the stress outcome and follow-up period, and distinguish participant satisfaction from psychological or physiological improvement.
-
-### [When AI Analysts Disagree: Agentic Multiverse Analysis and the Robustness of Empirical Research](<https://arxiv.org/abs/2611.25198>)
-
-arXiv · Preprint · 2026-11-18
-
-This preprint tests an AI-assisted robustness workflow using a 150-agent pilot and 1,755 specification estimates across ten published studies, showing how analytical choices can alter conclusions despite successful reproduction of original estimates. Cross-model checks expose disagreement about valid inference, while anonymized studies and withheld assessment reports limit independent verification.
-
-**Why it matters for practice** — For consequential observational analyses of retention, promotion or program outcomes, pilot a human-reviewed specification grid instead of relying on one model or agreement among AI reviewers. Define acceptable analytical alternatives before inspecting results and report sensitivity in effect direction, magnitude and uncertainty.
