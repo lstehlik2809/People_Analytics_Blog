@@ -2195,6 +2195,7 @@ document.addEventListener('DOMContentLoaded', function() {
 
 <div class="d-article">
 <p>If you like to use the end of the year as an opportunity for deeper self-reflection, you might enjoy <a href="https://lstehlik2809.github.io/linkedin-connections-analysis/" target="_blank" rel="noopener" data-router-ignore="true">this simple app</a> I have put together over the past weekend.</p>
+<p><em>If you’ve just downloaded your data, see the <a href="#update-december-2026">December 2026 update</a> below.</em></p>
 <p>Once you open your LinkedIn connections data in the app (you can easily download the data by following the instructions in the app or in <a href="https://www.youtube.com/watch?v=FLWSmiBxQQY" target="_blank">this video</a>), it automatically generates basic descriptive statistics about your LinkedIn connections:</p>
 <ul>
 <li>Cumulative number of connections over time<br />
@@ -2209,6 +2210,54 @@ document.addEventListener('DOMContentLoaded', function() {
 <p>You can take it as a kind of Christmas gift for my fellow LinkedIn users. Enjoy exploring your connections! And if you’d like to explore and better manage also your company’s internal collaboration networks, then check out what we do at <a href="https://www.timeisltd.com/" target="_blank">Time is Ltd.</a></p>
 <p>P.S. The app runs in your browser and your data stays on your device. If you don’t want to use your own data, you can explore the fictitious sample data already loaded in the app.</p>
 <p>P.P.S. Big thanks to <a href="https://www.linkedin.com/in/sebastian-vor%C3%A1%C4%8D-93361526/" target="_blank">Sebastian Vorac</a> for bringing me to this idea and for UX review. Any remaining errors are, of course, mine alone.</p>
+<hr />
+<h2 id="update-december-2026">Update (December 2026)</h2>
+<p>If you’ve opened your <code>Connections.csv</code> in the app and are wondering what happened to all the companies and job titles, you haven’t downloaded the wrong file.</p>
+<p>As of <a href="https://www.linkedin.com/help/linkedin/answer/a1339364/download-your-account-data" target="_blank" rel="noopener noreferrer" data-router-ignore="true">December 20, 2026</a>, LinkedIn no longer includes your connections’ current employers, job titles or email addresses in the export.</p>
+<table>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Data</th>
+<th style="text-align: center;">Before Dec 20</th>
+<th style="text-align: center;">From Dec 20</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">First and last name</td>
+<td style="text-align: center;">✅</td>
+<td style="text-align: center;">✅</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Profile URL</td>
+<td style="text-align: center;">✅</td>
+<td style="text-align: center;">✅</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Date you connected</td>
+<td style="text-align: center;">✅</td>
+<td style="text-align: center;">✅</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Company</td>
+<td style="text-align: center;">✅</td>
+<td style="text-align: center;">❌</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Job title</td>
+<td style="text-align: center;">✅</td>
+<td style="text-align: center;">❌</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Email address</td>
+<td style="text-align: center;">If shared</td>
+<td style="text-align: center;">❌</td>
+</tr>
+</tbody>
+</table>
+<p>I’ve updated the <a href="https://lstehlik2809.github.io/linkedin-connections-analysis/" target="_blank" rel="noopener noreferrer" data-router-ignore="true">app</a> to check what’s in your file and let you know which analyses you can run. You can still see, for instance, how many of your current connections you made in a given year or on which day of the week you tend to make most of your connections.</p>
+<p>If you’re more interested in where people work and what they do, I hope you’ve kept an older copy of <code>Connections.csv</code>. Just bear in mind that you’ll be looking at where they worked and what they did <strong>at the time you downloaded the file</strong>.</p>
+<p>And if you’re just curious to see how the <em>Companies</em> and <em>Positions</em> tabs work, I’ve provided you with 2,400 fictitious connections to play with.</p>
 <div class="sourceCode" id="cb1"><pre class="sourceCode r distill-force-highlighting-css"><code class="sourceCode r"></code></pre></div>
 <!--radix_placeholder_article_footer-->
 <div class="article-footer">
