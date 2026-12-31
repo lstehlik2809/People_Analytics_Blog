@@ -1,6 +1,6 @@
 ---
 title: "Which of my blog posts aged like wine and which like milk?"
-description: "It took me about ten months to provide a nice illustration of a problem I’d warned other analysts about. Unfortunately, I was the analyst. 🙃"
+description: "It took me about ten months to provide a nice illustration of a problem I’d warned other analysts about. Unfortunately, I was the analyst 🙃"
 preview: ./vintage-2024.jpg
 author:
   - name: Luděk Stehlík
@@ -21,7 +21,7 @@ output:
 
 In February 2025, I was wondering here on the blog whether sensitivity analysis should be a standard part of our analytical practice.
 
-In December of the same year, I came across a paper whose authors had been kind enough to do several such analyses for me. You’d have a hard time guessing that from my post, in which I reported the result of just one of them. 🤦
+In December of the same year, I came across a paper whose authors had been kind enough to do several such analyses for me. You’d have a hard time guessing that from my post, in which I reported the result of just one of them 🤦
 
 More on that one in a moment.
 
@@ -43,7 +43,7 @@ Btw, if you’re a fresh graduate, how do you like the idea of your previous wor
 
 One thing I’d noticed in several datasets was that you could [predict something about people’s likelihood of leaving](https://blog-about-people-analytics.netlify.app/posts/2024-08-29-survey-participation-and-attrition-prediction/){target="_blank" rel="noopener noreferrer"} before you’d even seen their responses to an engagement survey. It helped to know whether they’d filled it out at all.
 
-In a [study of physicians and advanced practitioners](https://pmc.ncbi.nlm.nih.gov/articles/PMC12533773/){target="_blank" rel="noopener noreferrer"}, advanced practitioners who skipped a well-being survey were almost 10 times as likely to leave in the following quarter as those who responded. Before you rush to put this number in a slide deck, the 95% CI for the relative risk was **[1.22, 76.65]**. 😅 The pattern also varied by profession and by how long after the survey the researchers checked.
+In a [study of physicians and advanced practitioners](https://pmc.ncbi.nlm.nih.gov/articles/PMC12533773/){target="_blank" rel="noopener noreferrer"}, advanced practitioners who skipped a well-being survey were almost 10 times as likely to leave in the following quarter as those who responded. Before you rush to put this number in a slide deck, the 95% CI for the relative risk was **[1.22, 76.65]** 😅 The pattern also varied by profession and by how long after the survey the researchers checked.
 
 Which, translated into SQL, means I’d be quite particular about which of the two tables (survey invitations vs. survey responses) goes on the left-hand side of my `LEFT JOIN` 😉
 
@@ -111,6 +111,6 @@ I’d probably move “standardize the background” a good few places down my l
 
 ----
 
-P.S. It’s just occurred to me that, strictly speaking, the post on nudging didn’t age badly. All those estimates were already in the paper in December 2025. The milk was sour when I put it in the fridge. 🙃
+P.S. It’s just occurred to me that, strictly speaking, the post on nudging didn’t age badly. All those estimates were already in the paper in December 2025. The milk was sour when I put it in the fridge 🙃
 
 If you remember a post of mine that deserves one of the two remaining spots on the second list, please do let me know. Preferably with a link to the study that would make me change my mind. And, just to be on the safe side, the page number as well 😉
