@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-31",
+  "entries": [
+    {
+      "title": "When responses don’t vary: psychometric consequences of extreme non-differentiating responding in teacher attitude measurement",
+      "source": "Frontiers in Psychology",
+      "summary": "In a national survey of 972 teachers, fitting the same item-response model with and without flagged respondents changed how sharply items distinguished respondents, while overall reliability barely moved. Two other scales showed the same directional pattern, but the flags did not establish that any individual response was invalid.",
+      "why_it_matters": "When validating an employee survey scale, compare item fit and discrimination with and without respondents flagged by several response-pattern checks. Treat the comparison as a sensitivity analysis rather than automatically deleting everyone who gives identical answers.",
+      "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.1528178/full",
+      "published_date": "2026-12-28",
+      "source_type": "Peer-reviewed research",
+      "doi": "10.3389/fpsyg.2026.1528178"
+    },
+    {
+      "title": "Measuring political fragmentation in networks",
+      "source": "EPJ Data Science",
+      "summary": "Simulations showed that familiar network metrics such as modularity can conflate how many communities exist with how strongly they are separated. The authors tested separate measures under unequal community sizes and illustrated them with political interaction data, not workplace networks.",
+      "why_it_matters": "When comparing collaboration networks before and after a reorganization, track the effective number of groups and the strength of separation between them as distinct measures. More groups do not necessarily mean that people collaborate less across group boundaries.",
+      "url": "https://link.springer.com/article/10.1140/epjds/s13688-026-00725-3",
+      "published_date": "2026-12-30",
+      "source_type": "Peer-reviewed research",
+      "doi": "10.1140/epjds/s13688-026-00725-3"
+    }
+  ]
+}

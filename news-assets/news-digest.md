@@ -1,6 +1,24 @@
 # People Analytics News
 
-30-day digest through 2026-12-30 (Europe/Prague).
+30-day digest through 2026-12-31 (Europe/Prague).
+
+## 2026-12-31
+
+### [When responses don’t vary: psychometric consequences of extreme non-differentiating responding in teacher attitude measurement](<https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.1528178/full>)
+
+Frontiers in Psychology · Peer-reviewed research · 2026-12-28
+
+In a national survey of 972 teachers, fitting the same item-response model with and without flagged respondents changed how sharply items distinguished respondents, while overall reliability barely moved. Two other scales showed the same directional pattern, but the flags did not establish that any individual response was invalid.
+
+**Why it matters for practice** — When validating an employee survey scale, compare item fit and discrimination with and without respondents flagged by several response-pattern checks. Treat the comparison as a sensitivity analysis rather than automatically deleting everyone who gives identical answers.
+
+### [Measuring political fragmentation in networks](<https://link.springer.com/article/10.1140/epjds/s13688-026-00725-3>)
+
+EPJ Data Science · Peer-reviewed research · 2026-12-30
+
+Simulations showed that familiar network metrics such as modularity can conflate how many communities exist with how strongly they are separated. The authors tested separate measures under unequal community sizes and illustrated them with political interaction data, not workplace networks.
+
+**Why it matters for practice** — When comparing collaboration networks before and after a reorganization, track the effective number of groups and the strength of separation between them as distinct measures. More groups do not necessarily mean that people collaborate less across group boundaries.
 
 ## 2026-12-30
 
@@ -835,29 +853,3 @@ Frontiers in Psychology · Peer-reviewed research · 2026-11-26
 This three-level meta-analysis synthesized 26 studies and distinguished AI-versus-no-AI comparisons from direct comparisons of instructional support plus AI against AI alone. Ten studies informing the latter comparison indicated additional self-regulated-learning benefits from instructional support, with a pooled effect of g = 0.528, although effects varied substantially and the evidence concerns students rather than employees.
 
 **Why it matters for practice** — When piloting AI-supported employee learning, compare tool access alone with access plus structured planning, monitoring, and reflection support. Measure self-regulation and subsequent unaided performance separately: the findings motivate that workplace experiment but do not establish improved job performance or training returns.
-
-## 2026-12-01
-
-### [Examining Negative Asymmetry in Employee Social Networks: A Meta-Analysis](<https://journals.sagepub.com/doi/10.1177/01492063261495910>)
-
-Journal of Management · Peer-reviewed research · 2026-11-19
-
-Across 248 effect sizes from 71 samples covering 13,369 employees, this meta-analysis challenges the assumption that negative workplace relationships consistently matter more than positive ones. Their relative associations with performance and organizational attachment depend on the outcome and direction of ties; substantial heterogeneity limits universal prescriptions.
-
-**Why it matters for practice** — When analyzing employee networks, measure positive and negative ties separately and distinguish nominations employees give from those they receive. Test their relationships with the specific outcome rather than automatically prioritizing negative ties in retention or performance analyses.
-
-### [Beyond Demographic Discrimination: Benchmarking Normative-Descriptive Calibration in LLMs](<https://arxiv.org/abs/2611.26870>)
-
-arXiv · Preprint · 2026-11-19
-
-This preprint tests six language models on 697 matched-candidate scenarios across six domains, including hiring, while varying prediction versus decision framing. Prompt ablations and candidate-order reversals expose framing sensitivity and first-position preferences, although synthetic scenarios do not establish performance in real selection processes.
-
-**Why it matters for practice** — Before using an LLM to compare applicants, audit prediction and recommendation prompts separately, reverse candidate order, and test whether forcing a single choice creates unequal treatment between equally qualified candidates. Do not interpret a model's description of likely hiring outcomes as an appropriate selection recommendation.
-
-### [LLM GerryMandering: Separating Interactions from Additive Effects in LLM Audits](<https://arxiv.org/abs/2611.26538>)
-
-arXiv · Preprint · 2026-11-19
-
-This preprint proposes an additive-baseline method for distinguishing demographic interactions from combined single-attribute effects. On synthetic benchmarks with known interactions, it reports fewer false subgroup flags and higher recovery than the tested baseline; its application to 13 models concerns attributed questionnaire profiles, not actual hiring outcomes.
-
-**Why it matters for practice** — When auditing LLM-generated personality assessments or candidate evaluations, distinguish overall subgroup disparities from departures beyond additive demographic effects, and control error across subgroup tests. Pilot the method on the actual assessment scale, while retaining separate checks for harmful disparities that do not involve statistical interactions.
