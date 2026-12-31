@@ -1,9 +1,10 @@
 ---
 title: "Which of my blog posts aged like wine and which like milk?"
-description: "It took me about ten months to provide a nice illustration of a problem I’d warned other analysts about. Unfortunately, I was the analyst 🙃"
+description: "A little year-end audit of three years of People Analytics blogging. Five posts I’d happily share again and three I’d edit first."
 preview: ./vintage-2024.jpg
 author:
   - name: Luděk Stehlík
+    url: https://www.linkedin.com/in/ludekstehlik/
 date: 2026-12-31
 use_frontmatter_date: true
 categories:
@@ -19,15 +20,17 @@ output:
     md_extensions: "-smart"
 ---
 
-In February 2025, I was wondering here on the blog whether sensitivity analysis should be a standard part of our analytical practice.
+In February 2025, I wrote a post about how different analytical choices can lead to quite different conclusions, even when analyzing the very same data. I ended it by wondering whether sensitivity analysis should be a standard part of our analytical practice.
 
-In December of the same year, I came across a paper whose authors had been kind enough to do several such analyses for me. You’d have a hard time guessing that from my post, in which I reported the result of just one of them 🤦
-
-More on that one in a moment.
+About ten months later, I managed to provide a nice illustration of why it should be. Unfortunately, at my own expense 🙃
 
 With the end of the year approaching, I got curious about which of the things I’d written here over the past three years I’d still be comfortable sharing today, given what we’ve learned in the meantime. So I put my [second People Analytics brain](https://lstehlik2809.github.io/people-analytics-second-brain/){target="_blank" rel="noopener noreferrer"} to a slightly less pleasant use than usual and went looking for some examples among the 159 posts from 2024–2026.
 
 The original idea was to put together two Top 5 lists. I ended up with five and three. Before you draw any conclusions about my success rate, please bear in mind who did the selection 😉 Also, quite a few of the posts are along the lines of “Look what I managed to do in R over the weekend.” It’s a bit difficult for subsequent research to prove me wrong on those.
+
+<figure>
+<img src="./vintage-2024.jpg" alt="Two bottles from the 2024 vintage. A fly seems to prefer the milk to the wine." style="display:block;width:100%;max-width:560px;height:auto;margin:0 auto;">
+</figure>
 
 ## The wine
 
