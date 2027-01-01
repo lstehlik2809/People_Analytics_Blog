@@ -1,6 +1,40 @@
 # People Analytics News
 
-30-day digest through 2026-12-31 (Europe/Prague).
+30-day digest through 2027-01-01 (Europe/Prague).
+
+## 2027-01-01
+
+### [Teacher job satisfaction across one school year in nine TIMSS education systems](<https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.2018248/full>)
+
+Frontiers in Psychology · Peer-reviewed research · 2026-12-28
+
+Across nine education systems, baseline working conditions were associated with teachers’ initial satisfaction but did not detectably predict how it changed over the school year. The study checked whether the survey measured satisfaction consistently over time and tested alternative record-linkage rules, though it estimated that about 16% of matched records may have belonged to different teachers.
+
+**Why it matters for practice** — When comparing staff surveys across waves, use stable, privacy-protecting respondent IDs and check that the scale measures the same thing over time. Analyze what predicts change separately from what correlates with low scores at baseline.
+
+### [How AI is changing AI research](<https://www.anthropic.com/research/ai-changing-ai-research>)
+
+Anthropic · Company case study · 2026-12-21
+
+Anthropic sampled about 200 employees weekly and rated automation across roughly 2,200 AI research and development workstreams. By October, work with clearer goals was more automated, and a larger share of staff time was going to less clearly defined work; this single-company study does not show that automation caused the shift.
+
+**Why it matters for practice** — When evaluating an AI rollout in a technical team, track where people spend time and where they still set goals, review work, or intervene. Do not translate higher task automation directly into lower staffing needs.
+
+### [Augmented Reality for Manufacturing Worker Training: A Systematic Review, Mechanisms and Implementation Recommendations from an Industry 5.0 Perspective](<https://www.mdpi.com/2073-431x/16/1/16>)
+
+Computers · Peer-reviewed research · 2026-12-31
+
+This systematic review mapped how 63 studies evaluated augmented-reality training for manufacturing tasks and found that only five explicitly tested retention after a delay. One comparison found higher knowledge scores after a month but no detectable difference in assembly time, showing why those outcomes should be measured separately.
+
+**Why it matters for practice** — Before scaling augmented-reality training for machine setup or assembly, compare it with current instruction and retest workers without the device several weeks later. Record errors and completion time separately from knowledge scores.
+
+### [Self-first plus AI vs. immediate AI access in music-theory learning: unaided near transfer in a five-wave study](<https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.2030624/full>)
+
+Frontiers in Psychology · Peer-reviewed research · 2026-12-28
+
+In a three-group study of 330 music students, those who had to submit an initial answer before accessing AI performed better on similar unaided tasks than those offered immediate access, even when multiple-choice items were excluded. The protocols also differed in available AI time, and the archived records could not independently verify how random assignment was carried out.
+
+**Why it matters for practice** — If an onboarding pilot uses AI for practice but employees must later work independently, add a delayed, unaided work sample rather than relying on practice scores. To test whether an independent first attempt helps, give both groups the same amount of AI access.
 
 ## 2026-12-31
 
@@ -835,21 +869,3 @@ Educational Psychology Review · Peer-reviewed research · 2026-12-01
 A preregistered review identified 32 randomized trials; its quantitative synthesis accounted for multiple outcomes within studies. Removing two influential, high-risk trials reduced the estimated benefit from g = 0.60 to 0.36, and predominantly inactive controls limit conclusions about superiority to alternative support.
 
 **Why it matters for practice** — For school-system well-being programs, use the sensitivity estimate rather than the headline effect when setting evaluation expectations. Compare digital support with an active alternative and measure mental-health outcomes directly rather than assuming improvements in retention or productivity.
-
-## 2026-12-02
-
-### [Measuring sex and gender in sexual and reproductive health surveys: a mixed-methods evaluation for Natsal-4](<https://eprints.gla.ac.uk/394151/3/394151.pdf>)
-
-Sexually Transmitted Infections · Peer-reviewed research · 2026-11-24
-
-An evaluation combining a probability sample of 2,019 people with 27 follow-up interviews found substantial misclassification under alternative sex and gender question combinations, despite cognitive testing and in-survey checks. The revised five-question classification reduced errors but could still exclude some trans/gender-diverse respondents; it is not an independently established gold standard.
-
-**Why it matters for practice** — Before comparing representation or employee experience across small demographic groups, cognitively test question wording and assess how classification choices change the results. This population-survey evidence supports validating workforce measures locally, not automatically importing its five-question instrument or classification rules.
-
-### [Effects of generative AI on self-regulated learning and the incremental contributions of instructional interventions: evidence from a meta-analysis](<https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.1968882/full>)
-
-Frontiers in Psychology · Peer-reviewed research · 2026-11-26
-
-This three-level meta-analysis synthesized 26 studies and distinguished AI-versus-no-AI comparisons from direct comparisons of instructional support plus AI against AI alone. Ten studies informing the latter comparison indicated additional self-regulated-learning benefits from instructional support, with a pooled effect of g = 0.528, although effects varied substantially and the evidence concerns students rather than employees.
-
-**Why it matters for practice** — When piloting AI-supported employee learning, compare tool access alone with access plus structured planning, monitoring, and reflection support. Measure self-regulation and subsequent unaided performance separately: the findings motivate that workplace experiment but do not establish improved job performance or training returns.
