@@ -7,7 +7,20 @@
     <description>Exploring People Analytics topics 
 </description>
     <generator>Distill</generator>
-    <lastBuildDate>Fri, 01 Jan 2027 11:20:14 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 11:48:37 +0000</lastBuildDate>
+    <item>
+      <title>You can’t lose to the same team twice. Can you?</title>
+      <dc:creator>Luděk Stehlík</dc:creator>
+      <link>https://blog-about-people-analytics.netlify.app/posts/2027-01-02-hockey-rematches</link>
+      <description>Czechia had just lost 5–1 to Canada at the World Juniors. I was hoping 20 years of ice hockey results would cheer me up.</description>
+      <category>fun with data</category>
+      <category>bayesian statistics</category>
+      <category>cognitive biases</category>
+      <category>web apps</category>
+      <guid>https://blog-about-people-analytics.netlify.app/posts/2027-01-02-hockey-rematches</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 +0000</pubDate>
+      <media:content url="https://blog-about-people-analytics.netlify.app/posts/2027-01-02-hockey-rematches/hockey-rematches.png" medium="image" type="image/png" width="2400" height="1260"/>
+    </item>
     <item>
       <title>What would you add to David Green’s list of opportunities for HR in 2027?</title>
       <dc:creator>Luděk Stehlík</dc:creator>
