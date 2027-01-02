@@ -5,8 +5,32 @@
     <link>https://blog-about-people-analytics.netlify.app/news.html</link>
     <description>Recent research and writing with practical implications for people analytics.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 01 Jan 2027 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://blog-about-people-analytics.netlify.app/news-assets/news.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>When Do Boomerangs Return With an Advantage? Performance and Turnover Evidence From Commercial Truck Drivers</title>
+      <link>https://onlinelibrary.wiley.com/doi/abs/10.1002/hrm.70116</link>
+      <guid isPermaLink="true">https://onlinelibrary.wiley.com/doi/abs/10.1002/hrm.70116</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 GMT</pubDate>
+      <category>Peer-reviewed research</category>
+      <description>&lt;p&gt;Human Resource Management · Peer-reviewed research · 2026-12-28&lt;/p&gt;&lt;p&gt;Longitudinal records for 11,127 drivers at one trucking firm showed that returning employees initially performed better than new hires, especially when they returned to the same job, but the advantage faded with tenure. Rehires were initially less likely to be dismissed, yet became more likely than new hires to quit as tenure increased.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters for practice&lt;/strong&gt; — When evaluating a rehire program, compare same-job returners, different-job returners, and first-time hires at comparable tenure milestones. Report quits and dismissals separately so an early performance advantage does not get mistaken for a lasting retention benefit.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>When AI Enters the Hiring Funnel: Variation in Employer Use of AI-Enabled Hiring Practices Within and Across Organizations</title>
+      <link>https://journals.sagepub.com/doi/10.1177/00197939261511936</link>
+      <guid isPermaLink="true">https://journals.sagepub.com/doi/10.1177/00197939261511936</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 GMT</pubDate>
+      <category>Peer-reviewed research</category>
+      <description>&lt;p&gt;ILR Review · Peer-reviewed research · 2026-12-22&lt;/p&gt;&lt;p&gt;Paired comparisons at 168 New Jersey establishments found that employers reported more AI use for core nonmanagerial vacancies than for managerial vacancies at every hiring stage studied. The survey dates to 2023, so its stage-by-stage measures are more useful as an audit template than as a benchmark for current adoption.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters for practice&lt;/strong&gt; — When auditing recruiting AI, replace the organization-wide yes-or-no flag with an inventory by vacancy type and hiring stage. Distinguish tools that source candidates, collect or assess information, and recommend or rank candidates.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Benefits and Risks of Hiring Self-Employed Digital Platform Workers in Healthcare</title>
+      <link>https://onlinelibrary.wiley.com/doi/full/10.1002/hpm.70179</link>
+      <guid isPermaLink="true">https://onlinelibrary.wiley.com/doi/full/10.1002/hpm.70179</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 GMT</pubDate>
+      <category>Peer-reviewed research</category>
+      <description>&lt;p&gt;The International Journal of Health Planning and Management · Peer-reviewed research · 2026-12-27&lt;/p&gt;&lt;p&gt;Interviews with eight platform care workers and ten industry informants in Ontario surfaced problems with last-minute shift coverage, site orientation, and workers’ compensation coverage. The interviews identify what to check, but do not estimate how often problems occur or whether platforms perform worse than agencies.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters for practice&lt;/strong&gt; — When comparing platform, agency, and internal staffing for hospital or long-term care shifts, track late cancellations, no-shows, and site orientation completion separately by staffing source. Verify coverage before deployment rather than grouping all temporary workers under one agency label.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Teacher job satisfaction across one school year in nine TIMSS education systems</title>
       <link>https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.2018248/full</link>
@@ -798,22 +822,6 @@
       <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
       <category>Peer-reviewed research</category>
       <description>&lt;p&gt;Nature Human Behaviour · Peer-reviewed research · 2026-11-25&lt;/p&gt;&lt;p&gt;A preregistered study tested 55 independently designed behavioral interventions with almost 20,000 US residents, finding small average improvements in carbon-pricing support and substantial researcher overconfidence about effect sizes. Common participant recruitment, standardized analyses, and both stated-support and behavioral-proxy outcomes make this a useful reference for intervention evaluation, although the findings are not workplace-specific.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters for practice&lt;/strong&gt; — When testing communications intended to increase employee support for organizational changes, compare multiple approaches under consistent experimental conditions and measure behavioral uptake alongside survey attitudes. Use the study to challenge optimistic effect-size assumptions when planning sample sizes, rather than transferring its carbon-pricing estimates directly to employees.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>A reusable Bayesian IRT workflow for instrument validation: A tutorial with a small-sample case study in teacher belief measurement</title>
-      <link>https://link.springer.com/article/10.3758/s13428-026-03209-4</link>
-      <guid isPermaLink="true">https://link.springer.com/article/10.3758/s13428-026-03209-4</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Peer-reviewed research</category>
-      <description>&lt;p&gt;Behavior Research Methods · Peer-reviewed research · 2026-11-25&lt;/p&gt;&lt;p&gt;This reproducible tutorial demonstrates Bayesian instrument validation using 24 survey items from 155 teachers, combining dimensional comparisons, item diagnostics, cross-validation, and differential item functioning analysis. Shared data and code make it useful to adapt, although one illustrative sample does not establish general small-sample reliability.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters for practice&lt;/strong&gt; — When piloting an employee questionnaire with limited responses or sparse Likert categories, use this workflow to investigate problematic items and competing scoring structures before reporting composite scores. Treat it as an analytical template, not validation of the questionnaire in your workforce.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>A Systematic Review and Meta-analysis of Digital Interventions for Teachers’ Mental Health and Well-being</title>
-      <link>https://link.springer.com/article/10.1007/s10648-026-10238-0</link>
-      <guid isPermaLink="true">https://link.springer.com/article/10.1007/s10648-026-10238-0</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Peer-reviewed research</category>
-      <description>&lt;p&gt;Educational Psychology Review · Peer-reviewed research · 2026-12-01&lt;/p&gt;&lt;p&gt;A preregistered review identified 32 randomized trials; its quantitative synthesis accounted for multiple outcomes within studies. Removing two influential, high-risk trials reduced the estimated benefit from g = 0.60 to 0.36, and predominantly inactive controls limit conclusions about superiority to alternative support.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters for practice&lt;/strong&gt; — For school-system well-being programs, use the sensitivity estimate rather than the headline effect when setting evaluation expectations. Compare digital support with an active alternative and measure mental-health outcomes directly rather than assuming improvements in retention or productivity.&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

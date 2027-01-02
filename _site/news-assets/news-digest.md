@@ -1,6 +1,32 @@
 # People Analytics News
 
-30-day digest through 2027-01-01 (Europe/Prague).
+30-day digest through 2027-01-02 (Europe/Prague).
+
+## 2027-01-02
+
+### [When Do Boomerangs Return With an Advantage? Performance and Turnover Evidence From Commercial Truck Drivers](<https://onlinelibrary.wiley.com/doi/abs/10.1002/hrm.70116>)
+
+Human Resource Management · Peer-reviewed research · 2026-12-28
+
+Longitudinal records for 11,127 drivers at one trucking firm showed that returning employees initially performed better than new hires, especially when they returned to the same job, but the advantage faded with tenure. Rehires were initially less likely to be dismissed, yet became more likely than new hires to quit as tenure increased.
+
+**Why it matters for practice** — When evaluating a rehire program, compare same-job returners, different-job returners, and first-time hires at comparable tenure milestones. Report quits and dismissals separately so an early performance advantage does not get mistaken for a lasting retention benefit.
+
+### [When AI Enters the Hiring Funnel: Variation in Employer Use of AI-Enabled Hiring Practices Within and Across Organizations](<https://journals.sagepub.com/doi/10.1177/00197939261511936>)
+
+ILR Review · Peer-reviewed research · 2026-12-22
+
+Paired comparisons at 168 New Jersey establishments found that employers reported more AI use for core nonmanagerial vacancies than for managerial vacancies at every hiring stage studied. The survey dates to 2023, so its stage-by-stage measures are more useful as an audit template than as a benchmark for current adoption.
+
+**Why it matters for practice** — When auditing recruiting AI, replace the organization-wide yes-or-no flag with an inventory by vacancy type and hiring stage. Distinguish tools that source candidates, collect or assess information, and recommend or rank candidates.
+
+### [Benefits and Risks of Hiring Self-Employed Digital Platform Workers in Healthcare](<https://onlinelibrary.wiley.com/doi/full/10.1002/hpm.70179>)
+
+The International Journal of Health Planning and Management · Peer-reviewed research · 2026-12-27
+
+Interviews with eight platform care workers and ten industry informants in Ontario surfaced problems with last-minute shift coverage, site orientation, and workers’ compensation coverage. The interviews identify what to check, but do not estimate how often problems occur or whether platforms perform worse than agencies.
+
+**Why it matters for practice** — When comparing platform, agency, and internal staffing for hospital or long-term care shifts, track late cancellations, no-shows, and site orientation completion separately by staffing source. Verify coverage before deployment rather than grouping all temporary workers under one agency label.
 
 ## 2027-01-01
 
@@ -851,21 +877,3 @@ Nature Human Behaviour · Peer-reviewed research · 2026-11-25
 A preregistered study tested 55 independently designed behavioral interventions with almost 20,000 US residents, finding small average improvements in carbon-pricing support and substantial researcher overconfidence about effect sizes. Common participant recruitment, standardized analyses, and both stated-support and behavioral-proxy outcomes make this a useful reference for intervention evaluation, although the findings are not workplace-specific.
 
 **Why it matters for practice** — When testing communications intended to increase employee support for organizational changes, compare multiple approaches under consistent experimental conditions and measure behavioral uptake alongside survey attitudes. Use the study to challenge optimistic effect-size assumptions when planning sample sizes, rather than transferring its carbon-pricing estimates directly to employees.
-
-## 2026-12-03
-
-### [A reusable Bayesian IRT workflow for instrument validation: A tutorial with a small-sample case study in teacher belief measurement](<https://link.springer.com/article/10.3758/s13428-026-03209-4>)
-
-Behavior Research Methods · Peer-reviewed research · 2026-11-25
-
-This reproducible tutorial demonstrates Bayesian instrument validation using 24 survey items from 155 teachers, combining dimensional comparisons, item diagnostics, cross-validation, and differential item functioning analysis. Shared data and code make it useful to adapt, although one illustrative sample does not establish general small-sample reliability.
-
-**Why it matters for practice** — When piloting an employee questionnaire with limited responses or sparse Likert categories, use this workflow to investigate problematic items and competing scoring structures before reporting composite scores. Treat it as an analytical template, not validation of the questionnaire in your workforce.
-
-### [A Systematic Review and Meta-analysis of Digital Interventions for Teachers’ Mental Health and Well-being](<https://link.springer.com/article/10.1007/s10648-026-10238-0>)
-
-Educational Psychology Review · Peer-reviewed research · 2026-12-01
-
-A preregistered review identified 32 randomized trials; its quantitative synthesis accounted for multiple outcomes within studies. Removing two influential, high-risk trials reduced the estimated benefit from g = 0.60 to 0.36, and predominantly inactive controls limit conclusions about superiority to alternative support.
-
-**Why it matters for practice** — For school-system well-being programs, use the sensitivity estimate rather than the headline effect when setting evaluation expectations. Compare digital support with an active alternative and measure mental-health outcomes directly rather than assuming improvements in retention or productivity.

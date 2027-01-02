@@ -1,6 +1,41 @@
 {
-  "as_of": "2027-01-01",
+  "as_of": "2027-01-02",
   "days": [
+    {
+      "date": "2027-01-02",
+      "entries": [
+        {
+          "title": "When Do Boomerangs Return With an Advantage? Performance and Turnover Evidence From Commercial Truck Drivers",
+          "source": "Human Resource Management",
+          "summary": "Longitudinal records for 11,127 drivers at one trucking firm showed that returning employees initially performed better than new hires, especially when they returned to the same job, but the advantage faded with tenure. Rehires were initially less likely to be dismissed, yet became more likely than new hires to quit as tenure increased.",
+          "why_it_matters": "When evaluating a rehire program, compare same-job returners, different-job returners, and first-time hires at comparable tenure milestones. Report quits and dismissals separately so an early performance advantage does not get mistaken for a lasting retention benefit.",
+          "url": "https://onlinelibrary.wiley.com/doi/abs/10.1002/hrm.70116",
+          "published_date": "2026-12-28",
+          "source_type": "Peer-reviewed research",
+          "doi": "10.1002/hrm.70116"
+        },
+        {
+          "title": "When AI Enters the Hiring Funnel: Variation in Employer Use of AI-Enabled Hiring Practices Within and Across Organizations",
+          "source": "ILR Review",
+          "summary": "Paired comparisons at 168 New Jersey establishments found that employers reported more AI use for core nonmanagerial vacancies than for managerial vacancies at every hiring stage studied. The survey dates to 2023, so its stage-by-stage measures are more useful as an audit template than as a benchmark for current adoption.",
+          "why_it_matters": "When auditing recruiting AI, replace the organization-wide yes-or-no flag with an inventory by vacancy type and hiring stage. Distinguish tools that source candidates, collect or assess information, and recommend or rank candidates.",
+          "url": "https://journals.sagepub.com/doi/10.1177/00197939261511936",
+          "published_date": "2026-12-22",
+          "source_type": "Peer-reviewed research",
+          "doi": "10.1177/00197939261511936"
+        },
+        {
+          "title": "Benefits and Risks of Hiring Self-Employed Digital Platform Workers in Healthcare",
+          "source": "The International Journal of Health Planning and Management",
+          "summary": "Interviews with eight platform care workers and ten industry informants in Ontario surfaced problems with last-minute shift coverage, site orientation, and workers’ compensation coverage. The interviews identify what to check, but do not estimate how often problems occur or whether platforms perform worse than agencies.",
+          "why_it_matters": "When comparing platform, agency, and internal staffing for hospital or long-term care shifts, track late cancellations, no-shows, and site orientation completion separately by staffing source. Verify coverage before deployment rather than grouping all temporary workers under one agency label.",
+          "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/hpm.70179",
+          "published_date": "2026-12-27",
+          "source_type": "Peer-reviewed research",
+          "doi": "10.1002/hpm.70179"
+        }
+      ]
+    },
     {
       "date": "2027-01-01",
       "entries": [
@@ -1133,31 +1168,6 @@
           "published_date": "2026-11-25",
           "source_type": "Peer-reviewed research",
           "doi": "10.1038/s41562-026-02629-8"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-03",
-      "entries": [
-        {
-          "title": "A reusable Bayesian IRT workflow for instrument validation: A tutorial with a small-sample case study in teacher belief measurement",
-          "source": "Behavior Research Methods",
-          "summary": "This reproducible tutorial demonstrates Bayesian instrument validation using 24 survey items from 155 teachers, combining dimensional comparisons, item diagnostics, cross-validation, and differential item functioning analysis. Shared data and code make it useful to adapt, although one illustrative sample does not establish general small-sample reliability.",
-          "why_it_matters": "When piloting an employee questionnaire with limited responses or sparse Likert categories, use this workflow to investigate problematic items and competing scoring structures before reporting composite scores. Treat it as an analytical template, not validation of the questionnaire in your workforce.",
-          "url": "https://link.springer.com/article/10.3758/s13428-026-03209-4",
-          "published_date": "2026-11-25",
-          "source_type": "Peer-reviewed research",
-          "doi": "10.3758/s13428-026-03209-4"
-        },
-        {
-          "title": "A Systematic Review and Meta-analysis of Digital Interventions for Teachers’ Mental Health and Well-being",
-          "source": "Educational Psychology Review",
-          "summary": "A preregistered review identified 32 randomized trials; its quantitative synthesis accounted for multiple outcomes within studies. Removing two influential, high-risk trials reduced the estimated benefit from g = 0.60 to 0.36, and predominantly inactive controls limit conclusions about superiority to alternative support.",
-          "why_it_matters": "For school-system well-being programs, use the sensitivity estimate rather than the headline effect when setting evaluation expectations. Compare digital support with an active alternative and measure mental-health outcomes directly rather than assuming improvements in retention or productivity.",
-          "url": "https://link.springer.com/article/10.1007/s10648-026-10238-0",
-          "published_date": "2026-12-01",
-          "source_type": "Peer-reviewed research",
-          "doi": "10.1007/s10648-026-10238-0"
         }
       ]
     }
